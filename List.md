@@ -17,7 +17,7 @@
 
 | Player | Items | Score
 |---|---|---
-| Eron | Azuresong Mageblade, Band of Forced Concentration | 6
+| Eron | Azuresong Mageblade, Band of Forced Concentration | 12
 | Hammy | Mish'undare, Choker of the Fire Lord | 10
 
 
