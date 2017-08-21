@@ -4,12 +4,13 @@
 
 | Item | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
-| Azuresong Mageblade | Mind Carver | 4 | Chillary, Eron |
-| Choker of the Firelord | Orb of the Darkmoon | 2 | Hammy |
-| Mana Igniting Cord | Stormpike Cloth Girdle | 2 | | Eron
-| Mind Quickening Gem | Eye of the Beast | 3 | | Chillary
-| Mish'undare | Crimson Felt Hat | 3 | Chillary, Hammy | Eron
-| Staff of the Shadow Flame | Mind Carver, Tome of Shadow Force | 6 | Drpimpolho | Hammy
+| Azuresong Mageblade | Mind Carver | 8 | Chillary, Eron |
+| Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy |
+| Mana Igniting Cord | Stormpike Cloth Girdle | 4 | | Eron
+| Mind Quickening Gem | Eye of the Beast | 5 | | Chillary
+| Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
+| Neltharian's Tear | Eye of the Beat | 10 | |
+| Staff of the Shadow Flame | Inventor's Focal Sword, Tome of Shadow Force | 13 | Drpimpolho | Hammy
 
 ## Tribute Gear Score
 
