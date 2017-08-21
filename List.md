@@ -5,6 +5,7 @@
 | Item | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
 | Azuresong Mageblade | Inventor's Focal Sword | 8 | Chillary, Eron |
+| Band of Forced Concentration | Songstone of Ironforge | 4 | Eron |
 | Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | | Eron
 | Mind Quickening Gem | Eye of the Beast | 5 | | Chillary
@@ -17,7 +18,7 @@
 | Player | Items | Score
 |---|---|---
 | Eron | Azuresong Mageblade, Band of Forced Concentration | 6
-| Hammy | Mish'undare, Choker of the Fire Lord | 5
+| Hammy | Mish'undare, Choker of the Fire Lord | 10
 
 
 ## Attendance
