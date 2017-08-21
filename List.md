@@ -10,7 +10,7 @@
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | | Eron
 | Mind Quickening Gem | Eye of the Beast | 5 | | Chillary
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
-| Neltharian's Tear | Eye of the Beat | 10 | |
+| Neltharian's Tear | Eye of the Beat | 10 | Dirtyy |
 | Staff of the Shadow Flame | Inventor's Focal Sword, Tome of Shadow Force | 13 | Drpimpolho | Hammy
 
 ## Tribute Gear Score
