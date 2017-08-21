@@ -29,8 +29,9 @@
 | Drpimpolho | Staff of Shadowflame |
 | Eron | Azuresong Mageblade, Band of Forced Concentration | 12
 | Hammy | Mish'undare, Choker of the Fire Lord | 10
+| Joliette | 
 | Mmejean | Cloak of the Broodlord |
-| Quix | Band of Dark Dominion |
+| Quixzapthl | Band of Dark Dominion |
 | Trepidot | |
 | Truxal | Staff of Dominance |
 
