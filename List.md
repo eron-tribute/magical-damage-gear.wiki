@@ -11,6 +11,7 @@
 | Mind Quickening Gem | Eye of the Beast | 5 | | Chillary
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
 | Neltharian's Tear | Eye of the Beat | 10 | Dirtyy |
+| Ring of Spell Power | Songstone of Ironforge | 3 | |
 | Staff of the Shadow Flame | Inventor's Focal Sword, Tome of Shadow Force | 13 | Drpimpolho | Hammy
 
 ## Tribute Gear Score
