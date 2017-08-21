@@ -8,6 +8,7 @@
 | Band of Forced Concentration | Songstone of Ironforge | 4 | Eron |
 | Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy |
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski |
+| Fire Runed Grimoire | | 1 | |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | | Eron
 | Mind Quickening Gem | Eye of the Beast | 5 | | Chillary
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
