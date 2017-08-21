@@ -1,5 +1,5 @@
 
-## Items   gdfdsdfg
+## Items 
 
 | Item | Value | Awardees | Wish Listed By
 |---|---|---|---|
