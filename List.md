@@ -22,9 +22,15 @@
 
 | Player | Items | Score
 |---|---|---
+| Berdy | Ebony Flame Gloves |
+| Chillary | Mish'undare, Azuresong Mageblade |
+| Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus |
+| Drpimpolho | Staff of Shadowflame |
 | Eron | Azuresong Mageblade, Band of Forced Concentration | 12
 | Hammy | Mish'undare, Choker of the Fire Lord | 10
-
+| Quix | Band of Dark Dominion |
+| Trepidot | |
+| Truxal | Staff of Dominance |
 
 ## Attendance
 
