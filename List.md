@@ -13,7 +13,8 @@
 | Neltharian's Tear | Eye of the Beat | 10 | Dirtyy |
 | Ring of Spell Power | Songstone of Ironforge | 3 | |
 | Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | |
-| Staff of Dominance | Inventor's Focal Sword, Tome of Shadow Force | 5 | Truxal |
+| Sorcerous Dagger | Inventor's Focal Sword | 2 | |
+| Staff of Dominance | Inventor's Focal Sword, Tome of Shadow Force | 4 | Truxal |
 | Staff of the Shadow Flame | Inventor's Focal Sword, Tome of Shadow Force | 13 | Drpimpolho | Hammy
 
 ## Tribute Gear Score
