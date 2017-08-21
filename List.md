@@ -16,6 +16,7 @@
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | |
 | Staff of Dominance | Inventor's Focal Sword, Tome of Shadow Force | 4 | Truxal |
 | Staff of the Shadow Flame | Inventor's Focal Sword, Tome of Shadow Force | 13 | Drpimpolho | Hammy
+| Talisman of Ephemeral Power | Eye of the Beat | 5 | | 
 
 ## Tribute Gear Score
 
