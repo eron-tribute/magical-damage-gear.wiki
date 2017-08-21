@@ -4,7 +4,7 @@
 
 | Item | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
-| Azuresong Mageblade | Mind Carver | 8 | Chillary, Eron |
+| Azuresong Mageblade | Inventor's Focal Sword | 8 | Chillary, Eron |
 | Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | | Eron
 | Mind Quickening Gem | Eye of the Beast | 5 | | Chillary
