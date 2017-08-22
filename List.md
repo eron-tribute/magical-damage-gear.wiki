@@ -8,7 +8,7 @@
 | Band of Dark Dominion | Songstone of Ironforge| 3 | Dirtyy, Quixx | |
 | Band of Forced Concentration | Songstone of Ironforge | 4 | Eron |
 | The Black Book | Nothing | 0 | Truxal |
-| Bracers of Arcane Accuracy | +21 Wrath | 4 | Trepidot |
+| Bracers of Arcane Accuracy | +21 Wrath | 4 | | Trepidot |
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski |
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy | |
