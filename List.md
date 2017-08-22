@@ -18,7 +18,7 @@
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy |
 | Ring of Blackrock | | 1 | | Mmejean
-| Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho | Hammy
+| Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho | Hammy, Trepidot |
 | Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 
 
 | Items MC | Upgrade From | Value | Awardees | Wish Listed By
