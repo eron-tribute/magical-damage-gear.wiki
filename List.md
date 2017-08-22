@@ -2,7 +2,7 @@
 
 ## Items 
 
-| Item | Upgrade From | Value | Awardees | Wish Listed By
+| Items BWL | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
 | Azuresong Mageblade | Inventor's Focal Sword | 8 | Chillary, Eron |
 | Band of Forced Concentration | Songstone of Ironforge | 4 | Eron |
@@ -21,6 +21,11 @@
 | Talisman of Ephemeral Power | Eye of the Beat | 5 | | 
 | Band of Dark Dominion | Songstone of Ironforge| 3 | Dirtyy, Quixx | |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy | |
+
+| Items MC | Upgrade From | Value | Awardees | Wish Listed By
+|---|---|---|---|---|
+
+
 ## Tribute Gear Score
 
 | Player | Items | Score
