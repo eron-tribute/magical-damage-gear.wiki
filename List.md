@@ -29,8 +29,9 @@
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus |
 | Drpimpolho | Staff of Shadowflame |
 | Eron | Azuresong Mageblade, Band of Forced Concentration | 12
+| Gumbanski | Claw of Chromaggus |
 | Hammy | Mish'undare, Choker of the Fire Lord | 10
-| Joliette | 
+| Joliette | Staff of Dominance |
 | Mmejean | Cloak of the Broodlord |
 | Quixzapthl | Band of Dark Dominion |
 | Trepidot | |
