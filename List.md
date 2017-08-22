@@ -28,10 +28,10 @@
 | Fire Runed Grimoire | | 1 | |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | | Eron
 | Ring of Spell Power | Songstone of Ironforge | 3 | Hammy |
+| Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | |
 | Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal |
 | Talisman of Ephemeral Power | Eye of the Beast | 5 | | 
-| Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | |
 
 
 
