@@ -14,8 +14,8 @@
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy | |
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean |
 | The Black Book | Nothing | 0 | Truxal |
-| Mantle of Blackwing Cabal | Wrath | 2
-| Bracers of Arcane Accuracy | Wrath | 4
+| Mantle of Blackwing Cabal | +30 Wrath | 2
+| Bracers of Arcane Accuracy | + 21 Wrath | 4
 | Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome| 4 
 
 | Items MC | Upgrade From | Value | Awardees | Wish Listed By
