@@ -41,7 +41,7 @@
 |---|---|---
 | Berdy | Ebony Flame Gloves |
 | Chillary | Mish'undare, Azuresong Mageblade |15
-| Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus |
+| Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus | 29 |
 | Drpimpolho | Staff of Shadowflame | 13
 | Eron | Azuresong Mageblade, Band of Forced Concentration | 12
 | Gumbanski | Claw of Chromaggus | 12
