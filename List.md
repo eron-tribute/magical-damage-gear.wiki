@@ -30,7 +30,7 @@
 | Ring of Spell Power | Songstone of Ironforge | 3 | Hammy |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | |
 | Staff of Dominance | Inventor's Focal Sword, Tome of Shadow/Frost Force | 4 | Truxal |
-| Talisman of Ephemeral Power | Eye of the Beat | 5 | | 
+| Talisman of Ephemeral Power | Eye of the Beast | 5 | | 
 | Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | |
 
 
