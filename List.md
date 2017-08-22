@@ -46,7 +46,7 @@
 | Eron | Azuresong Mageblade, Band of Forced Concentration | 12
 | Gumbanski | Claw of Chromaggus | 12
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power | 13
-| Joliette | Staff of Dominance |
+| Joliette | Staff of Dominance | 4
 | Mmejean | Cloak of the Broodlord |
 | Quixzapthl | Band of Dark Dominion |
 | Trepidot | |
