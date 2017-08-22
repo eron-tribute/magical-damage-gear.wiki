@@ -16,7 +16,8 @@
 | The Black Book | Nothing | 0 | Truxal |
 | Mantle of Blackwing Cabal | +30 Wrath | 2
 | Bracers of Arcane Accuracy | + 21 Wrath | 4
-| Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome| 4 
+| Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 
+| Ring of Blackrock | | 1 | | Mmejean
 
 | Items MC | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
