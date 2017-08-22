@@ -55,6 +55,7 @@
 ## Attendance
 
 | Date | Raid | Mages | Warlocks | Other 
+|---|---|---|---|---|
 | Aug 22 | Ragnaros | Chillary, Drpimpolho, Eron, Hammy **\[Ring of Spellpower\]**, Letitburn | | Mmejean
 | Aug 18 | Nefarian | Chillary, Drpimpolho, Eron, Gumbanski **\[Claw of Chromaggus\]**, Hammy **\[Mish'undare\]**, Letitburn | | Mmejean  
 
