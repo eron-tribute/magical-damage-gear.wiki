@@ -20,7 +20,7 @@
 | Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy |
 | Fire Runed Grimoire | | 1 | |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | | Eron
-| Ring of Spell Power | Songstone of Ironforge | 3 | |
+| Ring of Spell Power | Songstone of Ironforge | 3 | Hammy |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | |
 | Staff of Dominance | Inventor's Focal Sword, Tome of Shadow/Frost Force | 4 | Truxal |
 | Talisman of Ephemeral Power | Eye of the Beat | 5 | | 
