@@ -14,8 +14,9 @@
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy | |
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean |
 | The Black Book | Nothing | 0 | Truxxal? |
-| Mantle of Blackwing Cabal | 
-
+| Mantle of Blackwing Cabal | Wrath | 2
+| Bracer's of Arcane Accuracy | Wrath | 4
+| Corn cob | | 4 
 
 
 
