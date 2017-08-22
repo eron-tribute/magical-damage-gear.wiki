@@ -12,6 +12,7 @@
 | Staff of the Shadow Flame | Inventor's Focal Sword, Tome of Shadow/Frost Force | 13 | Drpimpolho | Hammy
 | Band of Dark Dominion | Songstone of Ironforge| 3 | Dirtyy, Quixx | |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy | |
+| Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean |
 
 | Items MC | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
