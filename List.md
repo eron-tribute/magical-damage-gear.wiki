@@ -9,7 +9,7 @@
 | Mind Quickening Gem | Eye of the Beast | 5 | | Chillary
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
 | Neltharion's Tear | Eye of the Beat | 10 | Dirtyy |
-| Staff of the Shadow Flame | Inventor's Focal Sword, Tome of Shadow Force | 13 | Drpimpolho | Hammy
+| Staff of the Shadow Flame | Inventor's Focal Sword, Tome of Shadow/Frost Force | 13 | Drpimpolho | Hammy
 | Band of Dark Dominion | Songstone of Ironforge| 3 | Dirtyy, Quixx | |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy | |
 
