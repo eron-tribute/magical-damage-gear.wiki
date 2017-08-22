@@ -4,6 +4,7 @@
 
 | Items BWL | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
+| Angelista's Grasp | Stormpike Cloth Girdle | 3 | |
 | Band of Forced Concentration | Songstone of Ironforge | 4 | Eron |
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski |
 | Mind Quickening Gem | Eye of the Beast | 5 | | Chillary
@@ -14,9 +15,9 @@
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy | |
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean |
 | The Black Book | Nothing | 0 | Truxal |
-| Firemaw's Clutch | Stompike Cloth Girdle | 4 | | Mmejean
+| Firemaw's Clutch | Stormpike Cloth Girdle | 4 | | Mmejean
 | Mantle of Blackwing Cabal | +30 Wrath | 2
-| Bracers of Arcane Accuracy | + 21 Wrath | 4
+| Bracers of Arcane Accuracy | +21 Wrath | 4
 | Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 
 | Ring of Blackrock | | 1 | | Mmejean
 
