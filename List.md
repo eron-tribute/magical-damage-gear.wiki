@@ -14,6 +14,7 @@
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy | |
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean |
 | The Black Book | Nothing | 0 | Truxal |
+| Firemaw's Clutch | Stompike Cloth Girdle | 4 | | Mmejean
 | Mantle of Blackwing Cabal | +30 Wrath | 2
 | Bracers of Arcane Accuracy | + 21 Wrath | 4
 | Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 
