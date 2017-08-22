@@ -9,7 +9,7 @@
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski |
 | Mind Quickening Gem | Eye of the Beast | 5 | | Chillary
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
-| Neltharion's Tear | Eye of the Beat | 10 | Dirtyy |
+| Neltharion's Tear | Eye of the Beast | 10 | Dirtyy |
 | Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho | Hammy
 | Band of Dark Dominion | Songstone of Ironforge| 3 | Dirtyy, Quixx | |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy | |
