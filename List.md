@@ -38,7 +38,7 @@
 | Drpimpolho | Staff of Shadowflame |
 | Eron | Azuresong Mageblade, Band of Forced Concentration | 12
 | Gumbanski | Claw of Chromaggus |
-| Hammy | Mish'undare, Choker of the Fire Lord | 10
+| Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power | 13
 | Joliette | Staff of Dominance |
 | Mmejean | Cloak of the Broodlord |
 | Quixzapthl | Band of Dark Dominion |
