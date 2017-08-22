@@ -7,6 +7,7 @@
 | Angelista's Grasp | Stormpike Cloth Girdle | 3 | |
 | Band of Dark Dominion | Songstone of Ironforge| 3 | Dirtyy, Quixx | |
 | Band of Forced Concentration | Songstone of Ironforge | 4 | Eron |
+| The Black Book | Nothing | 0 | Truxal |
 | Bracers of Arcane Accuracy | +21 Wrath | 4
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski |
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean |
@@ -18,7 +19,6 @@
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy |
 | Ring of Blackrock | | 1 | | Mmejean
 | Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho | Hammy
-| The Black Book | Nothing | 0 | Truxal |
 | Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 
 
 | Items MC | Upgrade From | Value | Awardees | Wish Listed By
