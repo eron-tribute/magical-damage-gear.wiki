@@ -9,16 +9,14 @@
 | Mind Quickening Gem | Eye of the Beast | 5 | | Chillary
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
 | Neltharion's Tear | Eye of the Beat | 10 | Dirtyy |
-| Staff of the Shadow Flame | Inventor's Focal Sword, Tome of Shadow/Frost Force | 13 | Drpimpolho | Hammy
+| Staff of the Shadow Flame | Inventor's Focal Sword, AV Tome| 13 | Drpimpolho | Hammy
 | Band of Dark Dominion | Songstone of Ironforge| 3 | Dirtyy, Quixx | |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy | |
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean |
-| The Black Book | Nothing | 0 | Truxxal? |
+| The Black Book | Nothing | 0 | Truxal |
 | Mantle of Blackwing Cabal | Wrath | 2
-| Bracer's of Arcane Accuracy | Wrath | 4
-| Corn cob | | 4 
-
-
+| Bracers of Arcane Accuracy | Wrath | 4
+| Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome| 4 
 
 | Items MC | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
