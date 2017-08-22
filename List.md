@@ -12,7 +12,7 @@
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | | Eron
 | Mind Quickening Gem | Eye of the Beast | 5 | | Chillary
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
-| Neltharian's Tear | Eye of the Beat | 10 | Dirtyy |
+| Neltharion's Tear | Eye of the Beat | 10 | Dirtyy |
 | Ring of Spell Power | Songstone of Ironforge | 3 | |
 | Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | |
