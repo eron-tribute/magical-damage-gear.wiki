@@ -18,6 +18,7 @@
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy |
 | Ring of Blackrock | | 1 | | Mmejean
+| Ringo's Blizzard Boots | Dragonrider Boots | 5 | | 
 | Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho | Hammy, Trepidot |
 | Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 
 
