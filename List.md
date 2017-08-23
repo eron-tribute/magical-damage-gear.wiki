@@ -48,6 +48,7 @@
 | Gumbanski | Claw of Chromaggus | 12
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power | 13
 | Joliette | Staff of Dominance | 4
+| Letitburn | 
 | Mmejean | Cloak of the Broodlord |
 | Quixzapthl | Band of Dark Dominion | 3 |
 | Trepidot | |
