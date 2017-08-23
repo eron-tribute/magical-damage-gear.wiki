@@ -9,14 +9,14 @@
 | Band of Forced Concentration | Songstone of Ironforge | 4 | Eron |
 | The Black Book | Nothing | 0 | Truxal |
 | Bracers of Arcane Accuracy | +21 Wrath | 4 | | Trepidot |
-| Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski |
+| Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski | Berdy
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy | |
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | | Mmejean
 | Mantle of Blackwing Cabal | +30 Wrath | 2
 | Mind Quickening Gem | Eye of the Beast | 5 | | Chillary
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
-| Neltharion's Tear | Eye of the Beast | 10 | Dirtyy |
+| Neltharion's Tear | Eye of the Beast | 10 | Dirtyy | Berdy
 | Ring of Blackrock | | 1 | | Mmejean
 | Ringo's Blizzard Boots | Dragonrider Boots | 5 | | 
 | Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho | Hammy, Trepidot |
