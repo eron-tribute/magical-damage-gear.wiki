@@ -14,7 +14,7 @@
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy | |
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | | Mmejean
 | Mantle of Blackwing Cabal | +30 Wrath | 2
-| Mind Quickening Gem | Eye of the Beast | 5 | | Chillary
+| Mind Quickening Gem | Eye of the Beast | 5 | Chillary |
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy | Berdy
 | Ring of Blackrock | | 1 | | Mmejean
@@ -41,7 +41,7 @@
 | Player | Items | Score
 |---|---|---
 | Berdy | Ebony Flame Gloves | 4 |
-| Chillary | Mish'undare, Azuresong Mageblade |15
+| Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem | 20
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus | 29 |
 | Drpimpolho | Staff of Shadowflame | 13
 | Eron | Azuresong Mageblade, Band of Forced Concentration | 12
@@ -58,7 +58,7 @@
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Aug 24 | BWL | | Dirtyy, Truxal **\[Band of Dark Dominion\]**, Trepidot **\[Band of Dark Dominion\]**, Berdy , Quixx | Meme jean **\[Band of Dark Dominion\]**
+| Aug 25 | Nefarian | Chillary **\[Mind Quickening Gem\]**, Drpimpolho, Eron, Hammy, Letitburn | Dirtyy, Truxal **\[Band of Dark Dominion\]**, Trepidot **\[Band of Dark Dominion\]**, Berdy , Quixx | Meme jean **\[Band of Dark Dominion\]**
 | Aug 22 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Letitburn **\[Netherwind Crown\]** | Dirtyy, Trepidot, Quixx | Mmejean
 | Aug 22 | Ragnaros | Chillary, Drpimpolho, Eron, Hammy **\[Ring of Spellpower\]**, Letitburn | Dirtyy, Trepidot, Quixx | Mmejean
 | Aug 18 | Nefarian | Chillary, Drpimpolho, Eron, Gumbanski **\[Claw of Chromaggus\]**, Hammy **\[Mish'undare\]**, Letitburn | Dirtyy, Truxxal, Trepidot, Berdy | Mmejean  
