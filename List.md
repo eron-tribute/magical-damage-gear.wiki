@@ -5,7 +5,7 @@
 | Items BWL | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
 | Angelista's Grasp | Stormpike Cloth Girdle | 3 | |
-| Band of Dark Dominion | Songstone of Ironforge| 3 | Dirtyy, Quixx | |
+| Band of Dark Dominion | Songstone of Ironforge| 3 | Dirtyy, Quixx, Truxal, Trepidot, Memejean  | |
 | Band of Forced Concentration | Songstone of Ironforge | 4 | Eron |
 | The Black Book | Nothing | 0 | Truxal |
 | Bracers of Arcane Accuracy | +21 Wrath | 4 | | Trepidot |
