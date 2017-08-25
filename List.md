@@ -47,17 +47,18 @@
 | Eron | Azuresong Mageblade, Band of Forced Concentration | 12
 | Gumbanski | Claw of Chromaggus | 12
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power | 13
-| Joliette | Staff of Dominance | 4
+| Joliette | Staff of Dominance | 4 |
 | Letitburn | 
-| Mmejean | Cloak of the Broodlord |
+| Mmejean | Cloak of the Broodlord, Band of Dark dominion | 6 |
 | Quixzapthl | Band of Dark Dominion | 3 |
-| Trepidot | |
-| Truxal | Staff of Dominance | 4 |
+| Trepidot | Band of Dark Dominion |3|
+| Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy | 11 |
 
 ## Attendance
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Aug 24 | BWL | | Dirtyy, Truxal **\[Band of Dark Dominion\]**, Trepidot **\[Band of Dark Dominion\]**, Berdy , Quixx | Meme jean **\[Band of Dark Dominion\]**
 | Aug 22 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Letitburn **\[Netherwind Crown\]** | Dirtyy, Trepidot, Quixx | Mmejean
 | Aug 22 | Ragnaros | Chillary, Drpimpolho, Eron, Hammy **\[Ring of Spellpower\]**, Letitburn | Dirtyy, Trepidot, Quixx | Mmejean
 | Aug 18 | Nefarian | Chillary, Drpimpolho, Eron, Gumbanski **\[Claw of Chromaggus\]**, Hammy **\[Mish'undare\]**, Letitburn | Dirtyy, Truxxal, Trepidot, Berdy | Mmejean  
