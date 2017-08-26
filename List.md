@@ -1,4 +1,3 @@
-# *UNDER CONSTRUCTION*
 
 ## Items 
 
@@ -58,7 +57,7 @@
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Aug 25 | Nefarian | Chillary **\[Mind Quickening Gem\]**, Drpimpolho, Eron **\[Netherwind Robes\]**, Hammy, Letitburn | Dirtyy, Truxal **\[Band of Dark Dominion\]**, Trepidot **\[Band of Dark Dominion\]**, Berdy , Quixx | Meme jean **\[Band of Dark Dominion\]**
+| Aug 25 | Nefarian | Chillary **\[Mind Quickening Gem, Netherwind Bindings\]**, Drpimpolho, Eron **\[Netherwind Robes\]**, Hammy, Letitburn | Dirtyy, Truxal **\[Band of Dark Dominion\]**, Trepidot **\[Band of Dark Dominion\]**, Berdy , Quixx | Meme jean **\[Band of Dark Dominion\]**
 | Aug 22 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Letitburn **\[Netherwind Crown\]** | Dirtyy, Trepidot, Quixx | Mmejean
 | Aug 22 | Ragnaros | Chillary, Drpimpolho, Eron, Hammy **\[Ring of Spellpower\]**, Letitburn | Dirtyy, Trepidot, Quixx | Mmejean
 | Aug 18 | Nefarian | Chillary, Drpimpolho, Eron, Gumbanski **\[Claw of Chromaggus\]**, Hammy **\[Mish'undare\]**, Letitburn | Dirtyy, Truxxal, Trepidot, Berdy | Mmejean  
