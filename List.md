@@ -1,3 +1,12 @@
+We will be taking into account many factors when deciding who gets an item.  Here are some in no particular order:
+  * Skill
+  * Attendance
+  * Effort
+  * Seniority
+  * Wish List
+  * Equality of Distribution
+
+The following tables will help provide information to help us see attendance, equality of loot distribution, and players' wishes.  They **do not** prevent us from making subjective decisions based on the other factors.
 
 ## Items 
 
