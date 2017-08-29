@@ -37,8 +37,8 @@ The following tables provide information to help us see attendance, equality of 
 | Fire Runed Grimoire | | 1 | |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | | Eron
 | Ring of Spell Power | Songstone of Ironforge | 3 | Hammy |
-| Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | |
-| Sorcerous Dagger | Inventor's Focal Sword | 2 | |
+| Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx |
+| Sorcerous Dagger | Inventor's Focal Sword | 2 | MemeJean |
 | Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal |
 | Talisman of Ephemeral Power | Eye of the Beast | 5 | | 
 
@@ -57,8 +57,8 @@ The following tables provide information to help us see attendance, equality of 
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power | 13
 | Joliette | Staff of Dominance | 4 |
 | Letitburn | 
-| Mmejean | Cloak of the Broodlord, Band of Dark dominion | 6 |
-| Quixzapthl | Band of Dark Dominion | 3 |
+| Mmejean | Cloak of the Broodlord, Band of Dark dominion,Sorcerous Dagger | 8 |
+| Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets | 6 |
 | Trepidot | Band of Dark Dominion |3|
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy | 11 |
 
@@ -66,6 +66,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Aug 22 | Ony | | Dirtyy,Quixx, Trepidot | Memejean |
+| Aug 29 | MC | | Dirtyy,Truxal,Quixx,Trepidot | Memejean |
 | Aug 25 | Nefarian | Chillary **\[Mind Quickening Gem, Netherwind Bindings\]**, Drpimpolho, Eron **\[Netherwind Robes\]**, Hammy, Letitburn | Dirtyy, Truxal **\[Band of Dark Dominion\]**, Trepidot **\[Band of Dark Dominion\]**, Berdy , Quixx | Meme jean **\[Band of Dark Dominion\]**
 | Aug 22 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Letitburn **\[Netherwind Crown\]** | Dirtyy, Trepidot, Quixx | Mmejean
 | Aug 22 | Ragnaros | Chillary, Drpimpolho, Eron, Hammy **\[Ring of Spellpower\]**, Letitburn | Dirtyy, Trepidot, Quixx | Mmejean
