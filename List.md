@@ -62,7 +62,7 @@ The following tables provide information to help us see attendance, equality of 
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power | 13
 | Joliette | Staff of Dominance | 4 |
 | Letitburn | 
-| Mmejean | Cloak of the Broodlord, Band of Dark dominion,Sorcerous Dagger | 8 |
+| Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger | 9 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets | 6 |
 | Trepidot | Band of Dark Dominion |3|
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy | 11 |
