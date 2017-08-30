@@ -8,7 +8,8 @@ We will be taking into account many factors when deciding who gets an item.  Her
 
 The following tables provide information to help us see attendance, equality of loot distribution, and players' wishes.  They **do not** prevent us from making subjective decisions based on the other factors.
 
-## Items 
+## Items
+
 
 | Items BWL | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
@@ -42,6 +43,9 @@ The following tables provide information to help us see attendance, equality of 
 | Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal |
 | Talisman of Ephemeral Power | Eye of the Beast | 5 | | 
 
+| Items Onyxia | Upgrade From | Value | Awardees | Wish Listed By
+|---|---|---|---|---|
+| Sapphiron's Drape | Stormpike Sage's Cloak | 1 | Chillary |
 
 
 ## Tribute Gear Score
@@ -49,7 +53,7 @@ The following tables provide information to help us see attendance, equality of 
 | Player | Items | Score
 |---|---|---
 | Berdy | Ebony Flame Gloves | 4 |
-| Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem | 20
+| Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron's Drape | 21
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus | 29 |
 | Drpimpolho | Staff of Shadowflame | 13
 | Eron | Azuresong Mageblade, Band of Forced Concentration | 12
