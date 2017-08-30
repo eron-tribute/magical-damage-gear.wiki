@@ -45,7 +45,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Items Onyxia | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
-| Sapphiron's Drape | Stormpike Sage's Cloak | 1 | Chillary |
+| Sapphiron Drape | Stormpike Sage's Cloak | 1 | Chillary |
 
 
 ## Tribute Gear Score
