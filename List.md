@@ -56,7 +56,7 @@ The following tables provide information to help us see attendance, equality of 
 | Berdy | Ebony Flame Gloves | 4 |
 | Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape | 21
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus | 29 |
-| Drpimpolho | Staff of Shadowflame | 13
+| Drpimpolho | Staff of Shadowflame, Ringo's Blizzard Boots | 18
 | Eron | Azuresong Mageblade, Band of Forced Concentration | 12
 | Gumbanski | Claw of Chromaggus | 12
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power | 13
