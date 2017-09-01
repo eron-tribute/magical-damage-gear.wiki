@@ -20,7 +20,7 @@ The following tables provide information to help us see attendance, equality of 
 | Bracers of Arcane Accuracy | +21 Wrath | 4 | Truxal | Trepidot |
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski | Berdy
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean |
-| Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy | |
+| Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | |
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | | Mmejean
 | Mantle of Blackwing Cabal | +30 Wrath | 2
 | Mind Quickening Gem | Eye of the Beast | 5 | Chillary |
@@ -63,7 +63,7 @@ The following tables provide information to help us see attendance, equality of 
 | Joliette | Staff of Dominance | 4 |
 | Letitburn | 
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger | 9 |
-| Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets | 6 |
+| Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
 | Trepidot | Band of Dark Dominion |3|
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy | 11 |
 
@@ -71,7 +71,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Aug 29 | Onyxia | Chillary **\[Sapphiron Drape\]**, Drpimpolho, Eron **\[Netherwind Crown\]**, Gumbanski, Letitburn | Dirtyy,Quixx, Trepidot | Memejean |
+| Aug 31 | BWL | | Dirtyy, Berdy, Quix **\[Ebony Flame Gloves\]** , Truxal, Trepidot |
+| Aug 29 | Onyxia | Chillary **\[Sapphiron Drape\]**, Drpimpolho, Eron **\[Netherwind Crown\]**, Gumbanski, Letitburn | Dirtyy, Quixx, Trepidot | Memejean |
 | Aug 29 | Molten Core | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Dirtyy, Truxal, Quixx **\[Shash of Whispered\]** ,Trepidot | Memejean **\[Choker of Enlightenment, Sorcerous Dagger\]**|
 | Aug 25 | Nefarian | Chillary **\[Mind Quickening Gem, Netherwind Bindings\]**, Drpimpolho, Eron **\[Netherwind Robes\]**, Hammy, Letitburn | Dirtyy, Truxal **\[Band of Dark Dominion\]**, Trepidot **\[Band of Dark Dominion\]**, Berdy , Quixx | Meme jean **\[Band of Dark Dominion\]**
 | Aug 22 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Letitburn **\[Netherwind Crown\]** | Dirtyy, Trepidot, Quixx | Mmejean
