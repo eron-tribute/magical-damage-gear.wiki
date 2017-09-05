@@ -71,8 +71,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Sep 04 | Ony | | Berdy, Dirtyy, Quix, Trepidot |
-| Sep 04 | MC | | Berdy, Dirtyy, Quix, Trepidot, Truxal |
+| Sep 04 | Ony | | Berdy, Dirtyy, Quix, Trepidot | Mmejean
+| Sep 04 | MC | | Berdy, Dirtyy, Quix, Trepidot, Truxal | Mmejean
 | Aug 31 | BWL | Chillary, Drpimpolho **\[Ringo's Blizzard Boots\]**, Eron, Gumbanski, Letitburn **\[Netherwind Bindings\]** | Dirtyy, Berdy, Quix **\[Ebony Flame Gloves\]** , Truxal, Trepidot | Mmejean
 | Aug 29 | Onyxia | Chillary **\[Sapphiron Drape\]**, Drpimpolho, Eron **\[Netherwind Crown\]**, Gumbanski, Letitburn | Dirtyy, Quixx, Trepidot | Memejean |
 | Aug 29 | Molten Core | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Dirtyy, Truxal, Quixx **\[Shash of Whispered\]** ,Trepidot | Memejean **\[Choker of Enlightenment, Sorcerous Dagger\]**|
