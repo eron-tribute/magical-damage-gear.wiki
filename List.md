@@ -71,7 +71,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Sep 08 | BWL | | Berdy, Dirtyy, Quix, Trepidot **\[Mantle of Blackwing Cabal\]** **\[Shadowing Focus Staff\]**  , Truxal | Mmejean |
+| Sep 08 | BWL | | Berdy, Dirtyy, Quix **\[Nemesis Belt\]** , Trepidot **\[Mantle of Blackwing Cabal\]** **\[Shadowing Focus Staff\]**  , Truxal | Mmejean |
 | Sep 05 | Ony | Drpimpolho, Eron, Letitburn | Berdy, Dirtyy, Quix, Trepidot | Mmejean
 | Sep 05 | MC | Chillary, Drpimpolho **\[Netherwind Leggings\]**, Eron, Gumbanski, Letitburn | Berdy, Dirtyy, Quix, Trepidot, Truxal | Mmejean
 | Aug 31 | BWL | Chillary, Drpimpolho **\[Ringo's Blizzard Boots\]**, Eron, Gumbanski, Letitburn **\[Netherwind Bindings\]** | Dirtyy, Berdy, Quix **\[Ebony Flame Gloves\]** , Truxal, Trepidot | Mmejean
