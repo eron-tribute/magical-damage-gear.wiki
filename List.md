@@ -64,13 +64,14 @@ The following tables provide information to help us see attendance, equality of 
 | Letitburn | 
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger | 9 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
-| Trepidot | Band of Dark Dominion |3|
+| Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadowing Focus Staff |9|
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy | 11 |
 
 ## Attendance
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Sep 08 | BWL | | Berdy, Dirtyy, Quix, Trepidot **\[Mantle of Blackwing Cabal\]** **\[Shadowing Focus Staff\]**  , Truxal | Mmejean |
 | Sep 05 | Ony | Drpimpolho, Eron, Letitburn | Berdy, Dirtyy, Quix, Trepidot | Mmejean
 | Sep 05 | MC | Chillary, Drpimpolho **\[Netherwind Leggings\]**, Eron, Gumbanski, Letitburn | Berdy, Dirtyy, Quix, Trepidot, Truxal | Mmejean
 | Aug 31 | BWL | Chillary, Drpimpolho **\[Ringo's Blizzard Boots\]**, Eron, Gumbanski, Letitburn **\[Netherwind Bindings\]** | Dirtyy, Berdy, Quix **\[Ebony Flame Gloves\]** , Truxal, Trepidot | Mmejean
