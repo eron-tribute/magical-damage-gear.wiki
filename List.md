@@ -23,7 +23,7 @@ The following tables provide information to help us see attendance, equality of 
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | |
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | | Mmejean
 | Mantle of Blackwing Cabal | +30 Wrath | 2
-| Mind Quickening Gem | Eye of the Beast | 5 | Chillary |
+| Mind Quickening Gem | Eye of the Beast | 5 | Chillary |Letitburn
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy | Berdy
 | Ring of Blackrock | | 1 | | Mmejean
@@ -35,7 +35,7 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---|---|---|
 | Azuresong Mageblade | Inventor's Focal Sword | 8 | Chillary, Eron |
 | Choker of Enlightenment | Orb of the Darkmoon | 1 | Mmejean |
-| Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy |
+| Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy | Letitburn
 | Fire Runed Grimoire | | 1 | |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | | Eron
 | Ring of Spell Power | Songstone of Ironforge | 3 | Hammy |
