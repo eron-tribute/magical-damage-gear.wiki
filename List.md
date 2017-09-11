@@ -58,7 +58,7 @@ The following tables provide information to help us see attendance, equality of 
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus | 29 |
 | Drpimpolho | Staff of Shadowflame, Ringo's Blizzard Boots | 18
 | Eron | Azuresong Mageblade, Band of Forced Concentration | 12
-| Gumbanski | Claw of Chromaggus | 12
+| Gumbanski | Claw of Chromaggus, Mind Quickening Gem | 17
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power | 13
 | Joliette | Staff of Dominance | 4 |
 | Letitburn | 
