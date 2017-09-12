@@ -29,7 +29,7 @@ The following tables provide information to help us see attendance, equality of 
 | Ring of Blackrock | | 1 | | Mmejean
 | Ringo's Blizzard Boots | Dragonrider Boots | 5 | | 
 | Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho | Hammy, Trepidot |
-| Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 
+| Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 | Trepidot
 
 | Items MC | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
@@ -56,7 +56,7 @@ The following tables provide information to help us see attendance, equality of 
 | Berdy | Ebony Flame Gloves | 4 |
 | Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape | 21
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus | 29 |
-| Drpimpolho | Staff of Shadowflame, Ringo's Blizzard Boots | 18
+| Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots | 18
 | Eron | Azuresong Mageblade, Band of Forced Concentration | 12
 | Gumbanski | Claw of Chromaggus, Mind Quickening Gem | 17
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power | 13
@@ -64,7 +64,7 @@ The following tables provide information to help us see attendance, equality of 
 | Letitburn | 
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger | 9 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
-| Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadowing Focus Staff |9|
+| Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff |9|
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy | 11 |
 
 ## Attendance
