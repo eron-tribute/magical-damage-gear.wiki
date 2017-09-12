@@ -22,7 +22,7 @@ The following tables provide information to help us see attendance, equality of 
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | |
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | | Mmejean
-| Mantle of Blackwing Cabal | +30 Wrath | 2
+| Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot
 | Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Gumbanski |Letitburn
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy | Berdy
