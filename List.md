@@ -77,7 +77,7 @@ The following tables provide information to help us see attendance, equality of 
 | Aug 31 | BWL | Chillary, Drpimpolho **\[Ringo's Blizzard Boots\]**, Eron, Gumbanski, Letitburn **\[Netherwind Bindings\]** | Dirtyy, Berdy, Quix **\[Ebony Flame Gloves\]** , Truxal, Trepidot | Mmejean
 | Aug 29 | Onyxia | Chillary **\[Sapphiron Drape\]**, Drpimpolho, Eron **\[Netherwind Crown\]**, Gumbanski, Letitburn | Dirtyy, Quixx, Trepidot | Memejean |
 | Aug 29 | Molten Core | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Dirtyy, Truxal, Quixx **\[Shash of Whispered\]** ,Trepidot | Memejean **\[Choker of Enlightenment\]** **\[Sorcerous Dagger\]**|
-| Aug 25 | Nefarian | Chillary **\[Mind Quickening Gem, Netherwind Bindings\]**, Drpimpolho, Eron **\[Netherwind Robes\]**, Hammy, Letitburn | Dirtyy, Truxal **\[Band of Dark Dominion\]**, Trepidot **\[Band of Dark Dominion\]**, Berdy , Quixx | Meme jean **\[Band of Dark Dominion\]**
+| Aug 25 | Nefarian | Chillary **\[Mind Quickening Gem\]** **\[Netherwind Bindings\]**, Drpimpolho, Eron **\[Netherwind Robes\]**, Hammy, Letitburn | Dirtyy, Truxal **\[Band of Dark Dominion\]**, Trepidot **\[Band of Dark Dominion\]**, Berdy , Quixx | Meme jean **\[Band of Dark Dominion\]**
 | Aug 22 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Letitburn **\[Netherwind Crown\]** | Dirtyy, Trepidot, Quixx | Mmejean
 | Aug 22 | Ragnaros | Chillary, Drpimpolho, Eron, Hammy **\[Ring of Spellpower\]**, Letitburn | Dirtyy, Trepidot, Quixx | Mmejean
 | Aug 18 | Nefarian | Chillary, Drpimpolho, Eron, Gumbanski **\[Claw of Chromaggus\]**, Hammy **\[Mish'undare\]**, Letitburn | Dirtyy, Truxxal, Trepidot, Berdy | Mmejean  
