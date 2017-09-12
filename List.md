@@ -71,12 +71,12 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Sep 08 | BWL | Chillary, Drpimpolho, Eron, Gumbanski **\[Mind Quickening Gem\]** **\[Netherwind Boots\]**, Hammy, Letitburn | Berdy, Dirtyy, Quix **\[Nemesis Belt\]** , Trepidot **\[Mantle of Blackwing Cabal\]** **\[Shadowing Focus Staff\]**  , Truxal | Mmejean |
+| Sep 08 | BWL | Chillary, Drpimpolho, Eron, Gumbanski **\[Mind Quickening Gem\]** **\[Netherwind Boots\]**, Hammy, Letitburn | Berdy, Dirtyy, Quix **\[Nemesis Belt\]** , Trepidot **\[Mantle of Blackwing Cabal\]** **\[Shadow Wing Focus Staff\]**  , Truxal | Mmejean |
 | Sep 05 | Ony | Drpimpolho, Eron, Letitburn | Berdy, Dirtyy, Quix, Trepidot | Mmejean
 | Sep 05 | MC | Chillary, Drpimpolho **\[Netherwind Leggings\]**, Eron, Gumbanski, Letitburn | Berdy, Dirtyy, Quix, Trepidot, Truxal | Mmejean
 | Aug 31 | BWL | Chillary, Drpimpolho **\[Ringo's Blizzard Boots\]**, Eron, Gumbanski, Letitburn **\[Netherwind Bindings\]** | Dirtyy, Berdy, Quix **\[Ebony Flame Gloves\]** , Truxal, Trepidot | Mmejean
 | Aug 29 | Onyxia | Chillary **\[Sapphiron Drape\]**, Drpimpolho, Eron **\[Netherwind Crown\]**, Gumbanski, Letitburn | Dirtyy, Quixx, Trepidot | Memejean |
-| Aug 29 | Molten Core | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Dirtyy, Truxal, Quixx **\[Shash of Whispered\]** ,Trepidot | Memejean **\[Choker of Enlightenment, Sorcerous Dagger\]**|
+| Aug 29 | Molten Core | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Dirtyy, Truxal, Quixx **\[Shash of Whispered\]** ,Trepidot | Memejean **\[Choker of Enlightenment\]** **\[Sorcerous Dagger\]**|
 | Aug 25 | Nefarian | Chillary **\[Mind Quickening Gem, Netherwind Bindings\]**, Drpimpolho, Eron **\[Netherwind Robes\]**, Hammy, Letitburn | Dirtyy, Truxal **\[Band of Dark Dominion\]**, Trepidot **\[Band of Dark Dominion\]**, Berdy , Quixx | Meme jean **\[Band of Dark Dominion\]**
 | Aug 22 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Letitburn **\[Netherwind Crown\]** | Dirtyy, Trepidot, Quixx | Mmejean
 | Aug 22 | Ragnaros | Chillary, Drpimpolho, Eron, Hammy **\[Ring of Spellpower\]**, Letitburn | Dirtyy, Trepidot, Quixx | Mmejean
