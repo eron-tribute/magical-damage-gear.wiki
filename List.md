@@ -25,10 +25,10 @@ The following tables provide information to help us see attendance, equality of 
 | Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot
 | Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Gumbanski |Letitburn
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
-| Neltharion's Tear | Eye of the Beast | 10 | Dirtyy | Berdy
+| Neltharion's Tear | Eye of the Beast | 10 | Dirtyy | Berdy, Quix
 | Ring of Blackrock | | 1 | | Mmejean
 | Ringo's Blizzard Boots | Dragonrider Boots | 5 | | 
-| Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho | Hammy, Trepidot |
+| Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho | Hammy, Trepidot,Quix |
 | Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 | Trepidot
 
 | Items MC | Upgrade From | Value | Awardees | Wish Listed By
