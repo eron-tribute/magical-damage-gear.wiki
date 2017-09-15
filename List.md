@@ -61,7 +61,7 @@ The following tables provide information to help us see attendance, equality of 
 | Gumbanski | Claw of Chromaggus, Mind Quickening Gem | 17
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power | 13
 | Joliette | Staff of Dominance | 4 |
-| Letitburn | 
+| Letitburn | Choker of the Fire Lord | 3 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger | 9 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff |9|
@@ -71,6 +71,9 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Sep 12 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | | Mmejean
+| Sep 12 | Molten Core | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn **\[Choker of the Fire Lord\]** **\[Netherwind Leggings\]** | | Mmejean
+| Sep 12 | Molten Core | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn **\[Choker of the Fire Lord\]** **\[Netherwind Leggings\]** | | Mmejean
 | Sep 08 | BWL | Chillary, Drpimpolho, Eron, Gumbanski **\[Mind Quickening Gem\]** **\[Netherwind Boots\]**, Hammy, Letitburn | Berdy, Dirtyy, Quix **\[Nemesis Belt\]** , Trepidot **\[Mantle of Blackwing Cabal\]** **\[Shadow Wing Focus Staff\]**  , Truxal | Mmejean |
 | Sep 05 | Ony | Drpimpolho, Eron, Letitburn | Berdy, Dirtyy, Quix, Trepidot | Mmejean
 | Sep 05 | MC | Chillary, Drpimpolho **\[Netherwind Leggings\]**, Eron, Gumbanski, Letitburn | Berdy, Dirtyy, Quix, Trepidot, Truxal | Mmejean
