@@ -14,7 +14,7 @@ The following tables provide information to help us see attendance, equality of 
 | Items BWL | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
 | Angelista's Grasp | Stormpike Cloth Girdle | 3 | |
-| Band of Dark Dominion | Songstone of Ironforge| 3 | Dirtyy, Quixx, Truxal, Trepidot, Memejean  | |
+| Band of Dark Dominion | Songstone of Ironforge| 3 | Berdy, Dirtyy, Quixx, Truxal, Trepidot, Memejean  | |
 | Band of Forced Concentration | Songstone of Ironforge | 4 | Eron |
 | The Black Book | Nothing | 0 | Truxal |
 | Bracers of Arcane Accuracy | +21 Wrath | 4 | Truxal | Trepidot |
@@ -53,7 +53,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Player | Items | Score
 |---|---|---
-| Berdy | Ebony Flame Gloves | 4 |
+| Berdy | Ebony Flame Gloves, Band  of dark Dominion | 7 |
 | Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape | 21
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus | 29 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots | 18
@@ -72,7 +72,7 @@ The following tables provide information to help us see attendance, equality of 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
 | Sep 14 | Ony | | Berdy, Dirtyy, Quix, Trepidot, Truxal | Mmejean 
-| Sep 14 | BWL | | Berdy **\[Nemesis Boots\]** , Dirty, Quix, Trepidot **\[Nemesis Bracers\]** , Truxal  | Mmejean **\[Ring of Blackrock\]** **\[Mantle of Blackwing Cabal\]**
+| Sep 14 | BWL | | Berdy **\[Nemesis Boots\]  ** **\[Band of Dark Dominion\]**  , Dirty, Quix, Trepidot **\[Nemesis Bracers\]** , Truxal  | Mmejean **\[Ring of Blackrock\]** **\[Mantle of Blackwing Cabal\]**
 | Sep 11 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Berdy, Dirtyy, Quixzapthl, Trepidot,  | Mmejean
 | Sep 11 | Molten Core | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn **\[Choker of the Fire Lord\]** **\[Netherwind Leggings\]** | Berdy, Dirtyy, Quixzapthl, Trepidot  | Mmejean
 | Sep 08 | BWL | Chillary, Drpimpolho, Eron, Gumbanski **\[Mind Quickening Gem\]** **\[Netherwind Boots\]**, Hammy, Letitburn | Berdy, Dirtyy, Quix **\[Nemesis Belt\]** , Trepidot **\[Mantle of Blackwing Cabal\]** **\[Shadow Wing Focus Staff\]**  , Truxal | Mmejean |
