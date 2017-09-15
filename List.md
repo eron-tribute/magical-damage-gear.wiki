@@ -35,10 +35,10 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---|---|---|
 | Azuresong Mageblade | Inventor's Focal Sword | 8 | Chillary, Eron |
 | Choker of Enlightenment | Orb of the Darkmoon | 1 | Mmejean |
-| Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy | Letitburn
+| Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn |
 | Fire Runed Grimoire | | 1 | |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | | Eron
-| Ring of Spell Power | Songstone of Ironforge | 3 | Hammy |
+| Ring of Spell Power | Songstone of Ironforge | 3 | Hammy | Letitburn
 | Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | MemeJean |
 | Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal |
