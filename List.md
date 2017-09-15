@@ -62,7 +62,7 @@ The following tables provide information to help us see attendance, equality of 
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power | 13
 | Joliette | Staff of Dominance | 4 |
 | Letitburn | Choker of the Fire Lord | 3 |
-| Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger | 9 |
+| Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock | 13 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff |9|
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy | 11 |
@@ -72,7 +72,7 @@ The following tables provide information to help us see attendance, equality of 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
 | Sep 14 | Ony | | Berdy, Dirtyy, Quix, Trepidot, Truxal | Mmejean 
-| Sep 14 | BWL | | Berdy **\[Nemesis Boots\]** , Dirty, Quix, Trepidot **\[Nemesis Bracers\]** , Truxal  | Mmejean **\[Ring of Blackrock\]**
+| Sep 14 | BWL | | Berdy **\[Nemesis Boots\]** , Dirty, Quix, Trepidot **\[Nemesis Bracers\]** , Truxal  | Mmejean **\[Ring of Blackrock\]** **\[Mantle of Blackwing Cabal\]**
 | Sep 11 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Berdy, Dirtyy, Quixzapthl, Trepidot,  | Mmejean
 | Sep 11 | Molten Core | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn **\[Choker of the Fire Lord\]** **\[Netherwind Leggings\]** | Berdy, Dirtyy, Quixzapthl, Trepidot  | Mmejean
 | Sep 08 | BWL | Chillary, Drpimpolho, Eron, Gumbanski **\[Mind Quickening Gem\]** **\[Netherwind Boots\]**, Hammy, Letitburn | Berdy, Dirtyy, Quix **\[Nemesis Belt\]** , Trepidot **\[Mantle of Blackwing Cabal\]** **\[Shadow Wing Focus Staff\]**  , Truxal | Mmejean |
