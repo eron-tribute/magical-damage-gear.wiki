@@ -59,7 +59,7 @@ The following tables provide information to help us see attendance, equality of 
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots | 18
 | Eron | Azuresong Mageblade, Band of Forced Concentration | 12
 | Gumbanski | Claw of Chromaggus, Mind Quickening Gem | 17
-| Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power | 13
+| Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots | 18
 | Joliette | Staff of Dominance | 4 |
 | Letitburn | Choker of the Fire Lord | 3 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock | 13 |
