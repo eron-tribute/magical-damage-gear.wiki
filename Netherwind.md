@@ -3,7 +3,7 @@
 | Head | Drpimpolho, Eron, Gumbanski, Hammy, Joliette, Letitburn, Lyanna
 | Shoulders | Joliette
 | Chest | Eron
-| Wrists | Chillary, Gumbanski, Letitburn
+| Wrists | Chillary, Drpimpolho, Gumbanski, Letitburn
 | Hands | Gumbanski
 | Waist |	
 | Legs | Drpimpolho, Eron, Hammy, Gumbanski, Joliette
