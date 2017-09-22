@@ -71,8 +71,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Sep 18 | MC  |  | Berdy, Dirtyy, Quix, Trepidot | Mmejean
-| Sep 15 | Ony | Chillary, Drpimpolho (as alt), Eron, Gumbanski, Hammy, Letitburn | Berdy, Dirtyy, Quix, Trepidot, Truxal | Mmejean 
+| Sep 18 | MC  | Chillary, Drpimpolho (as alt), Eron, Gumbanski, Hammy, Letitburn  | Berdy, Dirtyy, Quix, Trepidot | Mmejean
+| Sep 15 | Ony | | Berdy, Dirtyy, Quix, Trepidot, Truxal | Mmejean 
 | Sep 15 | BWL | Chillary, Drpimpolho **\[Netherwind Bindings\]**, Eron, Gumbanski, Hammy **\[Ringo's Blizzard Boots\]**, Letitburn | Berdy **\[Nemesis Boots\]  ** **\[Band of Dark Dominion\]**  , Dirty, Quix, Trepidot **\[Nemesis Bracers\]** , Truxal  | Mmejean **\[Ring of Blackrock\]** **\[Mantle of Blackwing Cabal\]**
 | Sep 12 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Berdy, Dirtyy, Quixzapthl, Trepidot,  | Mmejean
 | Sep 12 | Molten Core | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn **\[Choker of the Fire Lord\]** **\[Netherwind Leggings\]** | Berdy, Dirtyy, Quixzapthl, Trepidot  | Mmejean
