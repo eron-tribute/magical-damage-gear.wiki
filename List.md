@@ -71,6 +71,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Sep 21 | BWL | | Berdy, Dirtyy, Trepidot, Truxal | Mmejean
 | Sep 19 | Onyxia | Chillary, Drpimpolho, Eron, Hammy | | Mmejean
 | Sep 19 | Ragnaros  | Chillary, Drpimpolho (as alt), Eron, Gumbanski, Hammy, Letitburn  | Berdy, Dirtyy, Quix, Trepidot | Mmejean
 | Sep 15 | Ony | Chillary, Eron, Gumbanski, Hammy, Letitburn | Berdy, Dirtyy, Quix, Trepidot, Truxal | Mmejean 
