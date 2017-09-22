@@ -1,10 +1,10 @@
 | Slot | Awardees
 |---|---|
 | Head | Drpimpolho, Eron, Gumbanski, Hammy, Joliette, Letitburn, Lyanna
-| Shoulders | Joliette
+| Shoulders | Gumbanski, Joliette
 | Chest | Eron
 | Wrists | Chillary, Drpimpolho, Gumbanski, Letitburn
 | Hands | Gumbanski
-| Waist |	
+| Waist | Gumbanski
 | Legs | Drpimpolho, Eron, Hammy, Gumbanski, Joliette, Letitburn
 | Feet | Gumbanski	
