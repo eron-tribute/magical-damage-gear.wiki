@@ -19,15 +19,15 @@ The following tables provide information to help us see attendance, equality of 
 | The Black Book | Nothing | 0 | Truxal |
 | Bracers of Arcane Accuracy | +21 Wrath | 4 | Truxal | Trepidot |
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski | Berdy
-| Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean |
+| Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean, Mmejean |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | |
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | | Mmejean
-| Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean
+| Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho
 | Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Gumbanski |Letitburn
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
-| Neltharion's Tear | Eye of the Beast | 10 | Dirtyy | Berdy, Quix
+| Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Eron | Berdy, Quix
 | Ring of Blackrock | | 1 | Mmejean | 
-| Ringo's Blizzard Boots | Dragonrider Boots | 5 | | 
+| Ringo's Blizzard Boots | Dragonrider Boots | 5 | Drpimpolho, Hammy, Chillary | 
 | Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho | Hammy, Trepidot,Quix |
 | Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 | Trepidot
 
@@ -54,12 +54,12 @@ The following tables provide information to help us see attendance, equality of 
 | Player | Items | Score
 |---|---|---
 | Berdy | Ebony Flame Gloves, Band  of dark Dominion | 7 |
-| Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape | 21
+| Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape, Ringo's Blizzard Boots | 26
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus | 29 |
-| Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots | 18
-| Eron | Azuresong Mageblade, Band of Forced Concentration | 12
+| Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal | 20
+| Eron | Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear | 22
 | Gumbanski | Claw of Chromaggus, Mind Quickening Gem | 17
-| Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots | 18
+| Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord | 21
 | Joliette | Staff of Dominance | 4 |
 | Letitburn | Choker of the Fire Lord | 3 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock | 13 |
@@ -71,7 +71,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Sep 21 | BWL | | Berdy, Dirtyy, Trepidot, Truxal | Mmejean
+| Sep 22 | BWL | Chillary **\[Ringo's Blizzard Boots\]**, Drpimpolho **\[Mantle of the Blackwing Cabal\]**, Eron **\[Neltharian's Tear\]**, Gumbanski, Hammy **\[Cloak of the Broodlord\]**, Letitburn | Berdy, Dirtyy, Trepidot, Truxal | Mmejean
 | Sep 19 | Onyxia | Chillary, Drpimpolho, Eron, Hammy | | Mmejean
 | Sep 19 | Ragnaros  | Chillary, Drpimpolho (as alt), Eron, Gumbanski, Hammy, Letitburn  | Berdy, Dirtyy, Quix, Trepidot | Mmejean
 | Sep 15 | Ony | Chillary, Eron, Gumbanski, Hammy, Letitburn | Berdy, Dirtyy, Quix, Trepidot, Truxal | Mmejean 
