@@ -46,7 +46,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Items Onyxia | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
-| Sapphiron Drape | Stormpike Sage's Cloak | 1 | Chillary |
+| Sapphiron Drape | Stormpike Sage's Cloak | 1 | Gumbanski, Chillary |
 
 
 ## Tribute Gear Score
@@ -58,7 +58,7 @@ The following tables provide information to help us see attendance, equality of 
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus | 29 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal | 20
 | Eron | Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear | 22
-| Gumbanski | Claw of Chromaggus, Mind Quickening Gem | 17
+| Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem | 18
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord | 21
 | Joliette | Staff of Dominance | 4 |
 | Letitburn | Choker of the Fire Lord | 3 |
