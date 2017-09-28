@@ -39,10 +39,10 @@ The following tables provide information to help us see attendance, equality of 
 | Fire Runed Grimoire | | 1 | |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | | Eron
 | Ring of Spell Power | Songstone of Ironforge | 3 | Hammy | Letitburn
-| Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx |
+| Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx,Trepidot |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | MemeJean |
 | Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal |
-| Talisman of Ephemeral Power | Eye of the Beast | 5 | | 
+| Talisman of Ephemeral Power | Eye of the Beast | 5 | Trepidot | 
 
 | Items Onyxia | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
@@ -64,13 +64,14 @@ The following tables provide information to help us see attendance, equality of 
 | Letitburn | Choker of the Fire Lord | 3 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock | 13 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
-| Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff |9|
+| Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP,Shash of Whipsered secrets  |17|
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy | 11 |
 
 ## Attendance
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Sep 25 | MC | | Berdy, Trepidot **\[Ephemeral Power\]** **\[Shash of whispered secrets\]**, Quix | Mmejean
 | Sep 22 | BWL | Chillary **\[Ringo's Blizzard Boots\]**, Drpimpolho **\[Mantle of the Blackwing Cabal\]**, Eron **\[Neltharian's Tear\]**, Gumbanski **\[Netherwind Belt\] \[Netherwind Mantle\]**, Hammy **\[Cloak of the Broodlord\]**, Letitburn | Berdy, Dirtyy, Trepidot, Truxal | Mmejean
 | Sep 19 | Onyxia | Chillary, Drpimpolho, Eron, Hammy | | Mmejean
 | Sep 19 | Ragnaros  | Chillary, Drpimpolho (as alt), Eron, Gumbanski, Hammy, Letitburn  | Berdy, Dirtyy, Quix, Trepidot | Mmejean
