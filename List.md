@@ -71,7 +71,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Sep 25 | MC | | Berdy, Trepidot **\[Ephemeral Power\]** **\[Shash of whispered secrets\]**, Quix | Mmejean
+| Sep 26 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Letitburn | | Mmejean
+| Sep 26 | MC | Chillary, Drpimpolho, Eron, Hammy, Letitburn | Berdy, Trepidot **\[Ephemeral Power\]** **\[Shash of whispered secrets\]**, Quix | Mmejean
 | Sep 22 | BWL | Chillary **\[Ringo's Blizzard Boots\]**, Drpimpolho **\[Mantle of the Blackwing Cabal\]**, Eron **\[Neltharian's Tear\]**, Gumbanski **\[Netherwind Belt\] \[Netherwind Mantle\]**, Hammy **\[Cloak of the Broodlord\]**, Letitburn | Berdy, Dirtyy, Trepidot, Truxal | Mmejean
 | Sep 19 | Onyxia | Chillary, Drpimpolho, Eron, Hammy | | Mmejean
 | Sep 19 | Ragnaros  | Chillary, Drpimpolho (as alt), Eron, Gumbanski, Hammy, Letitburn  | Berdy, Dirtyy, Quix, Trepidot | Mmejean
