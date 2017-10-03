@@ -41,7 +41,7 @@ The following tables provide information to help us see attendance, equality of 
 | Ring of Spell Power | Songstone of Ironforge | 3 | Hammy | Letitburn
 | Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx,Trepidot |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | MemeJean |
-| Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal |
+| Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal, Hammy |
 | Talisman of Ephemeral Power | Eye of the Beast | 5 | Trepidot | 
 
 | Items Onyxia | Upgrade From | Value | Awardees | Wish Listed By
@@ -59,7 +59,7 @@ The following tables provide information to help us see attendance, equality of 
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal | 20
 | Eron | Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear | 22
 | Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem | 18
-| Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord | 21
+| Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance | 25
 | Joliette | Staff of Dominance | 4 |
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal | 5 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock | 13 |
@@ -72,7 +72,7 @@ The following tables provide information to help us see attendance, equality of 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
 | Oct 3 | Onyxia | Eron, Gumbanski, Hammy, Letitburn | | Mmejean
-| Oct 3 | Ragnaros | Drpimpolho (as alt), Eron (as alt), Gumbanski, Hammy, Letitburn | | Mmejean
+| Oct 3 | Ragnaros | Drpimpolho (as alt), Eron (as alt), Gumbanski, Hammy **\[Staff of Dominance\]**, Letitburn | | Mmejean
 | Sep 29 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn | Dirtyy **\[Nemesis Skullcap\]**, Quix, Trepidot | Mmejean
 | Sep 29 | BWL | Chillary, Drpimpolho, Eron, Gumbanski, Hammy **\[Netherwind Bindings\]**, Letitburn **\[Mantle of the Blackwing Cabal\]** | Berdy, Dirtyy, Quix, Trepidot **\[Nemesis Belt\]** **\[Nemesis Boots\]** , Truxal | Mmejean
 | Sep 26 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Letitburn | | Mmejean
