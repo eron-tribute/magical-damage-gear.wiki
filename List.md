@@ -53,7 +53,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Player | Items | Score
 |---|---|---
-| Berdy | Ebony Flame Gloves, Band  of dark Dominion | 7 |
+| Berdy | Ebony Flame Gloves, Band of Dark Dominion | 7 |
 | Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape, Ringo's Blizzard Boots | 26
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus | 29 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal | 20
@@ -71,7 +71,9 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Sep 29 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn | Dirtyy **\[Nemesis Skullcap\]** , Quix, Trepidot | Mmejean
+| Oct 3 | Onyxia | Eron, Gumbanski, Hammy, Letitburn | | Mmejean
+| Oct 3 | Ragnaros | Drpimpolho (as alt), Eron (as alt), Gumbanski, Hammy, Letitburn | | Mmejean
+| Sep 29 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn | Dirtyy **\[Nemesis Skullcap\]**, Quix, Trepidot | Mmejean
 | Sep 29 | BWL | Chillary, Drpimpolho, Eron, Gumbanski, Hammy **\[Netherwind Bindings\]**, Letitburn **\[Mantle of the Blackwing Cabal\]** | Berdy, Dirtyy, Quix, Trepidot **\[Nemesis Belt\]** **\[Nemesis Boots\]** , Truxal | Mmejean
 | Sep 26 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Letitburn | | Mmejean
 | Sep 26 | MC | Chillary, Drpimpolho, Eron, Hammy, Letitburn | Berdy, Trepidot **\[Ephemeral Power\]** **\[Shash of whispered secrets\]**, Quix | Mmejean
