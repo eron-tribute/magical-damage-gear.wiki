@@ -71,8 +71,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Sep 29 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn | | Mmejean
-| Sep 29 | BWL | Chillary, Drpimpolho, Eron, Gumbanski, Hammy **\[Netherwind Bindings\]**, Letitburn **\[Mantle of the Blackwing Cabal\]** | | Mmejean
+| Sep 29 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn | Dirtyy **\[Nemesis Skullcap\]** , Quix, Trepidot | Mmejean
+| Sep 29 | BWL | Chillary, Drpimpolho, Eron, Gumbanski, Hammy **\[Netherwind Bindings\]**, Letitburn **\[Mantle of the Blackwing Cabal\]** | Berdy, Dirtyy, Quix, Trepidot **\[Nemesis Belt\]** **\[Nemesis Boots\]** , Truxal | Mmejean
 | Sep 26 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Letitburn | | Mmejean
 | Sep 26 | MC | Chillary, Drpimpolho, Eron, Hammy, Letitburn | Berdy, Trepidot **\[Ephemeral Power\]** **\[Shash of whispered secrets\]**, Quix | Mmejean
 | Sep 22 | BWL | Chillary **\[Ringo's Blizzard Boots\]**, Drpimpolho **\[Mantle of the Blackwing Cabal\]**, Eron **\[Neltharian's Tear\]**, Gumbanski **\[Netherwind Belt\] \[Netherwind Mantle\]**, Hammy **\[Cloak of the Broodlord\]**, Letitburn | Berdy, Dirtyy, Trepidot, Truxal | Mmejean
