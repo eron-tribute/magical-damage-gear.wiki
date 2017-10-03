@@ -22,7 +22,7 @@ The following tables provide information to help us see attendance, equality of 
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean, Mmejean |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | |
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | | Mmejean
-| Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho
+| Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn
 | Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Gumbanski |Letitburn
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Eron | Berdy, Quix
@@ -61,7 +61,7 @@ The following tables provide information to help us see attendance, equality of 
 | Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem | 18
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord | 21
 | Joliette | Staff of Dominance | 4 |
-| Letitburn | Choker of the Fire Lord | 3 |
+| Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal | 5 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock | 13 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP,Shash of Whipsered secrets  |17|
@@ -71,6 +71,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Sep 29 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn | | Mmejean
+| Sep 29 | BWL | Chillary, Drpimpolho, Eron, Gumbanski, Hammy **\[Netherwind Bindings\]**, Letitburn **\[Mantle of the Blackwing Cabal\]** | | Mmejean
 | Sep 26 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Letitburn | | Mmejean
 | Sep 26 | MC | Chillary, Drpimpolho, Eron, Hammy, Letitburn | Berdy, Trepidot **\[Ephemeral Power\]** **\[Shash of whispered secrets\]**, Quix | Mmejean
 | Sep 22 | BWL | Chillary **\[Ringo's Blizzard Boots\]**, Drpimpolho **\[Mantle of the Blackwing Cabal\]**, Eron **\[Neltharian's Tear\]**, Gumbanski **\[Netherwind Belt\] \[Netherwind Mantle\]**, Hammy **\[Cloak of the Broodlord\]**, Letitburn | Berdy, Dirtyy, Trepidot, Truxal | Mmejean
