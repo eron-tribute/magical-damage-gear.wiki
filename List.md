@@ -60,7 +60,6 @@ The following tables provide information to help us see attendance, equality of 
 | Eron | Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear | 22
 | Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem | 18
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance | 25
-| Joliette | Staff of Dominance | 4 |
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal | 5 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock | 13 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
