@@ -70,8 +70,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Oct 3 | Onyxia | Eron, Gumbanski, Hammy, Letitburn |Berdy,Quix,Trepidot | Mmejean
-| Oct 3 | Ragnaros | Drpimpolho (as alt), Eron (as alt), Gumbanski, Hammy **\[Staff of Dominance\]**, Letitburn | | Mmejean
+| Oct 3 | Onyxia | Eron, Gumbanski, Hammy, Letitburn | Berdy,Dirtyy(Alt),Quix,Trepidot | Mmejean
+| Oct 3 | Ragnaros | Drpimpolho (as alt), Eron (as alt), Gumbanski, Hammy **\[Staff of Dominance\]**, Letitburn | Berdy,Dirtyy(Alt),Quix,Trepidot | Mmejean
 | Sep 29 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn | Dirtyy **\[Nemesis Skullcap\]**, Quix, Trepidot | Mmejean
 | Sep 29 | BWL | Chillary, Drpimpolho, Eron, Gumbanski, Hammy **\[Netherwind Bindings\]**, Letitburn **\[Mantle of the Blackwing Cabal\]** | Berdy, Dirtyy, Quix, Trepidot **\[Nemesis Belt\]** **\[Nemesis Boots\]** , Truxal | Mmejean
 | Sep 26 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Letitburn | | Mmejean
