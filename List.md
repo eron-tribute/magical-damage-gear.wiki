@@ -13,7 +13,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Items BWL | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
-| Angelista's Grasp | Stormpike Cloth Girdle | 3 | |
+| Angelista's Grasp | Stormpike Cloth Girdle | 3 | Trux, |
 | Band of Dark Dominion | Songstone of Ironforge| 3 | Berdy, Dirtyy, Quixx, Truxal, Trepidot, Memejean  | |
 | Band of Forced Concentration | Songstone of Ironforge | 4 | Eron |
 | The Black Book | Nothing | 0 | Truxal |
@@ -25,7 +25,7 @@ The following tables provide information to help us see attendance, equality of 
 | Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn
 | Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Gumbanski |Letitburn
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
-| Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Eron | Berdy, Quix
+| Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Truxal, Eron | Berdy, Quix
 | Ring of Blackrock | | 1 | Mmejean | 
 | Ringo's Blizzard Boots | Dragonrider Boots | 5 | Drpimpolho, Hammy, Chillary | 
 | Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho | Hammy, Trepidot,Quix |
@@ -64,12 +64,14 @@ The following tables provide information to help us see attendance, equality of 
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock | 13 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP,Shash of Whipsered secrets  |17|
-| Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy | 11 |
+| Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy, Angelista Grasp, Neltharion's Tear | 24 |
 
 ## Attendance
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Oct 5 | Ony | | Dirtyy, Quix, Trepidot, Truxal | Mmejean 
+| Oct 5 | BWL | | Berdy, Dirtyy**\[Nemesis Gloves\]** ,Quix, Trepidot, Truxal **\[Angelista's Grap\]** **\[Neltharion's Tear\]** | Mmejean
 | Oct 3 | Onyxia | Eron, Gumbanski, Hammy, Letitburn | Berdy,Dirtyy(Alt),Quix,Trepidot | Mmejean
 | Oct 3 | Ragnaros | Drpimpolho (as alt), Eron (as alt), Gumbanski, Hammy **\[Staff of Dominance\]**, Letitburn | Berdy,Dirtyy(Alt),Quix,Trepidot | Mmejean
 | Sep 29 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn | Dirtyy **\[Nemesis Skullcap\]**, Quix, Trepidot | Mmejean
