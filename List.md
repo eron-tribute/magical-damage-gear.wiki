@@ -71,7 +71,7 @@ The following tables provide information to help us see attendance, equality of 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
 | Oct 5 | Ony | | Dirtyy, Quix, Trepidot, Truxal | Mmejean 
-| Oct 5 | BWL | | Berdy, Dirtyy**\[Nemesis Gloves\]** ,Quix, Trepidot, Truxal **\[Angelista's Grap\]** **\[Neltharion's Tear\]** | Mmejean
+| Oct 5 | BWL | | Berdy, Dirtyy **\[Nemesis Gloves\]** ,Quix, Trepidot, Truxal **\[Angelista's Grap\]** **\[Neltharion's Tear\]** | Mmejean
 | Oct 3 | Onyxia | Eron, Gumbanski, Hammy, Letitburn | Berdy,Dirtyy(Alt),Quix,Trepidot | Mmejean
 | Oct 3 | Ragnaros | Drpimpolho (as alt), Eron (as alt), Gumbanski, Hammy **\[Staff of Dominance\]**, Letitburn | Berdy,Dirtyy(Alt),Quix,Trepidot | Mmejean
 | Sep 29 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn | Dirtyy **\[Nemesis Skullcap\]**, Quix, Trepidot | Mmejean
