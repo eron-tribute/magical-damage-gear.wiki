@@ -13,7 +13,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Items BWL | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
-| Angelista's Grasp | Stormpike Cloth Girdle | 3 | Trux, |
+| Angelista's Grasp | Stormpike Cloth Girdle | 3 | Trux |
 | Band of Dark Dominion | Songstone of Ironforge| 3 | Berdy, Dirtyy, Quixx, Truxal, Trepidot, Memejean  | |
 | Band of Forced Concentration | Songstone of Ironforge | 4 | Eron |
 | The Black Book | Nothing | 0 | Truxal |
@@ -24,7 +24,7 @@ The following tables provide information to help us see attendance, equality of 
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | | Mmejean
 | Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn
 | Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Gumbanski |Letitburn
-| Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy | Eron
+| Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy, Letitburn | Eron
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Truxal, Eron | Berdy, Quix
 | Ring of Blackrock | | 1 | Mmejean | 
 | Ringo's Blizzard Boots | Dragonrider Boots | 5 | Drpimpolho, Hammy, Chillary | 
@@ -36,7 +36,6 @@ The following tables provide information to help us see attendance, equality of 
 | Azuresong Mageblade | Inventor's Focal Sword | 8 | Chillary, Eron |
 | Choker of Enlightenment | Orb of the Darkmoon | 1 | Mmejean |
 | Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn |
-| Fire Runed Grimoire | | 1 | |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | | Eron
 | Ring of Spell Power | Songstone of Ironforge | 3 | Hammy | Letitburn
 | Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx,Trepidot |
@@ -60,7 +59,7 @@ The following tables provide information to help us see attendance, equality of 
 | Eron | Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear | 22
 | Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem | 18
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance | 25
-| Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal | 5 |
+| Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mantle of the Blackwing Cabal | 12 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock | 13 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP,Shash of Whipsered secrets  |17|
@@ -71,7 +70,7 @@ The following tables provide information to help us see attendance, equality of 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
 | Oct 5 | Ony | | Dirtyy, Quix, Trepidot, Truxal | Mmejean 
-| Oct 5 | BWL | | Berdy, Dirtyy **\[Nemesis Gloves\]** ,Quix, Trepidot, Truxal **\[Angelista's Grap\]** **\[Neltharion's Tear\]** | Mmejean
+| Oct 5 | BWL | Chillary **\[Nethwerind Belt\]**, Eron, Gumbanski, Hammy, Letitburn **\[Mish'undare\]** | Berdy, Dirtyy **\[Nemesis Gloves\]** ,Quix, Trepidot, Truxal **\[Angelista's Grap\]** **\[Neltharion's Tear\]** | Mmejean
 | Oct 3 | Onyxia | Eron, Gumbanski, Hammy, Letitburn | Berdy,Dirtyy(Alt),Quix,Trepidot | Mmejean
 | Oct 3 | Ragnaros | Drpimpolho (as alt), Eron (as alt), Gumbanski, Hammy **\[Staff of Dominance\]**, Letitburn | Berdy,Dirtyy(Alt),Quix,Trepidot | Mmejean
 | Sep 29 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn | Dirtyy **\[Nemesis Skullcap\]**, Quix, Trepidot | Mmejean
