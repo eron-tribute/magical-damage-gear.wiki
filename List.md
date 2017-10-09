@@ -35,18 +35,19 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---|---|---|
 | Azuresong Mageblade | Inventor's Focal Sword | 8 | Chillary, Eron |
 | Choker of Enlightenment | Orb of the Darkmoon | 1 | Mmejean |
-| Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn |
+| Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn, Eron* |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | | Eron
 | Ring of Spell Power | Songstone of Ironforge | 3 | Hammy | Letitburn
 | Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx,Trepidot |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | MemeJean |
 | Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal, Hammy |
-| Talisman of Ephemeral Power | Eye of the Beast | 5 | Trepidot | 
+| Talisman of Ephemeral Power | Eye of the Beast | 5 | Truxal*, Trepidot | 
 
 | Items Onyxia | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
 | Sapphiron Drape | Stormpike Sage's Cloak | 1 | Gumbanski, Chillary |
 
+* Received outside of Tribute's raids
 
 ## Tribute Gear Score
 
