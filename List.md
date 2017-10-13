@@ -23,7 +23,7 @@ The following tables provide information to help us see attendance, equality of 
 | The Black Book | Nothing | 0 | Truxal |
 | Bracers of Arcane Accuracy | +21 Wrath | 4 | Truxal | Trepidot |
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski | Berdy
-| Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean, Mmejean |
+| Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean, Hammy |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | |
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | Mmejean,Dirtyy |
 | Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn
