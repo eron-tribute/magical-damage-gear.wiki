@@ -71,10 +71,10 @@ The following tables provide information to help us see attendance, equality of 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
 | Oct 13 | BWL | Drpimpolho **\[Mind Quickening Gem\]** Eron, Gumbanski, Hammy | Berdy, Dirtyy **\[Firemaw's Clutch\]** , Quix, Trepidot **\[Mish'undare\]**, Truxal **\[Nemesis Robe\]** |Mmejean 
-| Oct 9 | Ony | | Dirtyy(Alt), Quix, Trepidot, Truxal | Mmejean |
-| Oct 9 |  Ragnaros | | Berdy, Dirtyy(Alt), Quix, Trepidot, Truxal | Mmejean |
-| Oct 5 | Ony | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Dirtyy, Quix, Trepidot, Truxal | Mmejean 
-| Oct 5 | BWL | Chillary **\[Nethwerind Belt\]**, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn **\[Mish'undare\]** | Berdy, Dirtyy **\[Nemesis Gloves\]** ,Quix, Trepidot, Truxal **\[Angelista's Grap\]** **\[Neltharion's Tear\]** | Mmejean
+| Oct 10 | Ony | Chillary, Drpimpolho, Eron, Gumbanski | Dirtyy(Alt), Quix, Trepidot, Truxal | Mmejean |
+| Oct 10|  Ragnaros | Chillary, Drpimpolho, Eron (as alt), Gumbanski, Letitburn | Berdy, Dirtyy(Alt), Quix, Trepidot, Truxal | Mmejean |
+| Oct 6 | Ony | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Dirtyy, Quix, Trepidot, Truxal | Mmejean 
+| Oct 6 | BWL | Chillary **\[Nethwerind Belt\]**, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn **\[Mish'undare\]** | Berdy, Dirtyy **\[Nemesis Gloves\]** ,Quix, Trepidot, Truxal **\[Angelista's Grap\]** **\[Neltharion's Tear\]** | Mmejean
 | Oct 3 | Onyxia | Eron, Gumbanski, Hammy, Letitburn | Berdy,Dirtyy(Alt),Quix,Trepidot | Mmejean
 | Oct 3 | Ragnaros | Drpimpolho (as alt), Eron (as alt), Gumbanski, Hammy **\[Staff of Dominance\]**, Letitburn | Berdy,Dirtyy(Alt),Quix,Trepidot | Mmejean
 | Sep 29 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn | Dirtyy **\[Nemesis Skullcap\]**, Quix, Trepidot | Mmejean
