@@ -23,8 +23,8 @@ The following tables provide information to help us see attendance, equality of 
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | |
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | Mmejean,Dirtyy |
 | Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn
-| Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Gumbanski |Letitburn
-| Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy, Letitburn | Eron
+| Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Drpimpolho, Gumbanski |Letitburn
+| Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy, Letitburn, Trepidot | Eron
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Truxal, Eron | Berdy, Quix
 | Ring of Blackrock | | 1 | Mmejean | 
 | Ringo's Blizzard Boots | Dragonrider Boots | 5 | Drpimpolho, Hammy, Chillary | 
@@ -56,21 +56,21 @@ The following tables provide information to help us see attendance, equality of 
 | Berdy | Ebony Flame Gloves, Band of Dark Dominion | 7 |
 | Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape, Ringo's Blizzard Boots | 26
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch | 33 |
-| Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal | 20
+| Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem | 25
 | Eron | Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear | 22
 | Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem | 18
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance | 25
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare | 12 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 17 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
-| Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP,Shash of Whipsered secrets  |17|
+| Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare | 24 |
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy, Angelista Grasp, Neltharion's Tear | 24 |
 
 ## Attendance
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Oct 13 | BWL | Drpimpolho **\[Mind Quickening Gem\]** Eron, Gumbanski, Hammy | Berdy, Dirtyy **\[Firemaw's Clutch\]** , Quix, Trepidot, Truxal **\[Nemesis Robe\]** |Mmejean 
+| Oct 13 | BWL | Drpimpolho **\[Mind Quickening Gem\]** Eron, Gumbanski, Hammy | Berdy, Dirtyy **\[Firemaw's Clutch\]** , Quix, Trepidot **\[Mish'undare\]**, Truxal **\[Nemesis Robe\]** |Mmejean 
 | Oct 9 | Ony | | Dirtyy(Alt), Quix, Trepidot, Truxal | Mmejean |
 | Oct 9 |  Ragnaros | | Berdy, Dirtyy(Alt), Quix, Trepidot, Truxal | Mmejean |
 | Oct 5 | Ony | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Dirtyy, Quix, Trepidot, Truxal | Mmejean 
