@@ -21,7 +21,7 @@ The following tables provide information to help us see attendance, equality of 
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski | Berdy
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean, Mmejean |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | |
-| Firemaw's Clutch | Stormpike Cloth Girdle | 4 | Mmejean |
+| Firemaw's Clutch | Stormpike Cloth Girdle | 4 | Mmejean,Dirtyy |
 | Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn
 | Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Gumbanski |Letitburn
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy, Letitburn | Eron
@@ -55,7 +55,7 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---
 | Berdy | Ebony Flame Gloves, Band of Dark Dominion | 7 |
 | Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape, Ringo's Blizzard Boots | 26
-| Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus | 29 |
+| Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch | 33 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal | 20
 | Eron | Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear | 22
 | Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem | 18
@@ -70,6 +70,9 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Oct 12 | BWL |  | Berdy, Dirtyy **\[Firemaw's Clutch\]** , Quix, Trepidot, Truxal **\[Nemesis Robe\]** |Mmejean 
+| Oct 9 | Ony | | Dirtyy(Alt), Quix, Trepidot, Truxal | Mmejean |
+| Oct 9 |  Ragnaros | | Berdy, Dirtyy(Alt), Quix, Trepidot, Truxal | Mmejean |
 | Oct 5 | Ony | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Dirtyy, Quix, Trepidot, Truxal | Mmejean 
 | Oct 5 | BWL | Chillary **\[Nethwerind Belt\]**, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn **\[Mish'undare\]** | Berdy, Dirtyy **\[Nemesis Gloves\]** ,Quix, Trepidot, Truxal **\[Angelista's Grap\]** **\[Neltharion's Tear\]** | Mmejean
 | Oct 3 | Onyxia | Eron, Gumbanski, Hammy, Letitburn | Berdy,Dirtyy(Alt),Quix,Trepidot | Mmejean
