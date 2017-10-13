@@ -21,7 +21,7 @@ The following tables provide information to help us see attendance, equality of 
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski | Berdy
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 3 | MemeJean, Mmejean |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | |
-| Firemaw's Clutch | Stormpike Cloth Girdle | 4 | | Mmejean
+| Firemaw's Clutch | Stormpike Cloth Girdle | 4 | Mmejean |
 | Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn
 | Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Gumbanski |Letitburn
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy, Letitburn | Eron
@@ -61,7 +61,7 @@ The following tables provide information to help us see attendance, equality of 
 | Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem | 18
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance | 25
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare | 12 |
-| Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock | 13 |
+| Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 17 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP,Shash of Whipsered secrets  |17|
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy, Angelista Grasp, Neltharion's Tear | 24 |
