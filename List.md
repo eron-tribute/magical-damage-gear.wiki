@@ -85,7 +85,7 @@ The following tables provide information to help us see attendance, equality of 
 | Sep 19 | Onyxia | Chillary, Drpimpolho, Eron, Hammy | | Mmejean
 | Sep 19 | Ragnaros  | Chillary, Drpimpolho (as alt), Eron, Gumbanski, Hammy, Letitburn  | Berdy, Dirtyy, Quix, Trepidot | Mmejean
 | Sep 15 | Ony | Chillary, Eron, Gumbanski, Hammy, Letitburn | Berdy, Dirtyy, Quix, Trepidot, Truxal | Mmejean 
-| Sep 15 | BWL | Chillary, Drpimpolho **\[Netherwind Bindings\]**, Eron, Gumbanski, Hammy **\[Ringo's Blizzard Boots\]**, Letitburn | Berdy **\[Nemesis Boots\]  ** **\[Band of Dark Dominion\]**  , Dirty, Quix, Trepidot **\[Nemesis Bracers\]** , Truxal  | Mmejean **\[Ring of Blackrock\]** **\[Mantle of Blackwing Cabal\]**
+| Sep 15 | BWL | Chillary, Drpimpolho **\[Netherwind Bindings\]**, Eron, Gumbanski, Hammy **\[Ringo's Blizzard Boots\]**, Letitburn | Berdy **\[Nemesis Boots\]** **\[Band of Dark Dominion\]**  , Dirty, Quix, Trepidot **\[Nemesis Bracers\]** , Truxal  | Mmejean **\[Ring of Blackrock\]** **\[Mantle of Blackwing Cabal\]**
 | Sep 12 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Berdy, Dirtyy, Quixzapthl, Trepidot,  | Mmejean
 | Sep 12 | Molten Core | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn **\[Choker of the Fire Lord\]** **\[Netherwind Leggings\]** | Berdy, Dirtyy, Quixzapthl, Trepidot  | Mmejean
 | Sep 08 | BWL | Chillary, Drpimpolho, Eron, Gumbanski **\[Mind Quickening Gem\]** **\[Netherwind Boots\]**, Hammy, Letitburn | Berdy, Dirtyy, Quix **\[Nemesis Belt\]** , Trepidot **\[Mantle of Blackwing Cabal\]** **\[Shadow Wing Focus Staff\]**  , Truxal | Mmejean |
