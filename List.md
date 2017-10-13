@@ -10,6 +10,10 @@ The following tables provide information to help us see attendance, equality of 
 
 ## Items
 
+| Items ZG | Upgrade From | Value | Awardees | Wish Listed By
+|---|---|---|---|---|
+| Cloak Of Consumption |   |   |   |   |
+| Jindo's Bag of Whammies | | | | |
 
 | Items BWL | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
