@@ -70,7 +70,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Oct 12 | BWL |  | Berdy, Dirtyy **\[Firemaw's Clutch\]** , Quix, Trepidot, Truxal **\[Nemesis Robe\]** |Mmejean 
+| Oct 13 | BWL | Drpimpolho **\[Mind Quickening Gem\]** Eron, Gumbanski, Hammy | Berdy, Dirtyy **\[Firemaw's Clutch\]** , Quix, Trepidot, Truxal **\[Nemesis Robe\]** |Mmejean 
 | Oct 9 | Ony | | Dirtyy(Alt), Quix, Trepidot, Truxal | Mmejean |
 | Oct 9 |  Ragnaros | | Berdy, Dirtyy(Alt), Quix, Trepidot, Truxal | Mmejean |
 | Oct 5 | Ony | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Dirtyy, Quix, Trepidot, Truxal | Mmejean 
