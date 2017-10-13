@@ -62,7 +62,7 @@ The following tables provide information to help us see attendance, equality of 
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch | 33 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem | 25
 | Eron | Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear | 22
-| Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem | 18
+| Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots | 23
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance | 25
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare | 12 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 17 |
@@ -74,7 +74,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Oct 13 | BWL | Drpimpolho **\[Mind Quickening Gem\]** Eron, Gumbanski, Hammy | Berdy, Dirtyy **\[Firemaw's Clutch\]** , Quix, Trepidot **\[Mish'undare\]**, Truxal **\[Nemesis Robe\]** |Mmejean 
+| Oct 13 | BWL | Drpimpolho **\[Mind Quickening Gem\]** Eron, Gumbanski **\[Ringo's Blizzard Boots\]**, Hammy | Berdy, Dirtyy **\[Firemaw's Clutch\]** , Quix, Trepidot **\[Mish'undare\]**, Truxal **\[Nemesis Robe\]** |Mmejean 
 | Oct 10 | Ony | Chillary, Drpimpolho, Eron, Gumbanski | Dirtyy(Alt), Quix, Trepidot, Truxal | Mmejean |
 | Oct 10|  Ragnaros | Chillary, Drpimpolho, Eron (as alt), Gumbanski, Letitburn | Berdy, Dirtyy(Alt), Quix, Trepidot, Truxal | Mmejean |
 | Oct 6 | Ony | Chillary, Drpimpolho, Eron, Gumbanski, Letitburn | Dirtyy, Quix, Trepidot, Truxal | Mmejean 
