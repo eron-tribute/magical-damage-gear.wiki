@@ -12,8 +12,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
-| Cloak of Consumption |   |   |   |   |
-| Jindo's Bag of Whammies | | | | |
+| Cloak of Consumption | Stormpike Sage's Cloak | 6 |   |
+| Jindo's Bag of Whammies | AV Offhand | 1 | | |
 
 | Items BWL | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
