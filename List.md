@@ -14,7 +14,7 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---|---|---|
 | Cloak of Consumption | Stormpike Sage's Cloak | 6 |   |
 | Jindo's Bag of Whammies | AV Offhand | 1 | | |
-|
+| Touch of Chaos | Bonecreeper Stylus | 1 | | |
 
 | Items BWL | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
@@ -75,6 +75,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Oct 16 | Hakkar | Eron, Gumbanski | | |
+| Oct 15 | Hakkar | Drpimpolho, Chillary | | |
 | Oct 13 | BWL | Drpimpolho **\[Mind Quickening Gem\]** Eron, Gumbanski **\[Ringo's Blizzard Boots\]**, Hammy | Berdy, Dirtyy **\[Firemaw's Clutch\]** , Quix, Trepidot **\[Mish'undare\]**, Truxal **\[Nemesis Robe\]** |Mmejean 
 | Oct 10 | Ony | Chillary, Drpimpolho, Eron, Gumbanski | Dirtyy(Alt), Quix, Trepidot, Truxal | Mmejean |
 | Oct 10|  Ragnaros | Chillary, Drpimpolho, Eron (as alt), Gumbanski, Letitburn | Berdy, Dirtyy(Alt), Quix, Trepidot, Truxal | Mmejean |
