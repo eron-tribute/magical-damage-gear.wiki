@@ -63,7 +63,7 @@ The following tables provide information to help us see attendance, equality of 
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch | 33 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem | 20
 | Eron | Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear | 22
-| Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots | 23
+| Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots | 19
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance | 21
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare | 12 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 18 |
