@@ -12,7 +12,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
-| Cloak of Consumption | Stormpike Sage's Cloak | 6 |   |
+| Cloak of Consumption | Stormpike Sage's Cloak | 6 |   | Eron
 | Jindo's Bag of Whammies | AV Offhand | 1 | | |
 | Touch of Chaos | Bonecreeper Stylus | 1 | | |
 
