@@ -75,6 +75,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Oct 18 | Hakkar | Chillary, Eron, Gumbanski, Letitburn | Dirtyy | Mmejean
 | Oct 16 | Hakkar | Eron, Gumbanski | Dirtyy, Quixzapthl | |
 | Oct 15 | Hakkar | Drpimpolho, Chillary | Berdy, Trepidot | Mmejean |
 | Oct 13 | BWL | Drpimpolho **\[Mind Quickening Gem\]** Eron, Gumbanski **\[Ringo's Blizzard Boots\]**, Hammy | Berdy, Dirtyy **\[Firemaw's Clutch\]** , Quix, Trepidot **\[Mish'undare\]**, Truxal **\[Nemesis Robe\]** |Mmejean 
