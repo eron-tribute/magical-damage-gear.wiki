@@ -75,6 +75,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Oct 19 | Hakkar | | Berdy, Dirtyy (as alt), Truxal | 
 | Oct 18 | Hakkar | Chillary, Eron, Gumbanski, Letitburn | Dirtyy | Mmejean
 | Oct 16 | Hakkar | Eron, Gumbanski | Dirtyy, Quixzapthl | |
 | Oct 15 | Hakkar | Drpimpolho, Chillary | Berdy, Trepidot | Mmejean |
