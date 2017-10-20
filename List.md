@@ -18,7 +18,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Items BWL | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
-| Angelista's Grasp | Stormpike Cloth Girdle | 3 | Trux |
+| Angelista's Grasp | Stormpike Cloth Girdle | 3 | Trux, Gumbanski |
 | Band of Dark Dominion | Songstone of Ironforge| 3 | Berdy, Dirtyy, Quixx, Truxal, Trepidot, Memejean  | |
 | Band of Forced Concentration | Songstone of Ironforge | 4 | Eron |
 | The Black Book | Nothing | 0 | Truxal |
@@ -32,7 +32,7 @@ The following tables provide information to help us see attendance, equality of 
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy, Letitburn, Trepidot | Eron
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Truxal, Eron | Berdy, Quix
 | Ring of Blackrock | | 1 | Mmejean | 
-| Ringo's Blizzard Boots | Dragonrider Boots | 1 | Drpimpolho, Hammy, Chillary | 
+| Ringo's Blizzard Boots | Dragonrider Boots | 1 | Drpimpolho, Hammy, Chillary, Gumbanski, Eron | 
 | Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho | Hammy, Trepidot,Quix |
 | Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 | Trepidot
 
@@ -63,7 +63,7 @@ The following tables provide information to help us see attendance, equality of 
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch | 33 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem | 20
 | Eron | Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear, Ringo's Blizzard Boots | 23
-| Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots | 19
+| Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp | 22
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance | 21
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare | 12 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 18 |
@@ -76,7 +76,7 @@ The following tables provide information to help us see attendance, equality of 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
 | Oct 20 | Onyxia | Chillary, Eron, Gumbanski, Letitburn | | Mmejean
-| Oct 20 | Nefaria | Chillary, Drpimpolho, Eron **\[Netherwind Bindings\]** **\[Ringo's Blizzard Boots\]**, Gumbanski **\[Netherwind Robes\]**, Hammy, Letitburn | | Mmejean
+| Oct 20 | Nefarian | Chillary, Drpimpolho, Eron **\[Netherwind Bindings\]** **\[Ringo's Blizzard Boots\]**, Gumbanski **\[Netherwind Robes\]** **\[Angelista's Grasp\]**, Hammy, Letitburn | | Mmejean
 | Oct 19 | Hakkar | | Berdy, Dirtyy (as alt), Truxal | 
 | Oct 18 | Hakkar | Chillary, Eron, Gumbanski, Letitburn | Dirtyy | Mmejean
 | Oct 16 | Hakkar | Eron, Gumbanski | Dirtyy, Quixzapthl | |
