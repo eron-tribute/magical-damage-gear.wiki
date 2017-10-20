@@ -75,6 +75,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Oct 20 | Onyxia | Chillary, Eron, Gumbanski, Letitburn | | Mmejean
+| Oct 20 | Nefaria | Chillary, Drpimpolho, Eron **\[Netherwind Bindings\]** **\[Ringo's Blizzard Boots\]**, Gumbanski **\[Netherwind Robes\]**, Hammy, Letitburn | | Mmejean
 | Oct 19 | Hakkar | | Berdy, Dirtyy (as alt), Truxal | 
 | Oct 18 | Hakkar | Chillary, Eron, Gumbanski, Letitburn | Dirtyy | Mmejean
 | Oct 16 | Hakkar | Eron, Gumbanski | Dirtyy, Quixzapthl | |
