@@ -75,6 +75,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Oct 24 | Ony | | Berdy, Dirtyy,Quix, Trepid |
+| Oct 24 | MC | | Berdy, Dirtyy(alt), Quix, Trepid, Truxal |
 | Oct 20 | Onyxia | Chillary, Eron, Gumbanski, Letitburn | Dirtyy (Alt), Quixx | Mmejean
 | Oct 20 | Nefarian | Chillary, Drpimpolho, Eron **\[Netherwind Bindings\]** **\[Ringo's Blizzard Boots\]**, Gumbanski **\[Netherwind Robes\]** **\[Angelista's Grasp\]**, Hammy, Letitburn | Berdy, Dirtyy **\[Nemesis Bracers\]** **\[Nemesis Boots\]** Quix **\[Nemesis Shoulders\]**, Trepidot | Mmejean
 | Oct 19 | Hakkar | | Berdy, Dirtyy (as alt), Truxal | 
