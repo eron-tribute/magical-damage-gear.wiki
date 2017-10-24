@@ -52,7 +52,7 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---|---|---|
 | Sapphiron Drape | Stormpike Sage's Cloak | 1 | Gumbanski, Chillary |
 
-* Received outside of Tribute's raids
+\* Received outside of Tribute's raids
 
 ## Tribute Gear Score
 
