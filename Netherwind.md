@@ -4,7 +4,7 @@
 | Shoulders | Gumbanski, Joliette
 | Chest | Eron, Gumbanski
 | Wrists | Chillary, Drpimpolho, Gumbanski, Hammy, Letitburn, Eron
-| Hands | Gumbanski
-| Waist | Gumbanski, Chillary
+| Hands | Gumbanski, Chillary
+| Waist | Gumbanski, Chillary, Letitburn
 | Legs | Drpimpolho, Eron, Hammy, Gumbanski, Joliette, Letitburn
 | Feet | Gumbanski	
