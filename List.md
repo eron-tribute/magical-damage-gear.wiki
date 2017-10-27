@@ -75,7 +75,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Oct 25 | Hakkar | Drpimpolho, Eron, Hammy, Gumbanski| | Mmejean
+| Oct 25 | Hakkar | Drpimpolho, Eron, Hammy, Gumbanski| Berdy, Dirtyy, Trepidot | Mmejean
 | Oct 24 | Onyxia | Chillary **\[Netherwind Crown\]**, Drpimpolho, Eron, Gumbanski, Letitburn | Berdy, Dirtyy,Quix, Trepid |
 | Oct 24 | Ragnaros | Chillary, Drpimpolho **\[Mana Igniting Cord\]**, Eron (as alt), Gumbanski, Letitburn | Berdy, Dirtyy(alt), Quix, Trepid, Truxal |
 | Oct 21 | Hakkar | | |
