@@ -20,7 +20,7 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---|---|---|
 | Angelista's Grasp | Stormpike Cloth Girdle | 3 | Trux, Gumbanski |
 | Band of Dark Dominion | Songstone of Ironforge| 3 | Berdy, Dirtyy, Quixx, Truxal, Trepidot, Memejean  | |
-| Band of Forced Concentration | Songstone of Ironforge | 4 | Eron |
+| Band of Forced Concentration | Songstone of Ironforge | 4 | Eron, Gumbanski |
 | The Black Book | Nothing | 0 | Truxal |
 | Bracers of Arcane Accuracy | +21 Wrath | 4 | Truxal | Trepidot |
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski | Berdy
@@ -63,7 +63,7 @@ The following tables provide information to help us see attendance, equality of 
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch | 33 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem, Mana Igniting Cord | 24
 | Eron | Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear, Ringo's Blizzard Boots | 23
-| Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp | 22
+| Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp, Band of Forced Concentration | 26
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance | 21
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare | 12 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 18 |
@@ -75,6 +75,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Oct 27 | Nefarian | Chillary **\[Netherwind Gloves\]**, Drpimpolho, Eron, Hammmy **\[Netherwind Belt\]**, Gumbanski **\[Band of Forced Concentration\]**, Letitburn **\[Netherwind Belt\]** | | Mmejean
 | Oct 25 | Hakkar | Drpimpolho, Eron, Hammy, Gumbanski| Berdy, Dirtyy, Trepidot | Mmejean
 | Oct 24 | Onyxia | Chillary **\[Netherwind Crown\]**, Drpimpolho, Eron, Gumbanski, Letitburn | Berdy, Dirtyy,Quix, Trepid |
 | Oct 24 | Ragnaros | Chillary, Drpimpolho **\[Mana Igniting Cord\]**, Eron (as alt), Gumbanski, Letitburn | Berdy, Dirtyy(alt), Quix, Trepid, Truxal |
