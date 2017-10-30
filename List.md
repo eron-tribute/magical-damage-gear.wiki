@@ -75,6 +75,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Oct 30 | Hakkar | Chillary, Gumbanski, Eron, Hammy | Berdy | |
 | Oct 28 | Hakkar | Chillary, Drpimpolho, Eron, Gumbanski | | |
 | Oct 27 | Nefarian | Chillary **\[Netherwind Gloves\]**, Drpimpolho, Eron, Hammmy **\[Netherwind Belt\]**, Gumbanski **\[Band of Forced Concentration\]**, Letitburn **\[Netherwind Belt\]** | | Mmejean
 | Oct 25 | Hakkar | Drpimpolho, Eron, Hammy, Gumbanski| Berdy, Dirtyy, Trepidot | Mmejean
