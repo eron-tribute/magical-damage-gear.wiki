@@ -42,7 +42,7 @@ The following tables provide information to help us see attendance, equality of 
 | Choker of Enlightenment | Orb of the Darkmoon | 1 | Mmejean |
 | Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn, Eron* |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | Eron* |
-| Ring of Spell Power | Songstone of Ironforge | 3 | Hammy | Letitburn, Berdy
+| Ring of Spell Power | Songstone of Ironforge | 3 | Hammy,Berdy | Letitburn,
 | Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx,Trepidot |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | MemeJean |
 | Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal, Hammy |
