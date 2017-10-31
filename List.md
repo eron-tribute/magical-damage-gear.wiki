@@ -46,7 +46,7 @@ The following tables provide information to help us see attendance, equality of 
 | Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx,Trepidot |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | MemeJean |
 | Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal, Hammy |
-| Talisman of Ephemeral Power | Eye of the Beast | 5 | Truxal*, Trepidot | 
+| Talisman of Ephemeral Power | Eye of the Beast | 5 | Truxal*, Trepidot, Hammy | 
 
 | Items Onyxia | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
@@ -64,7 +64,7 @@ The following tables provide information to help us see attendance, equality of 
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem, Mana Igniting Cord | 24
 | Eron | Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear, Ringo's Blizzard Boots | 23
 | Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp, Band of Forced Concentration | 26
-| Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance | 21
+| Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance, Talisman of Ephemeral Power | 26
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare | 12 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 18 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
@@ -75,7 +75,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Oct 31 | Ragnaros | Chillary, Eron (as alt), Gumbanski, Hammy, Drpimpolho (as alt) | Berdy **\[Ring of spellpower\]** ,Dirtyy, Quix, Trepidot | Mmejean (locked out)
+| Oct 31 | Ragnaros | Chillary, Eron (as alt), Gumbanski, Hammy **\[Talisman of Ephemeral Power\]**, Drpimpolho (as alt) | Berdy **\[Ring of spellpower\]** ,Dirtyy, Quix, Trepidot | Mmejean (locked out)
 | Oct 31 | Onyxia | Chillary, Eron, Gumbanski, Hammy, Drpimpolho (as alt) | Berdy, Dirtyy, Quix, Trepidot | Mmejean (locked out)
 | Oct 30 | Hakkar | Chillary, Gumbanski, Eron, Hammy | Berdy | |
 | Oct 28 | Hakkar | Chillary, Drpimpolho, Eron, Gumbanski | | |
