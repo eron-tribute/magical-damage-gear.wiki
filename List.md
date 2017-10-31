@@ -77,7 +77,7 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---|---|---|
 | Oct 30 | Hakkar | Chillary, Gumbanski, Eron, Hammy | Berdy | |
 | Oct 28 | Hakkar | Chillary, Drpimpolho, Eron, Gumbanski | | |
-| Oct 27 | Nefarian | Chillary **\[Netherwind Gloves\]**, Drpimpolho, Eron, Hammmy **\[Netherwind Belt\]**, Gumbanski **\[Band of Forced Concentration\]**, Letitburn **\[Netherwind Belt\]** | | Mmejean
+| Oct 27 | Nefarian | Chillary **\[Netherwind Gloves\]**, Drpimpolho, Eron, Hammmy **\[Netherwind Belt\]**, Gumbanski **\[Band of Forced Concentration\]**, Letitburn **\[Netherwind Belt\]** | Berdy, Dirtyy, Quix, Trepidot,  | Mmejean
 | Oct 25 | Hakkar | Drpimpolho, Eron, Hammy, Gumbanski| Berdy, Dirtyy, Trepidot | Mmejean
 | Oct 24 | Onyxia | Chillary **\[Netherwind Crown\]**, Drpimpolho, Eron, Gumbanski, Letitburn | Berdy, Dirtyy,Quix, Trepid |
 | Oct 24 | Ragnaros | Chillary, Drpimpolho **\[Mana Igniting Cord\]**, Eron (as alt), Gumbanski, Letitburn | Berdy, Dirtyy(alt), Quix, Trepid, Truxal |
