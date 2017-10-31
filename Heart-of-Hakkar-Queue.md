@@ -5,7 +5,6 @@
 | Dirtyy |
 | Trepidot |
 | Berdy |
-| Hammy |
 | Drpimpolho |
 | Eron |
 | Gumbanski |
