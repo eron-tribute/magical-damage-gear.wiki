@@ -75,8 +75,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Oct 31 | Ragnaros | Chillary, Eron (as alt), Gumbanski, Hammy, Drpimpolho (as alt) | | Mmejean
-| Oct 31 | Onyxia | Chillary, Eron, Gumbanski, Hammy, Drpimpolho (as alt) | | Mmejean
+| Oct 31 | Ragnaros | Chillary, Eron (as alt), Gumbanski, Hammy, Drpimpolho (as alt) | | Mmejean (locked out)
+| Oct 31 | Onyxia | Chillary, Eron, Gumbanski, Hammy, Drpimpolho (as alt) | | Mmejean (locked out)
 | Oct 30 | Hakkar | Chillary, Gumbanski, Eron, Hammy | Berdy | |
 | Oct 28 | Hakkar | Chillary, Drpimpolho, Eron, Gumbanski | | |
 | Oct 27 | Nefarian | Chillary **\[Netherwind Gloves\]**, Drpimpolho, Eron, Hammmy **\[Netherwind Belt\]**, Gumbanski **\[Band of Forced Concentration\]**, Letitburn **\[Netherwind Belt\]** | Berdy, Dirtyy, Quix, Trepidot,  | Mmejean
