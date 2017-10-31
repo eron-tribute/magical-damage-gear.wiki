@@ -42,7 +42,7 @@ The following tables provide information to help us see attendance, equality of 
 | Choker of Enlightenment | Orb of the Darkmoon | 1 | Mmejean |
 | Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn, Eron* |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | Eron* |
-| Ring of Spell Power | Songstone of Ironforge | 3 | Hammy | Letitburn
+| Ring of Spell Power | Songstone of Ironforge | 3 | Hammy | Letitburn, Berdy
 | Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx,Trepidot |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | MemeJean |
 | Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal, Hammy |
@@ -58,7 +58,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Player | Items | Score
 |---|---|---
-| Berdy | Ebony Flame Gloves, Band of Dark Dominion | 7 |
+| Berdy | Ebony Flame Gloves, Band of Dark Dominion, ring of spellpower | 10 |
 | Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape, Ringo's Blizzard Boots | 21
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch | 33 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem, Mana Igniting Cord | 24
@@ -75,8 +75,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Oct 31 | Ragnaros | Chillary, Eron (as alt), Gumbanski, Hammy, Drpimpolho (as alt) | | Mmejean (locked out)
-| Oct 31 | Onyxia | Chillary, Eron, Gumbanski, Hammy, Drpimpolho (as alt) | | Mmejean (locked out)
+| Oct 31 | Ragnaros | Chillary, Eron (as alt), Gumbanski, Hammy, Drpimpolho (as alt) | Berdy **\[Ring of spellpower\]** ,Dirtyy, Quix, Trepidot | Mmejean (locked out)
+| Oct 31 | Onyxia | Chillary, Eron, Gumbanski, Hammy, Drpimpolho (as alt) | Berdy, Dirtyy, Quix, Trepidot | Mmejean (locked out)
 | Oct 30 | Hakkar | Chillary, Gumbanski, Eron, Hammy | Berdy | |
 | Oct 28 | Hakkar | Chillary, Drpimpolho, Eron, Gumbanski | | |
 | Oct 27 | Nefarian | Chillary **\[Netherwind Gloves\]**, Drpimpolho, Eron, Hammmy **\[Netherwind Belt\]**, Gumbanski **\[Band of Forced Concentration\]**, Letitburn **\[Netherwind Belt\]** | Berdy, Dirtyy, Quix, Trepidot,  | Mmejean
