@@ -1,10 +1,11 @@
 | Player | Finished |
 |-|-|
 | Letitburn | yes
-| Quixzapthl |
+| Quixzapthl | yes
+| Fatay | yes
+| Berdy | yes
 | Dirtyy |
 | Trepidot |
-| Berdy |
 | Drpimpolho |
 | Gumbanski |
 | Chillary |
