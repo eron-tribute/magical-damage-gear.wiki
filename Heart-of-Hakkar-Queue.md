@@ -2,7 +2,7 @@
 |-|-|
 | Letitburn | yes
 | Quixzapthl | yes
-| Fatay | yes
+| Fattaymagooz | yes
 | Berdy | yes
 | Dirtyy |
 | Trepidot |
