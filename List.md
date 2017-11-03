@@ -46,7 +46,7 @@ The following tables provide information to help us see attendance, equality of 
 | Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx,Trepidot |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | MemeJean |
 | Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal, Hammy |
-| Talisman of Ephemeral Power | Eye of the Beast | 5 | Truxal*, Trepidot, Hammy | 
+| Talisman of Ephemeral Power | Eye of the Beast | 5 | Truxal*, Trepidot, Eron*, Hammy | 
 
 | Items Onyxia | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
