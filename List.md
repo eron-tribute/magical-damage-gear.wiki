@@ -12,8 +12,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
-| Cloak of Consumption | Stormpike Sage's Cloak | 6 |   | Eron
-| Jindo's Bag of Whammies | AV Offhand | 1 | | |
+| Cloak of Consumption | Stormpike Sage's Cloak | 6 | Trepidot  | Eron
+| Jindo's Bag of Whammies | AV Offhand | 1 | Dirtyy | |
 | Touch of Chaos | Bonecreeper Stylus | 1 | | |
 
 | Items BWL | Upgrade From | Value | Awardees | Wish Listed By
@@ -68,7 +68,7 @@ The following tables provide information to help us see attendance, equality of 
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare | 12 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 18 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
-| Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare | 24 |
+| Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare, Cloak of Consumption | 30 |
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy, Angelista Grasp, Neltharion's Tear | 24 |
 
 ## Attendance
