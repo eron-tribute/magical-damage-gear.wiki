@@ -75,7 +75,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Nov 3 | Zg | | Dirtyy **\[Bag of Whammies\]** , Seaxlol, Trepidot  |Mmejean
+| Nov 3 | Zg | | Dirtyy **\[Bag of Whammies\]** , Seaxlol, Trepidot **\[Cloak of Consumption\]**  |Mmejean
 | Nov 2 | MC/BWL | | Berdy, Dirtyy, Quix, Seaxlol, Trepidot |Mmejean
 | Oct 31 | Ragnaros | Chillary, Eron (as alt), Gumbanski, Hammy **\[Talisman of Ephemeral Power\]**, Drpimpolho (as alt) | Berdy **\[Ring of spellpower\]** ,Dirtyy, Quix, Trepidot | Mmejean (locked out)
 | Oct 31 | Onyxia | Chillary, Eron, Gumbanski, Hammy, Drpimpolho (as alt) | Berdy, Dirtyy, Quix, Trepidot | Mmejean (locked out)
