@@ -60,7 +60,7 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---
 | Berdy | Ebony Flame Gloves, Band of Dark Dominion, ring of spellpower | 10 |
 | Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape, Ringo's Blizzard Boots | 21
-| Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch | 33 |
+| Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch, Bag of Whammies | 34 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem, Mana Igniting Cord | 24
 | Eron | Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear, Ringo's Blizzard Boots | 23
 | Gumbanski | Sapphiron Drape, Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp, Band of Forced Concentration | 26
@@ -75,6 +75,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Nov 3 | Zg | | Dirtyy **\[Bag of Whammies\]** , Seaxlol, Trepidot  |Mmejean
+| Nov 2 | MC/BWL | | Berdy, Dirtyy, Quix, Seaxlol, Trepidot |Mmejean
 | Oct 31 | Ragnaros | Chillary, Eron (as alt), Gumbanski, Hammy **\[Talisman of Ephemeral Power\]**, Drpimpolho (as alt) | Berdy **\[Ring of spellpower\]** ,Dirtyy, Quix, Trepidot | Mmejean (locked out)
 | Oct 31 | Onyxia | Chillary, Eron, Gumbanski, Hammy, Drpimpolho (as alt) | Berdy, Dirtyy, Quix, Trepidot | Mmejean (locked out)
 | Oct 30 | Hakkar | Chillary, Gumbanski, Eron, Hammy | Berdy | |
