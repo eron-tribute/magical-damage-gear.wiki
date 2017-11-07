@@ -67,7 +67,7 @@ The following tables provide information to help us see attendance, equality of 
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance, Talisman of Ephemeral Power, Firemaw's Clutch | 30
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare | 12 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 18 |
-| Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane accuracy | 13 |
+| Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy | 13 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare, Cloak of Consumption | 30 |
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy, Angelista Grasp, Neltharion's Tear | 24 |
 
