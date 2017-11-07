@@ -75,7 +75,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Nov 7 | Nefarian | Drpimpolho **\[Band of Forced Concentration\]**, Eron, Gumbanski, Letitburn **\[Netherwind Boots\]** **\[Netherwind Mantle\]** | | Mmejean
+| Nov 7 | Nefarian | Drpimpolho **\[Band of Forced Concentration\]**, Eron, Gumbanski, Hammy **\[Firemaw's Cluth\]**, Letitburn **\[Netherwind Boots\]** **\[Netherwind Mantle\]** | | Mmejean
 | Nov 6 | Hakkar | Eron, Gumbanski **\[Cloak of Consumption\]** | Trepidot | Mmejean
 | Nov 4 | Zg | Drpimpolho, Eron, Gumbanski | Dirtyy **\[Bag of Whammies\]** , Seaxlol, Trepidot **\[Cloak of Consumption\]**  |Mmejean
 | Nov 2 | Ragnaros/Vaelastrasz | Drpimpolho, Eron, Gumbanski, Hammy| Berdy, Dirtyy, Quix, Seaxlol, Trepidot |Mmejean
