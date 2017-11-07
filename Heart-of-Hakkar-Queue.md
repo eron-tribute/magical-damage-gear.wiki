@@ -4,7 +4,7 @@
 | Quixzapthl | yes
 | Fattaymagooz | yes
 | Berdy | yes
-| Dirtyy |
+| Dirtyy | yes
 | Drpimpolho |
 | Saexlol |
 | Trepidot |
