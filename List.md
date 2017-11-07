@@ -75,9 +75,10 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Nov 7 | Nefarian | Drpimpolho **\[Band of Forced Concentration\]**, Eron, Gumbanski, Letitburn **\[Netherwind Boots\]** **\[Netherwind Mantle\]** | | Mmejean
 | Nov 6 | Hakkar | Eron, Gumbanski **\[Cloak of Consumption\]** | Trepidot | Mmejean
 | Nov 4 | Zg | Drpimpolho, Eron, Gumbanski | Dirtyy **\[Bag of Whammies\]** , Seaxlol, Trepidot **\[Cloak of Consumption\]**  |Mmejean
-| Nov 2 | MC/BWL | Drpimpolho, Eron, Gumbanski, Hammy| Berdy, Dirtyy, Quix, Seaxlol, Trepidot |Mmejean
+| Nov 2 | Ragnaros/Vaelastrasz | Drpimpolho, Eron, Gumbanski, Hammy| Berdy, Dirtyy, Quix, Seaxlol, Trepidot |Mmejean
 | Oct 31 | Ragnaros | Chillary, Eron (as alt), Gumbanski, Hammy **\[Talisman of Ephemeral Power\]**, Drpimpolho (as alt) | Berdy **\[Ring of spellpower\]** ,Dirtyy, Quix, Trepidot | Mmejean (locked out)
 | Oct 31 | Onyxia | Chillary, Eron, Gumbanski, Hammy, Drpimpolho (as alt) | Berdy, Dirtyy, Quix, Trepidot | Mmejean (locked out)
 | Oct 30 | Hakkar | Chillary, Gumbanski, Eron, Hammy | Berdy | |
