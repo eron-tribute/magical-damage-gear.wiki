@@ -22,7 +22,7 @@ The following tables provide information to help us see attendance, equality of 
 | Band of Dark Dominion | Songstone of Ironforge| 3 | Berdy, Dirtyy, Quixx, Truxal, Trepidot, Memejean  | |
 | Band of Forced Concentration | Songstone of Ironforge | 4 | Eron, Gumbanski |
 | The Black Book | Nothing | 0 | Truxal |
-| Bracers of Arcane Accuracy | +21 Wrath | 4 | Truxal | Trepidot |
+| Bracers of Arcane Accuracy | +21 Wrath | 4 | Truxal, Quix | Trepidot |
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski | Berdy
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 4 | MemeJean, Hammy |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | |
@@ -67,7 +67,7 @@ The following tables provide information to help us see attendance, equality of 
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance, Talisman of Ephemeral Power | 26
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare | 12 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 18 |
-| Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves | 9 |
+| Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, **\[Bracers of Arcane accuracy\]** | 13 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare, Cloak of Consumption | 30 |
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy, Angelista Grasp, Neltharion's Tear | 24 |
 
@@ -75,8 +75,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Nov 7 | Hakkar | Eron (as alt), Hammy | |
-| Nov 7 | Nefarian | Drpimpolho **\[Band of Forced Concentration\]**, Eron, Gumbanski, Hammy **\[Firemaw's Cluth\]**, Letitburn **\[Netherwind Boots\]** **\[Netherwind Mantle\]** | Berdy, Dirtyy, Quix**\[Bracers of Arcane accuracy\]**, Trepidot  | Mmejean
+| Nov 7 | Hakkar | Eron (as alt), Hammy | Dirtyy, Berdy |
+| Nov 7 | Nefarian | Drpimpolho **\[Band of Forced Concentration\]**, Eron, Gumbanski, Hammy **\[Firemaw's Cluth\]**, Letitburn **\[Netherwind Boots\]** **\[Netherwind Mantle\]** | Berdy, Dirtyy, Quix **\[Bracers of Arcane accuracy\]** , Trepidot  | Mmejean
 | Nov 6 | Hakkar | Eron, Gumbanski **\[Cloak of Consumption\]** | Trepidot | Mmejean
 | Nov 4 | Zg | Drpimpolho, Eron, Gumbanski | Dirtyy **\[Bag of Whammies\]** , Seaxlol, Trepidot **\[Cloak of Consumption\]**  |Mmejean
 | Nov 2 | Ragnaros Vaelastrasz | Drpimpolho, Eron, Gumbanski, Hammy| Berdy, Dirtyy, Quix, Seaxlol, Trepidot |Mmejean
