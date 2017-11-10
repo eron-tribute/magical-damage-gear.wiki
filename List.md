@@ -77,9 +77,9 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---|---|---|
 | Nov 10 | Onyxia | Chillary, Gumbanski, Eron | | Mmejean
 | Nov 10 | Broodlord | Chillary, Eron, Gumbanski, Hammy, Midgetmaid | | Mmejean
-| Nov 10 | Ragnatos | Chillary, Drpimpolho, Eron (as alt), Gumbanski, Hammy, Letitburn, Midgetmaid | | Mmejean
+| Nov 10 | Ragnaros | Chillary, Drpimpolho, Eron (as alt), Gumbanski, Hammy, Letitburn, Midgetmaid | | Mmejean
 | Nov 7 | Hakkar | Eron (as alt), Hammy | Dirtyy, Berdy |
-| Nov 7 | Nefarian | Drpimpolho **\[Band of Forced Concentration\]**, Eron **\[Mish'undare\]**, Gumbanski, Hammy **\[Firemaw's Clutch\]**, Letitburn **\[Netherwind Boots\]** **\[Netherwind Mantle\]** | Berdy, Dirtyy, Quix **\[Bracers of Arcane Accuracy\]**, Trepidot  | Mmejean
+| Nov 7 | Nefarian | Chillary (sat out), Drpimpolho **\[Band of Forced Concentration\]**, Eron **\[Mish'undare\]**, Gumbanski, Hammy **\[Firemaw's Clutch\]**, Letitburn **\[Netherwind Boots\]** **\[Netherwind Mantle\]** | Berdy, Dirtyy, Quix **\[Bracers of Arcane Accuracy\]**, Trepidot  | Mmejean
 | Nov 6 | Hakkar | Eron, Gumbanski **\[Cloak of Consumption\]** | Trepidot | Mmejean
 | Nov 4 | Zg | Drpimpolho, Eron, Gumbanski | Dirtyy **\[Bag of Whammies\]** , Seaxlol, Trepidot **\[Cloak of Consumption\]**  |Mmejean
 | Nov 2 | Ragnaros Vaelastrasz | Drpimpolho, Eron, Gumbanski, Hammy| Berdy, Dirtyy, Quix, Seaxlol, Trepidot |Mmejean
