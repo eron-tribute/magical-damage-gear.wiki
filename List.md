@@ -68,6 +68,7 @@ The following tables provide information to help us see attendance, equality of 
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare | 12 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 18 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy | 13 |
+| Seaxlol | Sash of Whispered secrets | 3 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare, Cloak of Consumption | 30 |
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy, Angelista Grasp, Neltharion's Tear | 24 |
 
@@ -75,9 +76,9 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Nov 10 | Onyxia | Chillary, Gumbanski, Eron | | Mmejean
-| Nov 10 | Broodlord | Chillary, Eron, Gumbanski, Hammy, Midgetmaid | | Mmejean
-| Nov 10 | Ragnaros | Chillary, Drpimpolho, Eron (as alt), Gumbanski, Hammy, Letitburn, Midgetmaid | | Mmejean
+| Nov 10 | Onyxia | Chillary, Gumbanski, Eron | Dirty | Mmejean
+| Nov 10 | Broodlord | Chillary, Eron, Gumbanski, Hammy, Midgetmaid | Berdy, Dirty, Seaxlol, Trepidot | Mmejean
+| Nov 10 | Ragnaros | Chillary, Drpimpolho, Eron (as alt), Gumbanski, Hammy, Letitburn, Midgetmaid | Berdy, Dirty, Seaxlol **\[Sash of Whispered secrets\]** , Trepidot | Mmejean
 | Nov 7 | Hakkar | Eron (as alt), Hammy | Dirtyy, Berdy |
 | Nov 7 | Nefarian | Chillary (sat out), Drpimpolho **\[Band of Forced Concentration\]**, Eron **\[Mish'undare\]**, Gumbanski, Hammy **\[Firemaw's Clutch\]**, Letitburn **\[Netherwind Boots\]** **\[Netherwind Mantle\]** | Berdy, Dirtyy, Quix **\[Bracers of Arcane Accuracy\]**, Trepidot  | Mmejean
 | Nov 6 | Hakkar | Eron, Gumbanski **\[Cloak of Consumption\]** | Trepidot | Mmejean
