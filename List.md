@@ -75,6 +75,9 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Nov 10 | Onyxia | Chillary, Gumbanski, Eron | | Mmejean
+| Nov 10 | Broodlord | Chillary, Eron, Gumbanski, Hammy, Midgetmaid | | Mmejean
+| Nov 10 | Ragnatos | Chillary, Drpimpolho, Eron (as alt), Gumbanski, Hammy, Letitburn, Midgetmaid | | Mmejean
 | Nov 7 | Hakkar | Eron (as alt), Hammy | Dirtyy, Berdy |
 | Nov 7 | Nefarian | Drpimpolho **\[Band of Forced Concentration\]**, Eron **\[Mish'undare\]**, Gumbanski, Hammy **\[Firemaw's Clutch\]**, Letitburn **\[Netherwind Boots\]** **\[Netherwind Mantle\]** | Berdy, Dirtyy, Quix **\[Bracers of Arcane Accuracy\]**, Trepidot  | Mmejean
 | Nov 6 | Hakkar | Eron, Gumbanski **\[Cloak of Consumption\]** | Trepidot | Mmejean
