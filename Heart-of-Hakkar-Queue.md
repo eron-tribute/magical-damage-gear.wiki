@@ -12,7 +12,7 @@
 | Chillary |
 | Mmejean |
 | Hammy |
-| LXIV |
 | Truxal |
 | Trepidot |
+| LXIV |
 | Eron |
