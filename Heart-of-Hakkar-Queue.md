@@ -7,11 +7,12 @@
 | Dirtyy | yes
 | Zacharia |
 | Saexlol |
-| Trepidot |
 | Gumbanski |
 | Drpimpolho |
 | Chillary |
 | Mmejean |
 | Hammy |
 | LXIV |
+| Truxal |
+| Trepidot |
 | Eron |
