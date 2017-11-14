@@ -77,9 +77,10 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Nov 13 | Hakkar | | Dirty, Quix **\[Bloodcaller\]** **\[Touch of Chaos\]** | 
-| Nov 13| Onyxia | | Berdy, Dirty, Quix, Seaxlol, Trepid | Mmjean
-| Nov 13 | Nefarian | | Berdy **\[Cloak of the Broodlord\]** , Dirty **\[Nemesis Shoulder\]** , Quix, Seaxlol **\[Band of Dark Dominion\]** ,Trepidot | Mmejean
+| Nov 14 | Hakkar | Chillary, Eron, Gumbanski | Dirty, Quix **\[Bloodcaller\]** **\[Touch of Chaos\]** | 
+| Nov 14 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Midgetmaid | Berdy, Dirty, Quix, Seaxlol, Trepid | Mmejean
+| Nov 14 | Nefarian | Chillary, Eron, Gumbanski, Midgetmaid | Berdy **\[Cloak of the Broodlord\]** , Dirty **\[Nemesis Shoulder\]** , Quix, Seaxlol **\[Band of Dark Dominion\]** ,Trepidot | Mmejean
+| Nov 13 | Hakkar | Eron, Midgetmaid | Berdy, Saexlol, Trepidot| Mmejean
 | Nov 10 | Onyxia | Chillary, Gumbanski, Eron | Dirty | Mmejean
 | Nov 10 | Broodlord | Chillary, Eron, Gumbanski, Hammy, Midgetmaid **\[Mind Quickening Gem\]** | Berdy, Dirty, Seaxlol, Trepidot | Mmejean
 | Nov 10 | Ragnaros | Chillary, Drpimpolho, Eron (as alt), Gumbanski, Hammy, Letitburn, Midgetmaid | Berdy, Dirty, Seaxlol **\[Sash of Whispered secrets\]** , Trepidot | Mmejean
