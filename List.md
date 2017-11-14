@@ -24,7 +24,7 @@ The following tables provide information to help us see attendance, equality of 
 | The Black Book | Nothing | 0 | Truxal |
 | Bracers of Arcane Accuracy | +21 Wrath | 4 | Truxal, Quix | Trepidot |
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski | Berdy
-| Cloak of the Broodlord | Stormpike Sage's Cloak | 4 | MemeJean, Hammy |
+| Cloak of the Broodlord | Stormpike Sage's Cloak | 4 | MemeJean, Hammy, Berdy |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | |
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | Mmejean, Dirtyy, Hammy |
 | Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn
@@ -58,7 +58,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Player | Items | Score
 |---|---|---
-| Berdy | Ebony Flame Gloves, Band of Dark Dominion, Ring of Spellpower | 10 |
+| Berdy | Ebony Flame Gloves, Band of Dark Dominion, Ring of Spellpower, Cloak of the Broodlord | 14 |
 | Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape, Ringo's Blizzard Boots | 21
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch, Bag of Whammies | 34 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem, Mana Igniting Cord, Band of Forced Concentration | 28
@@ -69,7 +69,7 @@ The following tables provide information to help us see attendance, equality of 
 | Midgetmaid | Mind Quickening Gem | 5 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 18 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy | 13 |
-| Seaxlol | Sash of Whispered secrets | 3 |
+| Seaxlol | Sash of Whispered secrets, Band of Dark dominion | 4 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare, Cloak of Consumption | 30 |
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy, Angelista Grasp, Neltharion's Tear | 24 |
 
@@ -77,6 +77,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Nove 13| Onyxia | | Berdy, Dirty, Quix, Seaxlol, Trepid | Mmjean
+| Nov 13 | Nefarian | | Berdy **\[Cloak of the Broodlord\]** , Dirty **\[Nemesis Shoulder\]** , Quix, Seaxlol **\[Band of Dark Dominion\]** ,Trepidot | Mmejean
 | Nov 10 | Onyxia | Chillary, Gumbanski, Eron | Dirty | Mmejean
 | Nov 10 | Broodlord | Chillary, Eron, Gumbanski, Hammy, Midgetmaid **\[Mind Quickening Gem\]** | Berdy, Dirty, Seaxlol, Trepidot | Mmejean
 | Nov 10 | Ragnaros | Chillary, Drpimpolho, Eron (as alt), Gumbanski, Hammy, Letitburn, Midgetmaid | Berdy, Dirty, Seaxlol **\[Sash of Whispered secrets\]** , Trepidot | Mmejean
