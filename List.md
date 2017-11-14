@@ -14,7 +14,7 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---|---|---|
 | Cloak of Consumption | Stormpike Sage's Cloak | 6 | Trepidot, Gumbanski | Eron
 | Jindo's Bag of Whammies | AV Offhand | 1 | Dirtyy | |
-| Touch of Chaos | Bonecreeper Stylus | 1 | | |
+| Touch of Chaos | Bonecreeper Stylus | 1 | | Quix |
 
 | Items BWL | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
@@ -68,7 +68,7 @@ The following tables provide information to help us see attendance, equality of 
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare | 12 |
 | Midgetmaid | Mind Quickening Gem | 5 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 18 |
-| Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy | 13 |
+| Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy, Touch of Chaos | 14 |
 | Seaxlol | Sash of Whispered secrets, Band of Dark dominion | 7 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare, Cloak of Consumption | 30 |
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy, Angelista Grasp, Neltharion's Tear | 24 |
@@ -77,7 +77,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Nov 13 | Hakkar | | Dirty, Berdy,| 
+| Nov 13 | Hakkar | | Dirty, Quix **\[Bloodcaller\]** **\[Touch of Chaos\]** | 
 | Nov 13| Onyxia | | Berdy, Dirty, Quix, Seaxlol, Trepid | Mmjean
 | Nov 13 | Nefarian | | Berdy **\[Cloak of the Broodlord\]** , Dirty **\[Nemesis Shoulder\]** , Quix, Seaxlol **\[Band of Dark Dominion\]** ,Trepidot | Mmejean
 | Nov 10 | Onyxia | Chillary, Gumbanski, Eron | Dirty | Mmejean
