@@ -77,7 +77,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Nove 13| Onyxia | | Berdy, Dirty, Quix, Seaxlol, Trepid | Mmjean
+| Nov 13 | Hakkar | | Dirty, Berdy,| 
+| Nov 13| Onyxia | | Berdy, Dirty, Quix, Seaxlol, Trepid | Mmjean
 | Nov 13 | Nefarian | | Berdy **\[Cloak of the Broodlord\]** , Dirty **\[Nemesis Shoulder\]** , Quix, Seaxlol **\[Band of Dark Dominion\]** ,Trepidot | Mmejean
 | Nov 10 | Onyxia | Chillary, Gumbanski, Eron | Dirty | Mmejean
 | Nov 10 | Broodlord | Chillary, Eron, Gumbanski, Hammy, Midgetmaid **\[Mind Quickening Gem\]** | Berdy, Dirty, Seaxlol, Trepidot | Mmejean
