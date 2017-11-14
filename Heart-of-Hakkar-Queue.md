@@ -5,7 +5,7 @@
 | Fattaymagooz | yes
 | Berdy | yes
 | Dirtyy | yes
-| Zacharia |
+| Zacharia | yes
 | Saexlol |
 | Gumbanski |
 | Drpimpolho |
