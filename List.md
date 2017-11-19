@@ -79,8 +79,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Nov 18 | Firemaw | Chillary, Eron **\[Netherwind Belt\]**, Gumbanski, Hammy, Letitburn, Midgetmaid | | Mmejean
-| Nov 18 | Ragnaros | Chillary, Eron (as alt), Gumbanski, Hammy **\[Gloves of the Hypnotic Flame\]** **\[Azuresong Mageblade\]**, Midgetmaid | | Mmejean
+| Nov 18 | Firemaw | Chillary, Eron **\[Netherwind Belt\]**, Gumbanski, Hammy, Letitburn, Midgetmaid | Berdy, Dirty, Quix, Trepidot | Mmejean
+| Nov 18 | Ragnaros | Chillary, Eron (as alt), Gumbanski, Hammy **\[Gloves of the Hypnotic Flame\]** **\[Azuresong Mageblade\]**, Midgetmaid | Berdy, Dirty, Quix, Trepidot | Mmejean
 | Nov 14 | Hakkar | Chillary, Eron, Gumbanski | Dirty, Quix **\[Bloodcaller\]** **\[Touch of Chaos\]** | 
 | Nov 14 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Midgetmaid | Berdy, Dirty, Quix, Seaxlol, Trepid | Mmejean
 | Nov 14 | Nefarian | Chillary, Eron, Gumbanski, Midgetmaid | Berdy **\[Cloak of the Broodlord\]** , Dirty **\[Nemesis Shoulder\]** , Quix, Seaxlol **\[Band of Dark Dominion\]** ,Trepidot | Mmejean
