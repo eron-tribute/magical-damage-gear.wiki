@@ -38,13 +38,13 @@ The following tables provide information to help us see attendance, equality of 
 
 | Items MC | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
-| Azuresong Mageblade | Inventor's Focal Sword | 8 | Chillary, Eron |
+| Azuresong Mageblade | Inventor's Focal Sword | 8 | Chillary, Eron, Hammy |
 | Choker of Enlightenment | Orb of the Darkmoon | 1 | Mmejean |
 | Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn, Eron* |
 | Gloves of the Hypnotic Flame | Inferno Gloves | 1 | Eron, Hammy |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | Eron*, Drpimpolho |
-| Ring of Spell Power | Songstone of Ironforge | 3 | Hammy,Berdy | Letitburn,
-| Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx,Trepidot |
+| Ring of Spell Power | Songstone of Ironforge | 3 | Hammy, Berdy | Letitburn
+| Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx, Trepidot |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | MemeJean |
 | Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal, Hammy |
 | Talisman of Ephemeral Power | Eye of the Beast | 5 | Truxal*, Trepidot, Eron*, Hammy |
@@ -67,7 +67,7 @@ The following tables provide information to help us see attendance, equality of 
 | Eron | Gloves of the Hypnotic Flame, Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear, Ringo's Blizzard Boots, Mish'undare | 31
 | Gumbanski | Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp, Band of Forced Concentration, Cloak of Consumption | 31
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance, Talisman of Ephemeral Power, Firemaw's Clutch, Azuresong Mageblade, Gloves of the Hypnotic Flame | 35
-| Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare | 12 |
+| Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare, Staff of Dominance | 16 |
 | Midgetmaid | Mind Quickening Gem | 5 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 18 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy, Touch of Chaos | 14 |
@@ -87,7 +87,7 @@ The following tables provide information to help us see attendance, equality of 
 | Nov 13 | Hakkar | Eron, Midgetmaid | Berdy, Saexlol, Trepidot| Mmejean
 | Nov 10 | Onyxia | Chillary, Gumbanski, Eron | Dirty | Mmejean
 | Nov 10 | Broodlord | Chillary, Eron, Gumbanski, Hammy, Midgetmaid **\[Mind Quickening Gem\]** | Berdy, Dirty, Seaxlol, Trepidot | Mmejean
-| Nov 10 | Ragnaros | Chillary, Drpimpolho, Eron (as alt), Gumbanski, Hammy, Letitburn, Midgetmaid | Berdy, Dirty, Seaxlol **\[Sash of Whispered secrets\]** , Trepidot | Mmejean
+| Nov 10 | Ragnaros | Chillary, Drpimpolho, Eron (as alt), Gumbanski, Hammy, Letitburn **\[Staff of Dominance\]**, Midgetmaid | Berdy, Dirty, Seaxlol **\[Sash of Whispered secrets\]** , Trepidot | Mmejean
 | Nov 7 | Hakkar | Eron (as alt), Hammy | Dirtyy, Berdy |
 | Nov 7 | Nefarian | Chillary (sat out), Drpimpolho **\[Band of Forced Concentration\]**, Eron **\[Mish'undare\]**, Gumbanski, Hammy **\[Firemaw's Clutch\]**, Letitburn **\[Netherwind Boots\]** **\[Netherwind Mantle\]** | Berdy, Dirtyy, Quix **\[Bracers of Arcane Accuracy\]**, Trepidot  | Mmejean
 | Nov 6 | Hakkar | Eron, Gumbanski **\[Cloak of Consumption\]** | Trepidot | Mmejean
