@@ -6,7 +6,7 @@
 | Berdy | yes
 | Dirtyy | yes
 | Zacharia | yes
-| Midgetmaid | Nov 21
+| Midgetmaid | yes
 | Krotux | 
 | Saexlol |
 | Gumbanski |
