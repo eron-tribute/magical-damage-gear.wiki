@@ -7,6 +7,7 @@
 | Dirtyy | yes
 | Zacharia | yes
 | Midgetmaid | yes
+| Trepidot |
 | Krotux | 
 | Saexlol |
 | Gumbanski |
