@@ -8,7 +8,6 @@
 | Zacharia | yes
 | Midgetmaid | yes
 | Trepidot |
-| Krotux | 
 | Saexlol |
 | Gumbanski |
 | Drpimpolho |
@@ -17,5 +16,6 @@
 | Hammy |
 | Truxal |
 | Trepidot |
-| LXIV |
 | Eron |
+| LXIV |
+| Krotux |
