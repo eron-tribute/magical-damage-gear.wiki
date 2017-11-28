@@ -25,9 +25,9 @@ The following tables provide information to help us see attendance, equality of 
 | Bracers of Arcane Accuracy | +21 Wrath | 4 | Truxal, Quix | Trepidot |
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski | Berdy
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 4 | MemeJean, Hammy, Berdy |
-| Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | |
+| Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | Mmejean |
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | Mmejean, Dirtyy, Hammy |
-| Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn
+| Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn. Berdy
 | Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Drpimpolho, Gumbanski, Midgetmaid | Letitburn
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy, Letitburn, Trepidot, Eron |
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Truxal, Eron | Berdy, Quix
@@ -60,7 +60,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Player | Items | Score
 |---|---|---
-| Berdy | Ebony Flame Gloves, Band of Dark Dominion, Ring of Spellpower, Cloak of the Broodlord | 14 |
+| Berdy | Ebony Flame Gloves, Band of Dark Dominion, Ring of Spellpower, Cloak of the Broodlord, Mantle of Blackwing Cabal | 16 |
 | Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape, Ringo's Blizzard Boots | 21
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch, Bag of Whammies | 34 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem, Mana Igniting Cord, Band of Forced Concentration | 28
@@ -69,7 +69,7 @@ The following tables provide information to help us see attendance, equality of 
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance, Talisman of Ephemeral Power, Firemaw's Clutch, Azuresong Mageblade, Gloves of the Hypnotic Flame | 35
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare, Staff of Dominance | 16 |
 | Midgetmaid | Mind Quickening Gem | 5 |
-| Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch | 18 |
+| Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch, Ebony Flame Gloves | 21 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy, Touch of Chaos | 14 |
 | Seaxlol | Sash of Whispered secrets, Band of Dark dominion | 7 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare, Cloak of Consumption | 30 |
@@ -79,7 +79,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Nov 27 | Nefarian | | Berdy **\[Mantle of Blackwing Cabal\]**, Dirtyy, Quix, Trepidot  | MmeJean |99
+| Nov 27 | Nefarian | | Berdy **\[Mantle of Blackwing Cabal\]**, Dirtyy, Quix, Trepidot  | MmeJean **\[Ebony Flame Gloves\]** |
 | Nov 21 | Onyxia | Eron, Gumbanski, Hammy, Midgetmaid | Berdy, Dirty, Trepidot, Truxal  | MMejean
 | Nov 21 | Nefarian | Drpimpolho, Eron, Gumbanski, Hammy, Midgetmaid | Berdy, Dirty, Quix, Trepidot **\[Nemesis Chest\]**, Truxal | Mmejean
 | Nov 20 | Hakkar | Eron, Gumbanski, Midgetmaid | Berdy, Quixzapthl, Trepidot |  
