@@ -12,7 +12,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
-| Cloak of Consumption | Stormpike Sage's Cloak | 6 | Trepidot, Gumbanski | Eron
+| Cloak of Consumption | Stormpike Sage's Cloak | 6 | Trepidot, Gumbanski, Eron |
 | Jindo's Bag of Whammies | AV Offhand | 1 | Dirtyy | |
 | Touch of Chaos | Bonecreeper Stylus | 1 | | Quix |
 
@@ -64,7 +64,7 @@ The following tables provide information to help us see attendance, equality of 
 | Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape, Ringo's Blizzard Boots | 21
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch, Bag of Whammies | 34 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem, Mana Igniting Cord, Band of Forced Concentration | 28
-| Eron | Gloves of the Hypnotic Flame, Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear, Ringo's Blizzard Boots, Mish'undare | 31
+| Eron | Gloves of the Hypnotic Flame, Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear, Ringo's Blizzard Boots, Mish'undare, Cloak of Consumption | 37
 | Gumbanski | Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp, Band of Forced Concentration, Cloak of Consumption | 31
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance, Talisman of Ephemeral Power, Firemaw's Clutch, Azuresong Mageblade, Gloves of the Hypnotic Flame | 35
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare, Staff of Dominance | 16 |
@@ -79,7 +79,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Nov 27 | Nefarian | | Berdy **\[Mantle of Blackwing Cabal\]**, Dirtyy **\[Nemesis Boots\]** , Quix, Trepidot  | MmeJean **\[Ebony Flame Gloves\]** |
+| Nov 28 | Nefarian | Drpimpolho, Eron, Gumbanski, Midgetmaid | Berdy **\[Mantle of Blackwing Cabal\]**, Dirtyy **\[Nemesis Boots\]** , Quix, Trepidot  | MmeJean **\[Ebony Flame Gloves\]** |
+| Nov 27 | Hakkar | Eron **\[Cloak of Consumption\]**, Gumbanski | Berdy, Dirtyy, Trepidot |
 | Nov 21 | Onyxia | Eron, Gumbanski, Hammy, Midgetmaid | Berdy, Dirty, Trepidot, Truxal  | MMejean
 | Nov 21 | Nefarian | Drpimpolho, Eron, Gumbanski, Hammy, Midgetmaid | Berdy, Dirty, Quix, Trepidot **\[Nemesis Chest\]**, Truxal | Mmejean
 | Nov 20 | Hakkar | Eron, Gumbanski, Midgetmaid | Berdy, Quixzapthl, Trepidot |  
