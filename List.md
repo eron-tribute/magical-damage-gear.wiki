@@ -79,6 +79,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Nov 27 | Nefarian | | Berdy **\[Mantle of Blackwing Cabal\]**, Dirtyy, Quix, Trepidot  | MmeJean |99
 | Nov 21 | Onyxia | Eron, Gumbanski, Hammy, Midgetmaid | Berdy, Dirty, Trepidot, Truxal  | MMejean
 | Nov 21 | Nefarian | Drpimpolho, Eron, Gumbanski, Hammy, Midgetmaid | Berdy, Dirty, Quix, Trepidot **\[Nemesis Chest\]**, Truxal | Mmejean
 | Nov 20 | Hakkar | Eron, Gumbanski, Midgetmaid | Berdy, Quixzapthl, Trepidot |  
