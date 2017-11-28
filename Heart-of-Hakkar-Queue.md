@@ -7,7 +7,7 @@
 | Dirtyy | yes
 | Zacharia | yes
 | Midgetmaid | yes
-| Lathral |
+| Lathral | yes
 | Trepidot |
 | Saexlol |
 | Gumbanski |
