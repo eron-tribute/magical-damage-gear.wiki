@@ -79,7 +79,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Nov 28 | Nefarian | Drpimpolho, Eron, Gumbanski, Midgetmaid | Berdy **\[Mantle of Blackwing Cabal\]**, Dirtyy **\[Nemesis Boots\]** , Quix, Trepidot  | MmeJean **\[Ebony Flame Gloves\]** |
+| Nov 30 | Ragnaros | | Berdy, Dirty, Trepidot | Mmejean?
+| Nov 27 | Nefarian | Drpimpolho, Eron, Gumbanski, Midgetmaid | Berdy **\[Mantle of Blackwing Cabal\]**, Dirtyy **\[Nemesis Boots\]** , Quix, Trepidot  | MmeJean **\[Ebony Flame Gloves\]** |
 | Nov 27 | Hakkar | Eron **\[Cloak of Consumption\]**, Gumbanski, Midgetmaid | Berdy, Dirtyy, Trepidot |
 | Nov 21 | Onyxia | Eron, Gumbanski, Hammy, Midgetmaid | Berdy, Dirty, Trepidot, Truxal  | MMejean
 | Nov 21 | Nefarian | Drpimpolho, Eron, Gumbanski, Hammy, Midgetmaid | Berdy, Dirty, Quix, Trepidot **\[Nemesis Chest\]**, Truxal | Mmejean
