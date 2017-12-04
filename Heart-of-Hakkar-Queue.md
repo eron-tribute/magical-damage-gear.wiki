@@ -9,7 +9,6 @@
 | Midgetmaid | yes
 | Lathral | yes
 | Trepidot |
-| Saexlol |
 | Gumbanski |
 | Drpimpolho |
 | Chillary |
