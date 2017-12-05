@@ -62,7 +62,7 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---
 | Berdy | Ebony Flame Gloves, Band of Dark Dominion, Ring of Spellpower, Cloak of the Broodlord, Mantle of Blackwing Cabal | 16 |
 | Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape, Ringo's Blizzard Boots | 21
-| Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch, Bag of Whammies | 34 |
+| Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch, Bag of Whammies, Touch of Chaos | 35 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem, Mana Igniting Cord, Band of Forced Concentration | 28
 | Eron | Gloves of the Hypnotic Flame, Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear, Ringo's Blizzard Boots, Mish'undare, Cloak of Consumption | 37
 | Gumbanski | Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp, Band of Forced Concentration, Cloak of Consumption | 31
@@ -79,6 +79,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Dec 04 | Nefarian | | Berdy, Dirty, Quix, Trepidot | 
 | Nov 30 | Ragnaros | | Berdy, Dirty, Trepidot | Mmejean?
 | Nov 27 | Nefarian | Drpimpolho, Eron, Gumbanski, Midgetmaid | Berdy **\[Mantle of Blackwing Cabal\]**, Dirtyy **\[Nemesis Boots\]** , Quix, Trepidot  | MmeJean **\[Ebony Flame Gloves\]** |
 | Nov 27 | Hakkar | Eron **\[Cloak of Consumption\]**, Gumbanski, Midgetmaid | Berdy, Dirtyy, Trepidot |
