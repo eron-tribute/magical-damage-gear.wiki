@@ -82,7 +82,7 @@ The following tables provide information to help us see attendance, equality of 
 | Dec 08 | Nefarian | Eron, Gumbanski, Hammy **\[Mantle of the Blackwing Cabal\]** **\[Mind Quickening Gem\]**, Midgetmaid **\[Netherwind Mantle\]** **\[Cloak of the Broodlord\]**, Tylerwun **\[Netherwind Bindings\]** | Berdy **\[Staff of Shadowflamme\]** , Bucutao, Dirty, Quix, Trepidot | Mmejean
 | Dec 04 | Nefarian | | Berdy, Dirty, Quix, Trepidot | Mmejean
 | Dec 04 | Hakkar | | Dirty **\[Touch of Chaos\]** , Quix, Trepidot, |
-| Dec 04 | Razorgore(attempt) | | Berdy, Dirty, Trepidot | 
+| Dec 04 | Razorgore (attempt) | | Berdy, Dirty, Trepidot | 
 | Dec 01 | Ragnaros | | Berdy, Dirty, Trepidot | Mmejean?
 | Nov 27 | Nefarian | Drpimpolho, Eron, Gumbanski, Midgetmaid | Berdy **\[Mantle of Blackwing Cabal\]**, Dirtyy **\[Nemesis Boots\]** , Quix, Trepidot  | MmeJean **\[Ebony Flame Gloves\]** |
 | Nov 27 | Hakkar | Eron **\[Cloak of Consumption\]**, Gumbanski, Midgetmaid | Berdy, Dirtyy, Trepidot |
