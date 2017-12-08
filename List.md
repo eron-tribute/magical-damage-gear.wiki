@@ -79,7 +79,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Dec 07 | Nefarian | | Berdy **\[Touch of Chaos\]** , Bucutao, Dirty, Quix, Trepidot
+| Dec 07 | Nefarian | | Berdy **\[Staff of Shadowflamme\]** , Bucutao, Dirty, Quix, Trepidot
 | Dec 04 | Nefarian | | Berdy, Dirty, Quix, Trepidot | Mmejean
 | Dec 04 | Hakkar | | Dirty **\[Touch of Chaos\]** , Quix, Trepidot, |
 | Dec 04 | Razorgore(attempt) | | Berdy, Dirty, Trepidot | 
