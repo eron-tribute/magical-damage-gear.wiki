@@ -27,8 +27,8 @@ The following tables provide information to help us see attendance, equality of 
 | Cloak of the Broodlord | Stormpike Sage's Cloak | 4 | MemeJean, Hammy, Berdy |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | Mmejean |
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | Mmejean, Dirtyy, Hammy |
-| Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn. Berdy
-| Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Drpimpolho, Gumbanski, Midgetmaid | Letitburn
+| Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn. Berdy, Hammy
+| Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Drpimpolho, Gumbanski, Midgetmaid, Hammy | Letitburn
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy, Letitburn, Trepidot, Eron |
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Truxal, Eron | Berdy, Quix
 | Ring of Blackrock | | 1 | Mmejean | 
@@ -66,7 +66,7 @@ The following tables provide information to help us see attendance, equality of 
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem, Mana Igniting Cord, Band of Forced Concentration | 28
 | Eron | Gloves of the Hypnotic Flame, Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear, Ringo's Blizzard Boots, Mish'undare, Cloak of Consumption | 37
 | Gumbanski | Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp, Band of Forced Concentration, Cloak of Consumption | 31
-| Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance, Talisman of Ephemeral Power, Firemaw's Clutch, Azuresong Mageblade, Gloves of the Hypnotic Flame | 35
+| Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance, Talisman of Ephemeral Power, Firemaw's Clutch, Azuresong Mageblade, Gloves of the Hypnotic Flame, Mantle of the Blackwing Cabal, Mind Quickening Gem | 42
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare, Staff of Dominance | 16 |
 | Midgetmaid | Mind Quickening Gem | 5 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch, Ebony Flame Gloves | 21 |
@@ -79,7 +79,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Dec 07 | Nefarian | | Berdy **\[Staff of Shadowflamme\]** , Bucutao, Dirty, Quix, Trepidot
+| Dec 08 | Nefarian | Eron, Gumbanski, Hammy **\[Mantle of the Blackwing Cabal\]** **\[Mind Quickening Gem\]**, Midgetmaid **\[Netherwind Mantle\]**, Tylerwun **\[Netherwind Bindings\]** | Berdy **\[Staff of Shadowflamme\]** , Bucutao, Dirty, Quix, Trepidot | Mmejean
 | Dec 04 | Nefarian | | Berdy, Dirty, Quix, Trepidot | Mmejean
 | Dec 04 | Hakkar | | Dirty **\[Touch of Chaos\]** , Quix, Trepidot, |
 | Dec 04 | Razorgore(attempt) | | Berdy, Dirty, Trepidot | 
