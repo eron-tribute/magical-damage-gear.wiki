@@ -8,7 +8,8 @@
 | Zacharia | yes
 | Midgetmaid | yes
 | Lathral | yes
-| Trepidot |
+| Trepidot | yes
+| Kortux | yes
 | Gumbanski |
 | Drpimpolho |
 | Chillary |
@@ -18,4 +19,3 @@
 | Trepidot |
 | Eron |
 | LXIV |
-| Krotux |
