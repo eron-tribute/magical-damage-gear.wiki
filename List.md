@@ -24,7 +24,7 @@ The following tables provide information to help us see attendance, equality of 
 | The Black Book | Nothing | 0 | Truxal |
 | Bracers of Arcane Accuracy | +21 Wrath | 4 | Truxal, Quix | Trepidot |
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski | Berdy
-| Cloak of the Broodlord | Stormpike Sage's Cloak | 4 | MemeJean, Hammy, Berdy |
+| Cloak of the Broodlord | Stormpike Sage's Cloak | 4 | MemeJean, Hammy, Berdy, Midgetmaid |
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | Mmejean |
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | Mmejean, Dirtyy, Hammy |
 | Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn. Berdy, Hammy
@@ -68,7 +68,7 @@ The following tables provide information to help us see attendance, equality of 
 | Gumbanski | Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp, Band of Forced Concentration, Cloak of Consumption | 31
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance, Talisman of Ephemeral Power, Firemaw's Clutch, Azuresong Mageblade, Gloves of the Hypnotic Flame, Mantle of the Blackwing Cabal, Mind Quickening Gem | 42
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare, Staff of Dominance | 16 |
-| Midgetmaid | Mind Quickening Gem | 5 |
+| Midgetmaid | Mind Quickening Gem, Cloak of the Broodlord | 9 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch, Ebony Flame Gloves | 21 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy, Touch of Chaos | 14 |
 | Seaxlol | Sash of Whispered secrets, Band of Dark dominion | 7 |
@@ -79,7 +79,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Dec 08 | Nefarian | Eron, Gumbanski, Hammy **\[Mantle of the Blackwing Cabal\]** **\[Mind Quickening Gem\]**, Midgetmaid **\[Netherwind Mantle\]**, Tylerwun **\[Netherwind Bindings\]** | Berdy **\[Staff of Shadowflamme\]** , Bucutao, Dirty, Quix, Trepidot | Mmejean
+| Dec 08 | Nefarian | Eron, Gumbanski, Hammy **\[Mantle of the Blackwing Cabal\]** **\[Mind Quickening Gem\]**, Midgetmaid **\[Netherwind Mantle\]** **\[Cloak of the Broodlord\]**, Tylerwun **\[Netherwind Bindings\]** | Berdy **\[Staff of Shadowflamme\]** , Bucutao, Dirty, Quix, Trepidot | Mmejean
 | Dec 04 | Nefarian | | Berdy, Dirty, Quix, Trepidot | Mmejean
 | Dec 04 | Hakkar | | Dirty **\[Touch of Chaos\]** , Quix, Trepidot, |
 | Dec 04 | Razorgore(attempt) | | Berdy, Dirty, Trepidot | 
