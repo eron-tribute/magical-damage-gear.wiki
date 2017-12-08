@@ -1,10 +1,10 @@
 | Slot | Awardees
 |---|---|
 | Head | Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Chillary
-| Shoulders | Gumbanski, Letitburn
+| Shoulders | Gumbanski, Letitburn, Midgetmaid
 | Chest | Eron, Gumbanski
-| Wrists | Chillary, Drpimpolho, Gumbanski, Hammy, Letitburn, Eron
+| Wrists | Chillary, Drpimpolho, Gumbanski, Hammy, Letitburn, Eron, Midgetmaid, Tylerwun
 | Hands | Gumbanski, Chillary
 | Waist | Gumbanski, Chillary, Letitburn, Hammy, Eron
-| Legs | Drpimpolho, Eron, Hammy, Gumbanski, Letitburn
+| Legs | Drpimpolho, Eron, Hammy, Gumbanski, Letitburn, Midgetmaid
 | Feet | Gumbanski, Letitburn	
