@@ -1,6 +1,6 @@
 | Slot | Awardees
 |---|---|
-| Head | Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Chillary
+| Head | Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Chillary, Netherwind
 | Shoulders | Gumbanski, Letitburn, Midgetmaid
 | Chest | Eron, Gumbanski
 | Wrists | Chillary, Drpimpolho, Gumbanski, Hammy, Letitburn, Eron, Midgetmaid, Tylerwun
