@@ -25,6 +25,7 @@ The following tables provide information to help us see attendance, equality of 
 | Eyestalk Waistcord* | | |
 | Blessed Qiraji Acolyte Staff* | | |
 | Boots of Epiphany | | |
+| Ring of Swarming Thought* | | |
 
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
