@@ -10,7 +10,7 @@ The following tables provide information to help us see attendance, equality of 
 
 ## Items
 
-| Items AQ | | | | |
+| Items AQ | | Value | | |
 |---|---|---|---|---|
 | Leggings of the Black Blizzard* | | |
 | Royal Scepter of Vek'lor* | | |
@@ -19,7 +19,7 @@ The following tables provide information to help us see attendance, equality of 
 | Ring of Fallen God* | | |
 | Ritsyn's Ring of Chaos* | | |
 | Leggings of the Festering Swarm* | | |
-| Sharpened Silithud Femur* | | |
+| Sharpened Silithud Femur* | | 15 |
 | Cloak of the Devoured* | | |
 | Eyestalk Waistcord* | | |
 | Blessed Qiraji Acolyte Staff* | | |
