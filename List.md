@@ -13,7 +13,7 @@ The following tables provide information to help us see attendance, equality of 
 | Items AQ | | Value | | |
 |---|---|---|---|---|
 | Leggings of the Black Blizzard* | Bloodvine Leggings | 2 |
-| Royal Scepter of Vek'lor* | | |
+| Royal Scepter of Vek'lor* | AV Offhand | 3 |
 | Amulet of Vek'nilash* | | |
 | Dark Storm Gauntlets* | | |
 | Ring of Fallen God* | | |
