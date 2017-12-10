@@ -19,6 +19,8 @@ The following tables provide information to help us see attendance, equality of 
 | Dark Storm Gauntlets* | | |
 | Ring of Fallen God* | | |
 | Ritsyn's Ring of Chaos* | | |
+| Leggings of the Festering Swarm* | | |
+| Sharpened Silithud Femur* | | |
 
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
