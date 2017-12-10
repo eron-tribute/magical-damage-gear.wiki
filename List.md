@@ -17,7 +17,7 @@ The following tables provide information to help us see attendance, equality of 
 | Amulet of Vek'nilash* | Orb of the Darkmoon | 4 |
 | Dark Storm Gauntlets* | Inferno Gloves | 4 |
 | Ring of Fallen God* | Maiden's Circle | 7 |
-| Ritsyn's Ring of Chaos* | | |
+| Ritsyn's Ring of Chaos* | Maiden's Circle | 3 |
 | Leggings of the Festering Swarm* | | |
 | Sharpened Silithud Femur* | Inventor's Focal Sword | 15 |
 | Cloak of the Devoured* | | |
