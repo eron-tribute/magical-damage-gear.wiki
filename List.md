@@ -22,6 +22,7 @@ The following tables provide information to help us see attendance, equality of 
 | Leggings of the Festering Swarm* | | |
 | Sharpened Silithud Femur* | | |
 | Cloak of the Devoured* | | |
+| Eyestalk Waistcord | | |
 
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
