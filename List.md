@@ -10,10 +10,9 @@ The following tables provide information to help us see attendance, equality of 
 
 ## Items
 
-| Items AQ20 | | | | |
+| Items AQ | | | | |
 |---|---|---|---|---|
 | Leggings of the Black Blizzard* | | |
-| Staff of the Ruins | | |
 | Royal Scepter of Vek'lor* | | |
 | Amulet of Vek'nilash* | | |
 | Dark Storm Gauntlets* | | |
@@ -24,10 +23,11 @@ The following tables provide information to help us see attendance, equality of 
 | Cloak of the Devoured* | | |
 | Eyestalk Waistcord* | | |
 | Blessed Qiraji Acolyte Staff* | | |
-| Boots of Epiphany | | |
 | Ring of Swarming Thought* | | |
 | Fetish of the Sand Reaver* | | |
-
+| | | |
+| Staff of the Ruins | | |
+| Boots of Epiphany | | |
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
