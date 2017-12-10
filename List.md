@@ -17,14 +17,14 @@ The following tables provide information to help us see attendance, equality of 
 | Amulet of Vek'nilash* | Orb of the Darkmoon | 4 |
 | Dark Storm Gauntlets* | Inferno Gloves | 4 |
 | Ring of Fallen God* | Maiden's Circle | 7 |
-| Ritsyn's Ring of Chaos* | Maiden's Circle | 3 |
-| Leggings of the Festering Swarm* | | |
+| Ritsyn's Ring of Chaos* | Maiden's Circle | 4 |
+| Leggings of the Festering Swarm* | Bloodvine Leggings | 2 |
 | Sharpened Silithud Femur* | Inventor's Focal Sword | 15 |
-| Cloak of the Devoured* | | |
-| Eyestalk Waistcord* | | |
-| Blessed Qiraji Acolyte Staff* | | |
-| Ring of Swarming Thought* | | |
-| Fetish of the Sand Reaver* | | |
+| Cloak of the Devoured* | Stormpike Sage's Cloak | 7 |
+| Eyestalk Waistcord* | Stormpike Cloth Girdle | 7 |
+| Blessed Qiraji Acolyte Staff* | Inventor's Focal Sword/AV Offhand | 14 |
+| Ring of Swarming Thought* | Maiden's Circle | 7 |
+| Fetish of the Sand Reaver* |  | 5 |
 | | | |
 | Staff of the Ruins | | |
 | Boots of Epiphany | | |
