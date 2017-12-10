@@ -17,6 +17,7 @@ The following tables provide information to help us see attendance, equality of 
 | Royal Scepter of Vek'lor* | | |
 | Amulet of Vek'nilash* | | |
 | Dark Storm Gauntlets* | | |
+| Ring of Fallen God* | | |
 
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
