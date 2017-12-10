@@ -12,8 +12,9 @@ The following tables provide information to help us see attendance, equality of 
 
 | Items AQ20 | | | | |
 |---|---|---|---|---|
-| Leggings of the Black Blizzard | | |
+| Leggings of the Black Blizzard* | | |
 | Staff of the Ruins | | |
+
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
