@@ -18,6 +18,7 @@ The following tables provide information to help us see attendance, equality of 
 | Amulet of Vek'nilash* | | |
 | Dark Storm Gauntlets* | | |
 | Ring of Fallen God* | | |
+| Ritsyn's Ring of Chaos* | | |
 
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
