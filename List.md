@@ -16,7 +16,7 @@ The following tables provide information to help us see attendance, equality of 
 | Royal Scepter of Vek'lor* | AV Offhand | 3 |
 | Amulet of Vek'nilash* | Orb of the Darkmoon | 4 |
 | Dark Storm Gauntlets* | Inferno Gloves | 4 |
-| Ring of Fallen God* | | |
+| Ring of Fallen God* | Maiden's Circle | 7 |
 | Ritsyn's Ring of Chaos* | | |
 | Leggings of the Festering Swarm* | | |
 | Sharpened Silithud Femur* | Inventor's Focal Sword | 15 |
