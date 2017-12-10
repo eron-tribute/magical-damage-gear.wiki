@@ -12,14 +12,14 @@ The following tables provide information to help us see attendance, equality of 
 
 | Items AQ | | Value | | |
 |---|---|---|---|---|
-| Leggings of the Black Blizzard* | | |
+| Leggings of the Black Blizzard* | Bloodvine Leggings | 2 |
 | Royal Scepter of Vek'lor* | | |
 | Amulet of Vek'nilash* | | |
 | Dark Storm Gauntlets* | | |
 | Ring of Fallen God* | | |
 | Ritsyn's Ring of Chaos* | | |
 | Leggings of the Festering Swarm* | | |
-| Sharpened Silithud Femur* | | 15 |
+| Sharpened Silithud Femur* | Inventor's Focal Sword | 15 |
 | Cloak of the Devoured* | | |
 | Eyestalk Waistcord* | | |
 | Blessed Qiraji Acolyte Staff* | | |
