@@ -23,6 +23,7 @@ The following tables provide information to help us see attendance, equality of 
 | Sharpened Silithud Femur* | | |
 | Cloak of the Devoured* | | |
 | Eyestalk Waistcord* | | |
+| Blessed Qiraji Acolyte Staff* | | |
 
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
