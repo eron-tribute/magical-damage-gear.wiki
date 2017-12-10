@@ -24,6 +24,7 @@ The following tables provide information to help us see attendance, equality of 
 | Cloak of the Devoured* | | |
 | Eyestalk Waistcord* | | |
 | Blessed Qiraji Acolyte Staff* | | |
+| Boots of Epiphany | | |
 
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
