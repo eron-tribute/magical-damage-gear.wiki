@@ -26,6 +26,7 @@ The following tables provide information to help us see attendance, equality of 
 | Blessed Qiraji Acolyte Staff* | | |
 | Boots of Epiphany | | |
 | Ring of Swarming Thought* | | |
+| Fetish of the Sand Reaver* | | |
 
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
