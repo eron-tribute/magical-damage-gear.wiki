@@ -31,7 +31,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Items ZG | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
-| Cloak of Consumption | Stormpike Sage's Cloak | 6 | Trepidot, Gumbanski, Eron |
+| Cloak of Consumption | Stormpike Sage's Cloak | 6 | Trepidot, Gumbanski, Eron, Dirty |
 | Jindo's Bag of Whammies | AV Offhand | 1 | Dirtyy | |
 | Touch of Chaos | Bonecreeper Stylus | 1 | Dirty, Quix | Quix |
 
@@ -81,7 +81,7 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---
 | Berdy | Ebony Flame Gloves, Band of Dark Dominion, Ring of Spellpower, Cloak of the Broodlord, Mantle of Blackwing Cabal, Staff of Shadowflamme | 29 |
 | Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape, Ringo's Blizzard Boots | 21
-| Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch, Bag of Whammies, Touch of Chaos | 35 |
+| Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch, Bag of Whammies, Touch of Chaos, Cloak of Consumption | 41 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem, Mana Igniting Cord, Band of Forced Concentration, Cloak of the Broodlord | 32
 | Eron | Gloves of the Hypnotic Flame, Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear, Ringo's Blizzard Boots, Mish'undare, Cloak of Consumption | 37
 | Gumbanski | Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp, Band of Forced Concentration, Cloak of Consumption | 31
