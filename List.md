@@ -59,7 +59,7 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---|---|---|
 | Azuresong Mageblade | Inventor's Focal Sword | 8 | Chillary, Eron, Hammy |
 | Choker of Enlightenment | Orb of the Darkmoon | 1 | Mmejean |
-| Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn, Eron* |
+| Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn, Eron*, Trepidot |
 | Gloves of the Hypnotic Flame | Inferno Gloves | 1 | Eron, Hammy |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | Eron*, Drpimpolho |
 | Ring of Spell Power | Songstone of Ironforge | 3 | Hammy, Berdy | Letitburn
@@ -91,13 +91,14 @@ The following tables provide information to help us see attendance, equality of 
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch, Ebony Flame Gloves | 21 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy, Touch of Chaos | 14 |
 | Seaxlol | Sash of Whispered secrets, Band of Dark dominion | 7 |
-| Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare, Cloak of Consumption | 30 |
+| Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare, Cloak of Consumption, Choker of the firelord | 33 |
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy, Angelista Grasp, Neltharion's Tear | 24 |
 
 ## Attendance
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Dec 12 | Ragnaros | | Berdy, Dirty, Quix, Trepidot **\[Choker of the Firelord\]**  | Mmejean
 | Dec 11 | Hakkar | | |
 | Dec 08 | Nefarian | Eron, Gumbanski, Hammy **\[Mantle of the Blackwing Cabal\]** **\[Mind Quickening Gem\]**, Midgetmaid **\[Netherwind Mantle\]** **\[Cloak of the Broodlord\]**, Tylerwun **\[Netherwind Bindings\]** | Berdy **\[Staff of Shadowflamme\]** , Bucutao, Dirty, Quix, Trepidot | Mmejean
 | Dec 05 | Nefarian | Drpimpolho **\[Cloak of the Broodlord\]**, Eron, Gumbanski, Hammy, Midgetmaid, Tylerwun | Berdy, Dirty, Quix, Trepidot | Mmejean
