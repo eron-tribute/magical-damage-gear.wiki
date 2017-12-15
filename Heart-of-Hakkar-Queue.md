@@ -9,7 +9,7 @@
 | Midgetmaid | yes
 | Lathral | yes
 | Trepidot | yes
-| Kortux | yes
+| Krotux | yes
 | Gumbanski |
 | Drpimpolho |
 | Chillary |
