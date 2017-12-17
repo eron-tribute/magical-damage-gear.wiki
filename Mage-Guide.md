@@ -38,7 +38,7 @@
   * [Cerebral Cortex Compound](http://db.vanillagaming.org/?item=8423)
 
 ## Understanding Rolling Ignites
-When a fire mage crits, the ignite debuff is applied to your target.  It will tick twice.  Once two seconds after and again after four seconds.  Each tick will be 20% of your initial damage.  So if your fireball crits for 2000 damage, you'll also get two ticks of ignite for 400 damage each.
+When a fire mage crits, the ignite debuff is applied to your target.  It will tick twice.  Once after two seconds after again after four seconds.  Each tick will be 20% of your initial damage.  So if your fireball crits for 2000 damage, you'll also get two ticks of ignite for 400 damage each.
 
 Things get interesting though with multiple crits since there is only one ignite debuff that is shared by all mages.  If ignite is reapplied before it ticks twice, the ignite will be extended to last an additional tick and the damage from the new crit will be added into the ignite's damage.  Here's an example of how that plays out:
   1. Eron crits for 1600 damage.  Ignite's damage is now 350.
