@@ -20,6 +20,7 @@
 
 ## Consumables
 (listed in order of Eron's estimation of greatest return on investment)
+  * [Limited Invulnerability Potion](http://db.vanillagaming.org/?item=3387)
   * [Brilliant Wizard Oil](http://db.vanillagaming.org/?item=20749) (available when AQ40 opens)
   * [Spirit of Zanza](http://db.vanillagaming.org/?item=20079)
   * [Elixir of Greater Firepower](http://db.vanillagaming.org/?item=21546) (available when AQ40 opens)
