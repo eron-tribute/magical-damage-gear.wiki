@@ -10,8 +10,9 @@ The following tables provide information to help us see attendance, equality of 
 
 ## Items
 
-| Items AQ | | Value | | |
+| Item | Upgrade From | Value | Awardees | Wish Listed By |
 |---|---|---|---|---|
+| **Ahn'Qiraj** | | | | |
 | Leggings of the Black Blizzard* | Bloodvine Leggings | 2 |
 | Royal Scepter of Vek'lor* | AV Offhand | 3 |
 | Amulet of Vek'nilash* | Orb of the Darkmoon | 4 |
@@ -28,15 +29,11 @@ The following tables provide information to help us see attendance, equality of 
 | | | |
 | Staff of the Ruins | | |
 | Boots of Epiphany | | |
-
-| Items ZG | Upgrade From | Value | Awardees | Wish Listed By
-|---|---|---|---|---|
+| **Zul Gurub** | | | |
 | Cloak of Consumption | Stormpike Sage's Cloak | 6 | Trepidot, Gumbanski, Eron, Dirty |
 | Jindo's Bag of Whammies | AV Offhand | 1 | Dirtyy | |
 | Touch of Chaos | Bonecreeper Stylus | 1 | Dirty, Quix | Quix |
-
-| Items BWL | Upgrade From | Value | Awardees | Wish Listed By
-|---|---|---|---|---|
+| **Blackwing Lair** | | | |
 | Angelista's Grasp | Stormpike Cloth Girdle | 3 | Trux, Gumbanski |
 | Band of Dark Dominion | Songstone of Ironforge| 3 | Berdy, Dirtyy, Quixx, Truxal, Trepidot, Memejean  | |
 | Band of Forced Concentration | Songstone of Ironforge | 4 | Eron, Gumbanski, Drpimpolho |
@@ -54,7 +51,6 @@ The following tables provide information to help us see attendance, equality of 
 | Ringo's Blizzard Boots | Dragonrider Boots | 1 | Drpimpolho, Hammy, Chillary, Gumbanski, Eron | 
 | Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho, Berdy | Hammy, Trepidot,Quix |
 | Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 | Trepidot
-
 | Items MC | Upgrade From | Value | Awardees | Wish Listed By
 |---|---|---|---|---|
 | Azuresong Mageblade | Inventor's Focal Sword | 8 | Chillary, Eron, Hammy |
