@@ -18,4 +18,13 @@
   * Feet: [Minor Speed](http://db.vanillagaming.org/?spell=13890)
   * Weapon: [Spell Power](http://db.vanillagaming.org/?spell=22749)
 
-# Consumables
+# Consumables (listed in order of Eron's estimation greatest return on investment)
+  * [Brilliant Wizard Oil](http://db.vanillagaming.org/?item=20749) (available when AQ40 opens)
+  * [Spirit of Zanza](http://db.vanillagaming.org/?item=20079)
+  * [Elixir of Greater Firepower](http://db.vanillagaming.org/?item=21546) (available when AQ40 opens)
+  * [Greater Arcane Elixir](http://db.vanillagaming.org/?item=13454)
+  * [Flask of Supreme Power](http://db.vanillagaming.org/?item=13512)
+  * [Mageblood Potion](http://db.vanillagaming.org/?item=20007)
+  * [Runn Tum Tuber Surprise](http://db.vanillagaming.org/?item=21519) or [Nightfin Soup](http://db.vanillagaming.org/?item=13931)
+  * [Mistletoe](http://db.vanillagaming.org/?item=21519)
+  * [Crystal Force](http://db.vanillagaming.org/?item=11563)
