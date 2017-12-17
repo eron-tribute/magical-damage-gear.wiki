@@ -25,6 +25,7 @@
   * [Greater Arcane Elixir](http://db.vanillagaming.org/?item=13454)
   * [Flask of Supreme Power](http://db.vanillagaming.org/?item=13512)
   * [Mageblood Potion](http://db.vanillagaming.org/?item=20007)
+  * [Major Mana Potion](http://db.vanillagaming.org/?item=13444)
   * [Runn Tum Tuber Surprise](http://db.vanillagaming.org/?item=21519) or [Nightfin Soup](http://db.vanillagaming.org/?item=13931)
   * [Mistletoe](http://db.vanillagaming.org/?item=21519)
   * [Crystal Force](http://db.vanillagaming.org/?item=11563)
