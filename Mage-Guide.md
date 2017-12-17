@@ -36,3 +36,19 @@
   * [Demonic Rune](http://db.vanillagaming.org/?item=12662) and [Dark Rune](http://db.vanillagaming.org/?item=20520)
   * [Gordok Green Grog](http://db.vanillagaming.org/?item=18269)
   * [Cerebral Cortex Compound](http://db.vanillagaming.org/?item=8423)
+
+## Understanding Rolling Ignites
+When a fire mage crits, the ignite debuff is applied to your target.  It will tick twice.  Once two seconds after and again after four seconds.  Each tick will be 20% of your initial damage.  So if your fireball crits for 2000 damage, you'll also get two ticks of ignite for 400 damage each.
+
+Things get interesting though with multiple crits since there is only one ignite debuff that is shared by all mages.  If ignite is reapplied before it ticks twice, the ignite will be extended to last an additional tick and the damage from the new crit will be added into the ignite's damage.  Here's an example of how that plays out:
+  1. Eron crits for 1600 damage.  Ignite's damage is now 350.
+  1. Ignite ticks for 350 damage.
+  1. Hammy crits for 2000 damage.  400 is added to ignite's damage to make it 750.
+  1. Ignite ticks for 750 damage.
+  1. Ignite ticks for 750 damage.
+
+As you can see this is a very powerful mechanic.  With multiple mages critting we will see damage from ignite exceeding the expected 40% of initial spell damage.  In the example above - ignite does 350 more damage than one would expect.  
+There is no limit to how long an ignite can roll.  If in our example a mage crit between events 4 and 5, the ignite would again be extended for an additional tick while further growing the ignite's damage.  There **is** a limit to how large the ignite's damage can get though.  Once an ignite includes the damage from 5 spells, subsequent crits will replace one of the previous spell's contribution rather than add to the total.
+
+Needless to say, with many fire mages this mechanic can get "out of hand" quickly.  This is good for killing monsters, but also good for getting mages killed and perhaps even wiping the entire raid if not handled properly.  The reason why it kills mages is because all of the threat for an ignite during its life goes to the mage who initiated it.  There may be times where all fire mages will need to switch to frostbolt to let the ignite wear off.  Abusing invulnerability with potions and blessings will also do wonders.
+
