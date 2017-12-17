@@ -18,7 +18,8 @@
   * Feet: [Minor Speed](http://db.vanillagaming.org/?spell=13890)
   * Weapon: [Spell Power](http://db.vanillagaming.org/?spell=22749)
 
-# Consumables (listed in order of Eron's estimation greatest return on investment)
+# Consumables
+(listed in order of Eron's estimation greatest return on investment)
   * [Brilliant Wizard Oil](http://db.vanillagaming.org/?item=20749) (available when AQ40 opens)
   * [Spirit of Zanza](http://db.vanillagaming.org/?item=20079)
   * [Elixir of Greater Firepower](http://db.vanillagaming.org/?item=21546) (available when AQ40 opens)
