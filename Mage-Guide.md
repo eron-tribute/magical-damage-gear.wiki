@@ -48,6 +48,8 @@ Things get interesting though with multiple crits since there is only one ignite
   1. Ignite ticks for 740 damage.
 
 As you can see this is a very powerful mechanic.  With multiple mages critting we will see damage from ignite exceeding the expected 40% of initial spell damage.  In the example above - ignite does 340 more damage than one would expect. 
- There is no limit to how long an ignite can roll.  If in our example a mage crit between events 4 and 5, the ignite would again be extended for an additional tick while further growing the ignite's damage.  There **is** a limit to how large the ignite's damage can get though.  Once an ignite includes the damage from 5 spells, subsequent crits will replace one of the previous spell's contribution rather than add to the total.
+ There is no limit to how long an ignite can roll.  If in our example a mage crit between events 4 and 5, the ignite would again be extended for an additional tick while further growing the ignite's damage.
+
+There **is** a limit to how large the ignite's damage can get though.  Once an ignite includes the damage from 5 spells, subsequent crits will replace one of the previous spell's contribution rather than add to the total.
 
 Needless to say, with many fire mages this mechanic can get "out of hand" quickly.  This is good for killing monsters, but also good for getting mages killed and perhaps even wiping the entire raid if not handled properly.  The reason why it kills mages is because all of the threat for an ignite during its life goes to the mage who initiated it.  There may be times where all fire mages will need to switch to frostbolt to let the ignite wear off.  Abusing invulnerability with potions and blessings will also do wonders.
