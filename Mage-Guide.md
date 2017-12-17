@@ -30,4 +30,5 @@
   * [Runn Tum Tuber Surprise](http://db.vanillagaming.org/?item=21519) or [Nightfin Soup](http://db.vanillagaming.org/?item=13931)
   * [Mistletoe](http://db.vanillagaming.org/?item=21519)
   * [Crystal Force](http://db.vanillagaming.org/?item=11563)
+  * [Gordok Green Grog](http://db.vanillagaming.org/?item=18269)
   * [Cerebral Cortex Compound](http://db.vanillagaming.org/?item=8423)
