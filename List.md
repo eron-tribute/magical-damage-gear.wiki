@@ -13,7 +13,6 @@ The following tables provide information to help us see attendance, equality of 
 | Item | Upgrade From | Value | Awardees | Wish Listed By |
 |---|---|---|---|---|
 | **Temple of Ahn'Qiraj** | | | | |
-| Leggings of the Black Blizzard* | Bloodvine Leggings | 2 |
 | Royal Scepter of Vek'lor* | AV Offhand | 3 |
 | Amulet of Vek'nilash* | Orb of the Darkmoon | 4 |
 | Dark Storm Gauntlets* | Inferno Gloves | 4 |
@@ -27,8 +26,7 @@ The following tables provide information to help us see attendance, equality of 
 | Ring of Swarming Thought* | Maiden's Circle | 7 |
 | Fetish of the Sand Reaver* |  | 5 |
 | **Ruins of Ahn'Qiraj** | | |
-| Staff of the Ruins | | |
-| Boots of Epiphany | | |
+| Leggings of the Black Blizzard* | Bloodvine Leggings | 2 |
 | **Zul Gurub** | | | |
 | Cloak of Consumption | Stormpike Sage's Cloak | 6 | Trepidot, Gumbanski, Eron, Dirty, Midgetmaid\* |
 | Jindo's Bag of Whammies | AV Offhand | 1 | Dirtyy | |
