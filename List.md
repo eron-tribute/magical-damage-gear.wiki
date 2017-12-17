@@ -12,7 +12,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Item | Upgrade From | Value | Awardees | Wish Listed By |
 |---|---|---|---|---|
-| **Ahn'Qiraj** | | | | |
+| **Temple of Ahn'Qiraj** | | | | |
 | Leggings of the Black Blizzard* | Bloodvine Leggings | 2 |
 | Royal Scepter of Vek'lor* | AV Offhand | 3 |
 | Amulet of Vek'nilash* | Orb of the Darkmoon | 4 |
@@ -26,11 +26,11 @@ The following tables provide information to help us see attendance, equality of 
 | Blessed Qiraji Acolyte Staff* | Inventor's Focal Sword/AV Offhand | 14 |
 | Ring of Swarming Thought* | Maiden's Circle | 7 |
 | Fetish of the Sand Reaver* |  | 5 |
-| | | |
+| **Ruins of Ahn'Qiraj** | | |
 | Staff of the Ruins | | |
 | Boots of Epiphany | | |
 | **Zul Gurub** | | | |
-| Cloak of Consumption | Stormpike Sage's Cloak | 6 | Trepidot, Gumbanski, Eron, Dirty |
+| Cloak of Consumption | Stormpike Sage's Cloak | 6 | Trepidot, Gumbanski, Eron, Dirty, Midgetmaid\* |
 | Jindo's Bag of Whammies | AV Offhand | 1 | Dirtyy | |
 | Touch of Chaos | Bonecreeper Stylus | 1 | Dirty, Quix | Quix |
 | **Blackwing Lair** | | | |
@@ -51,8 +51,7 @@ The following tables provide information to help us see attendance, equality of 
 | Ringo's Blizzard Boots | Dragonrider Boots | 1 | Drpimpolho, Hammy, Chillary, Gumbanski, Eron | 
 | Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho, Berdy | Hammy, Trepidot,Quix |
 | Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 | Trepidot
-| Items MC | Upgrade From | Value | Awardees | Wish Listed By
-|---|---|---|---|---|
+| **The Molten Core** | | | |
 | Azuresong Mageblade | Inventor's Focal Sword | 8 | Chillary, Eron, Hammy |
 | Choker of Enlightenment | Orb of the Darkmoon | 1 | Mmejean |
 | Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn, Eron*, Trepidot |
@@ -64,11 +63,6 @@ The following tables provide information to help us see attendance, equality of 
 | Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal, Hammy |
 | Talisman of Ephemeral Power | Eye of the Beast | 5 | Truxal*, Trepidot, Eron*, Hammy |
 
-
-| Items Onyxia | Upgrade From | Value | Awardees | Wish Listed By
-|---|---|---|---|---|
-| Sapphiron Drape | Stormpike Sage's Cloak | 1 | Gumbanski, Chillary |
-
 \* Received outside of Tribute's raids
 
 ## Tribute Gear Score
@@ -76,7 +70,7 @@ The following tables provide information to help us see attendance, equality of 
 | Player | Items | Score
 |---|---|---
 | Berdy | Ebony Flame Gloves, Band of Dark Dominion, Ring of Spellpower, Cloak of the Broodlord, Mantle of Blackwing Cabal, Staff of Shadowflamme | 29 |
-| Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Sapphiron Drape, Ringo's Blizzard Boots | 21
+| Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Ringo's Blizzard Boots | 20
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch, Bag of Whammies, Touch of Chaos, Cloak of Consumption | 41 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem, Mana Igniting Cord, Band of Forced Concentration, Cloak of the Broodlord | 32
 | Eron | Gloves of the Hypnotic Flame, Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear, Ringo's Blizzard Boots, Mish'undare, Cloak of Consumption | 37
