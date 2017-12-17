@@ -1,5 +1,5 @@
 ## Talents
-  * [Fire/Mana](https://db.vanillagaming.org/?talent#of0E00MZxg0zfcut0h).  This will certainly be the best spec for C'Thun.
+  * [Fire/Mana](https://db.vanillagaming.org/?talent#of0E00MZxg0zfcut0h).  This will certainly be the best spec for C'Thun.  Although you might want to change Pyroblast and Blastwave to Incinerate.
 
 ## Good and easy to obtain extra-raid gear
   * **[Bloodvine Garb](https://db.vanillagaming.org/?itemset=421)** (max tailoring for full benefit)
