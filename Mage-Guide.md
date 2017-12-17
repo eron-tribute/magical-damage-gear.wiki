@@ -29,6 +29,7 @@
   * [Mageblood Potion](http://db.vanillagaming.org/?item=20007)
   * [Major Mana Potion](http://db.vanillagaming.org/?item=13444)
   * [Runn Tum Tuber Surprise](http://db.vanillagaming.org/?item=21519) or [Nightfin Soup](http://db.vanillagaming.org/?item=13931)
+  * [Goblin Sapper Charge](http://db.vanillagaming.org/?item=10646)
   * [Mistletoe](http://db.vanillagaming.org/?item=21519)
   * [Whipper Root Tuber](http://db.vanillagaming.org/?item=11951)
   * [Crystal Force](http://db.vanillagaming.org/?item=11563)
