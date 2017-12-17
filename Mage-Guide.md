@@ -11,7 +11,7 @@
 ## Enchants
   * Head/Legs: [Presence of Sight](http://db.vanillagaming.org/?item=19787)
   * Shoulder: [Zandalar Signet of Mojo](http://db.vanillagaming.org/?item=20076)
-  * Back: [Subtlety](http://db.vanillagaming.org/?spell=25084)
+  * Back: [Subtlety](http://db.vanillagaming.org/?spell=25084) (available when AQ40 opens)
   * Chest: [Greater Stats](http://db.vanillagaming.org/?spell=20025)
   * Wrist: [Greater Intellect](http://db.vanillagaming.org/?spell=20008)
   * Hands: [Fire Power](http://db.vanillagaming.org/?spell=20008) (available when AQ40 opens)
