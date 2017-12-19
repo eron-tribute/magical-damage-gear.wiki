@@ -54,7 +54,7 @@ The following tables provide information to help us see attendance, equality of 
 | Choker of Enlightenment | Orb of the Darkmoon | 1 | Mmejean |
 | Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn, Eron*, Trepidot |
 | Gloves of the Hypnotic Flame | Inferno Gloves | 1 | Eron, Hammy |
-| Mana Igniting Cord | Stormpike Cloth Girdle | 4 | Eron*, Drpimpolho |
+| Mana Igniting Cord | Stormpike Cloth Girdle | 4 | Eron*, Drpimpolho, Midgetmaid  |
 | Ring of Spell Power | Songstone of Ironforge | 3 | Hammy, Berdy | Letitburn
 | Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx, Trepidot |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | MemeJean |
@@ -75,7 +75,7 @@ The following tables provide information to help us see attendance, equality of 
 | Gumbanski | Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp, Band of Forced Concentration, Cloak of Consumption | 31
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance, Talisman of Ephemeral Power, Firemaw's Clutch, Azuresong Mageblade, Gloves of the Hypnotic Flame, Mantle of the Blackwing Cabal, Mind Quickening Gem | 42
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare, Staff of Dominance | 16 |
-| Midgetmaid | Mind Quickening Gem, Cloak of the Broodlord | 9 |
+| Midgetmaid | Mind Quickening Gem, Cloak of the Broodlord, Mana Igniting Cord | 13 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch, Ebony Flame Gloves | 21 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy, Touch of Chaos | 14 |
 | Seaxlol | Sash of Whispered secrets, Band of Dark dominion | 7 |
