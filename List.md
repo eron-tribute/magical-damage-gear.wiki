@@ -86,7 +86,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Dec 15 | Nefarian | Eron, Gumbanski, Hammy, Midgetmaid, Tylerwun | | Mmejean
+| Dec 15 | Nefarian | Eron, Gumbanski, Hammy, Midgetmaid, Tylerwun |  Berdy, Dirty, Quix, Trepidot| Mmejean
 | Dec 12 | Ragnaros | Eron (on alt), Gumbanski, Midgetmaid | Berdy, Dirty, Quix, Trepidot **\[Choker of the Firelord\]**  | Mmejean
 | Dec 11 | Hakkar | Gumbanski, Midgetmaid | Dirty **\[Cloak of Consumption\]** , Trepidot |
 | Dec 08 | Nefarian | Eron, Gumbanski, Hammy **\[Mantle of the Blackwing Cabal\]** **\[Mind Quickening Gem\]**, Midgetmaid **\[Netherwind Mantle\]** **\[Cloak of the Broodlord\]**, Tylerwun **\[Netherwind Bindings\]** | Berdy **\[Staff of Shadowflamme\]** , Bucutao, Dirty, Quix, Trepidot | Mmejean
