@@ -86,7 +86,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Dec 22 | Firemaw | Chillary, Drpimpolho, Eron, Gumbanski, Midgetmaid, Morathia | |
+| Dec 22 | Firemaw | Chillary, Drpimpolho, Eron, Gumbanski, Midgetmaid, Morathia | Berdy, Dirty, Quix (at Firemaw), Trepidot |
 | Dec 19 | Ragnaros | Chillary **\[Mana Igniting Cord\]**, Drpimpolho, Eron (on alt), Gumbanski, Hammy, Midgetmaid | Dirty, Quix, Trepidot, Truxal | Mmejean
 | Dec 15 | Nefarian | Eron, Gumbanski, Hammy, Midgetmaid, Tylerwun |  Berdy, Dirty, Quix, Trepidot| Mmejean
 | Dec 12 | Ragnaros | Eron (on alt), Gumbanski, Midgetmaid **\[Mana Igniting Cord\]** | Berdy, Dirty, Quix, Trepidot **\[Choker of the Firelord\]**  | Mmejean
