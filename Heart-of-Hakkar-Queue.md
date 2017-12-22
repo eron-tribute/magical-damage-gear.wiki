@@ -17,5 +17,4 @@
 | Mmejean |
 | Hammy |
 | Truxal |
-| Trepidot |
 | LXIV |
