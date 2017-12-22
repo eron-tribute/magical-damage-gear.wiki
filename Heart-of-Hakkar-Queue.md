@@ -10,12 +10,12 @@
 | Lathral | yes
 | Trepidot | yes
 | Krotux | yes
-| Gumbanski |
+| Gumbanski | yes
+| Eron |
 | Drpimpolho |
 | Chillary |
 | Mmejean |
 | Hammy |
 | Truxal |
 | Trepidot |
-| Eron |
 | LXIV |
