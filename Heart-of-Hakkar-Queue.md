@@ -11,8 +11,8 @@
 | Trepidot | yes
 | Krotux | yes
 | Gumbanski | yes
+| Morathia | yes
 | Eron |
-| Morathia |
 | Drpimpolho |
 | Chillary |
 | Mmejean |
