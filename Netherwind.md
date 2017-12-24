@@ -7,4 +7,4 @@
 | Hands | Gumbanski, Chillary
 | Waist | Gumbanski, Chillary, Letitburn, Hammy, Eron
 | Legs | Drpimpolho, Eron, Hammy, Gumbanski, Letitburn, Midgetmaid, Tylerwun
-| Feet | Gumbanski, Letitburn	
+| Feet | Gumbanski, Letitburn, Midgetmaid	
