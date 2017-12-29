@@ -33,7 +33,7 @@
   * [Mistletoe](http://db.vanillagaming.org/?item=21519)
   * [Whipper Root Tuber](http://db.vanillagaming.org/?item=11951)
   * [Crystal Force](http://db.vanillagaming.org/?item=11563)
-  * [Demonic Rune](http://db.vanillagaming.org/?item=12662) and [Dark Rune](http://db.vanillagaming.org/?item=20520)
+  * [Demonic Rune](http://db.vanillagaming.org/?item=12662) or [Dark Rune](http://db.vanillagaming.org/?item=20520)
   * [Gordok Green Grog](http://db.vanillagaming.org/?item=18269)
   * [Cerebral Cortex Compound](http://db.vanillagaming.org/?item=8423)
 
