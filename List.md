@@ -47,7 +47,7 @@ The following tables provide information to help us see attendance, equality of 
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Truxal, Eron | Berdy, Quix
 | Ring of Blackrock | | 1 | Mmejean | 
 | Ringo's Blizzard Boots | Dragonrider Boots | 1 | Drpimpolho, Hammy, Chillary, Gumbanski, Eron | 
-| Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho, Berdy | Hammy, Trepidot,Quix |
+| Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho, Berdy, Quix | Hammy, Trepidot,Quix |
 | Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 | Trepidot
 | **The Molten Core** | | | |
 | Azuresong Mageblade | Inventor's Focal Sword | 8 | Chillary, Eron, Hammy |
@@ -77,7 +77,7 @@ The following tables provide information to help us see attendance, equality of 
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare, Staff of Dominance | 16 |
 | Midgetmaid | Mind Quickening Gem, Cloak of the Broodlord, Mana Igniting Cord | 13 |
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch, Ebony Flame Gloves | 21 |
-| Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy, Touch of Chaos | 14 |
+| Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy, Touch of Chaos, Staff of Shadowflamme | 27 |
 | Seaxlol | Sash of Whispered secrets, Band of Dark dominion | 7 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare, Cloak of Consumption, Choker of the firelord | 33 |
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy, Angelista Grasp, Neltharion's Tear | 24 |
@@ -86,6 +86,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Dec 29 | Nefarian | | Berdy, Dirty, Quix **\[Staff of Shadowflamme\]**, Trepidot  |
 | Dec 22 | Firemaw | Chillary, Drpimpolho, Eron, Gumbanski, Midgetmaid, Morathia | Berdy, Dirty, Quix (at Firemaw), Trepidot |
 | Dec 19 | Ragnaros | Chillary **\[Mana Igniting Cord\]**, Drpimpolho, Eron (on alt), Gumbanski, Hammy, Midgetmaid | Dirty, Quix, Trepidot, Truxal | Mmejean
 | Dec 15 | Nefarian | Eron, Gumbanski, Hammy, Midgetmaid, Tylerwun |  Berdy, Dirty, Quix, Trepidot| Mmejean
