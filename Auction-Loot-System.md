@@ -14,7 +14,6 @@ Each raider will be given Tribs (a Trib is a unit of currency for the purpose of
   * Mmejean 1000
   * Quixapathl 1000
   * Trepidot 1000
-  * Truxal 500
 
 All items will be "drafted" by players in the following order:
 
