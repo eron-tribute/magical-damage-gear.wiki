@@ -15,7 +15,7 @@ Each raider will be given Tribs (a Trib is a unit of currency for the purpose of
   * Quixapathl 1000
   * Trepidot 1000
 
-All items will be "drafted" by players in the following order:
+All items will be "drafted" by players. The player with the most points bid wins the item.
 
 | Item |
 |---
@@ -33,6 +33,7 @@ All items will be "drafted" by players in the following order:
 | First **[\[Leggings of the Festering Swarm\]](https://db.vanillagaming.org/?item=21676)**
 | First **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
 | First **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**
+| "First" **[\[Neltharian's Tear\]](https://db.vanillagaming.org/?item=19379)**
 | Second **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
 | Second **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
 | Second **[\[Ring of Swarming Thought\]](https://db.vanillagaming.org/?item=21707)**
@@ -47,3 +48,4 @@ All items will be "drafted" by players in the following order:
 | Second **[\[Leggings of the Festering Swarm\]](https://db.vanillagaming.org/?item=21676)**
 | Second **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
 | Second **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**
+| "Second" **[\[Neltharian's Tear\]](https://db.vanillagaming.org/?item=19379)**
