@@ -1,0 +1,32 @@
+(This is work in progress - all details are subject to change)
+
+A Live Auction will occur on Jan 4th after BWL
+
+Each raider will be given Tribs (a Trib is a unit of currency for the purpose of this draft) to bid on items that drop in AQ40 and BWL.
+  * Berdy 1000
+  * Chillary 1000
+  * Dirtyy 1000
+  * Drpimpolho 1000
+  * Eron 1000
+  * Gumbanski 1000
+  * Hammy 1000
+  * Midgetmaid 1000
+  * Mmejean 1000
+  * Quixapathl
+  * Trepidot 1000
+  * Truxal 500
+
+All items will be "drafted" by players in the following order:
+
+| Item |
+|---
+| First **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
+| First **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
+| First **[\[Ring of Swarming Thought\]](https://db.vanillagaming.org/?item=21707)**
+| First **[\[Eyestalk Waist Cord\]](https://db.vanillagaming.org/?item=22730)**
+| First **[\[Cloak of the Devoured\]](https://db.vanillagaming.org/?item=22731)**
+| First **[\[Ring of the Fallen God\]](https://db.vanillagaming.org/?item=21709)**
+| First **[\[Fetish of the Sand Reaver\]](https://db.vanillagaming.org/?item=21647)**
+| First **[\[Ritsyn's Ring of Chaos\]](https://db.vanillagaming.org/?item=21836)**
+| First **[\[Dark Storm Gauntlets\]](https://db.vanillagaming.org/?item=21585)**
+| First **[\[Amulet of Vek'nilash\]](https://db.vanillagaming.org/?item=21608)**
