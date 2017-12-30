@@ -15,12 +15,15 @@ Each raider will be given Tribs (a Trib is a unit of currency for the purpose of
   * Quixapathl 1000
   * Trepidot 1000
 
-All items will be "drafted" by players. The player with the most points bid wins the item.
+Items will be "drafted" by raiders by making bids. The player with the most points bid wins the item.  The following items will be auctioned in the order listed:
 
 | Item |
 |---
 | First **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
 | First **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
+| "First" **[\[Staff of the Shadow Flame\]](http://db.vanillagaming.org/?item=19356)**
+| "First" **[\[Claw of Chromaggus\]](http://db.vanillagaming.org/?item=19347)**
+| "First" **[\[Neltharian's Tear\]](https://db.vanillagaming.org/?item=19379)**
 | First **[\[Ring of Swarming Thought\]](https://db.vanillagaming.org/?item=21707)**
 | First **[\[Eyestalk Waist Cord\]](https://db.vanillagaming.org/?item=22730)**
 | First **[\[Cloak of the Devoured\]](https://db.vanillagaming.org/?item=22731)**
@@ -33,9 +36,11 @@ All items will be "drafted" by players. The player with the most points bid wins
 | First **[\[Leggings of the Festering Swarm\]](https://db.vanillagaming.org/?item=21676)**
 | First **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
 | First **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**
-| "First" **[\[Neltharian's Tear\]](https://db.vanillagaming.org/?item=19379)**
 | Second **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
 | Second **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
+| "Second" **[\[Staff of the Shadow Flame\]](http://db.vanillagaming.org/?item=19356)**
+| "Second" **[\[Claw of Chromaggus\]](http://db.vanillagaming.org/?item=19347)**
+| "Second" **[\[Neltharian's Tear\]](https://db.vanillagaming.org/?item=19379)**
 | Second **[\[Ring of Swarming Thought\]](https://db.vanillagaming.org/?item=21707)**
 | Second **[\[Eyestalk Waist Cord\]](https://db.vanillagaming.org/?item=22730)**
 | Second **[\[Cloak of the Devoured\]](https://db.vanillagaming.org/?item=22731)**
@@ -48,4 +53,3 @@ All items will be "drafted" by players. The player with the most points bid wins
 | Second **[\[Leggings of the Festering Swarm\]](https://db.vanillagaming.org/?item=21676)**
 | Second **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
 | Second **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**
-| "Second" **[\[Neltharian's Tear\]](https://db.vanillagaming.org/?item=19379)**
