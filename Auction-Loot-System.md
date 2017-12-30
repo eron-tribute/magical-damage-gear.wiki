@@ -29,6 +29,7 @@ All items will be "drafted" by players in the following order:
 | First **[\[Ritsyn's Ring of Chaos\]](https://db.vanillagaming.org/?item=21836)**
 | First **[\[Dark Storm Gauntlets\]](https://db.vanillagaming.org/?item=21585)**
 | First **[\[Amulet of Vek'nilash\]](https://db.vanillagaming.org/?item=21608)**
+| First **[\[Royal Scepter of Vek'lor\]](https://db.vanillagaming.org/?item=21597)**
 | Second **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
 | Second **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
 | Second **[\[Ring of Swarming Thought\]](https://db.vanillagaming.org/?item=21707)**
@@ -39,3 +40,4 @@ All items will be "drafted" by players in the following order:
 | Second **[\[Ritsyn's Ring of Chaos\]](https://db.vanillagaming.org/?item=21836)**
 | Second **[\[Dark Storm Gauntlets\]](https://db.vanillagaming.org/?item=21585)**
 | Second **[\[Amulet of Vek'nilash\]](https://db.vanillagaming.org/?item=21608)**
+| Second **[\[Royal Scepter of Vek'lor\]](https://db.vanillagaming.org/?item=21597)**
