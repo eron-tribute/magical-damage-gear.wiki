@@ -43,7 +43,7 @@ The following tables provide information to help us see attendance, equality of 
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | Mmejean, Dirtyy, Hammy |
 | Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn. Berdy, Hammy
 | Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Drpimpolho, Gumbanski, Midgetmaid, Hammy | Letitburn
-| Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy, Letitburn, Trepidot, Eron |
+| Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy, Letitburn, Trepidot, Eron, Midgetmaid |
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Truxal, Eron | Berdy, Quix
 | Ring of Blackrock | | 1 | Mmejean | 
 | Ringo's Blizzard Boots | Dragonrider Boots | 1 | Drpimpolho, Hammy, Chillary, Gumbanski, Eron | 
