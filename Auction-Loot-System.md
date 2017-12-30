@@ -31,6 +31,7 @@ All items will be "drafted" by players in the following order:
 | First **[\[Amulet of Vek'nilash\]](https://db.vanillagaming.org/?item=21608)**
 | First **[\[Royal Scepter of Vek'lor\]](https://db.vanillagaming.org/?item=21597)**
 | First **[\[Leggings of the Festering Swarm\]](https://db.vanillagaming.org/?item=21676)**
+| First **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
 | Second **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
 | Second **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
 | Second **[\[Ring of Swarming Thought\]](https://db.vanillagaming.org/?item=21707)**
@@ -43,3 +44,4 @@ All items will be "drafted" by players in the following order:
 | Second **[\[Amulet of Vek'nilash\]](https://db.vanillagaming.org/?item=21608)**
 | Second **[\[Royal Scepter of Vek'lor\]](https://db.vanillagaming.org/?item=21597)**
 | Second **[\[Leggings of the Festering Swarm\]](https://db.vanillagaming.org/?item=21676)**
+| Second **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
