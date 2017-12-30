@@ -15,7 +15,7 @@ Each raider will be given Tribs (a Trib is a unit of currency for the purpose of
   * Quixapathl 1000
   * Trepidot 1000
 
-Items will be "drafted" by raiders by making bids. The player with the most points bid wins the item.  The following items will be auctioned in the order listed:
+Raiders will "draft" items by making bids. The player who bid the most will with the item by spending the number of points bid.  The following items will be auctioned in the order listed:
 
 | Item |
 |---
