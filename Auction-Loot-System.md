@@ -36,6 +36,7 @@ Raiders will "draft" items by making bids. The player who bid the most will win 
 | First **[\[Leggings of the Festering Swarm\]](https://db.vanillagaming.org/?item=21676)**
 | First **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
 | First **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**
+| First **[\[Robes of the Battleguard\]](https://db.vanillagaming.org/?item=21671)**
 | Second **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
 | Second **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
 | "Second" **[\[Staff of the Shadow Flame\]](http://db.vanillagaming.org/?item=19356)**
