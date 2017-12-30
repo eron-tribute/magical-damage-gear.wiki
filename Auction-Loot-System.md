@@ -55,7 +55,7 @@ Items will be "drafted" by raiders by making bids. The player with the most poin
 | Second **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**
 | Third **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
 | Third **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
-| "Second" **[\[Neltharian's Tear\]](https://db.vanillagaming.org/?item=19379)**
+| "Third" **[\[Neltharian's Tear\]](https://db.vanillagaming.org/?item=19379)**
 | Third **[\[Ring of Swarming Thought\]](https://db.vanillagaming.org/?item=21707)**
 | Third **[\[Eyestalk Waist Cord\]](https://db.vanillagaming.org/?item=22730)**
 | Third **[\[Cloak of the Devoured\]](https://db.vanillagaming.org/?item=22731)**
