@@ -30,3 +30,13 @@ All items will be "drafted" by players in the following order:
 | First **[\[Ritsyn's Ring of Chaos\]](https://db.vanillagaming.org/?item=21836)**
 | First **[\[Dark Storm Gauntlets\]](https://db.vanillagaming.org/?item=21585)**
 | First **[\[Amulet of Vek'nilash\]](https://db.vanillagaming.org/?item=21608)**
+| Second **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
+| Second **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
+| Second **[\[Ring of Swarming Thought\]](https://db.vanillagaming.org/?item=21707)**
+| Second **[\[Eyestalk Waist Cord\]](https://db.vanillagaming.org/?item=22730)**
+| Second **[\[Cloak of the Devoured\]](https://db.vanillagaming.org/?item=22731)**
+| Second **[\[Ring of the Fallen God\]](https://db.vanillagaming.org/?item=21709)**
+| Second **[\[Fetish of the Sand Reaver\]](https://db.vanillagaming.org/?item=21647)**
+| Second **[\[Ritsyn's Ring of Chaos\]](https://db.vanillagaming.org/?item=21836)**
+| Second **[\[Dark Storm Gauntlets\]](https://db.vanillagaming.org/?item=21585)**
+| Second **[\[Amulet of Vek'nilash\]](https://db.vanillagaming.org/?item=21608)**
