@@ -36,6 +36,7 @@ Raiders will "draft" items by making bids. The player who bid the most will win 
 | First **[\[Leggings of the Festering Swarm\]](https://db.vanillagaming.org/?item=21676)**
 | First **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**| | |Other classes may take this item although we expect most of these to go to magic damagers
 | First **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**| | |Other classes may take this item although we expect most of these to go to magic damagers
+| First **[\[Vek'nilash's Circlet\]](https://db.vanillagaming.org/?item=20926)**| | |Other classes may take this item although we expect most of these to go to magic damagers
 | First **[\[Robes of the Battleguard\]](https://db.vanillagaming.org/?item=21671)**
 | Second **[\[Sharpened Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
 | Second **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
@@ -54,6 +55,7 @@ Raiders will "draft" items by making bids. The player who bid the most will win 
 | Second **[\[Leggings of the Festering Swarm\]](https://db.vanillagaming.org/?item=21676)**
 | Second **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
 | Second **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**
+| Second **[\[Vek'nilash's Circlet\]](https://db.vanillagaming.org/?item=20926)**
 | Third **[\[Sharpened Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
 | Third **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
 | "Third" **[\[Neltharian's Tear\]](https://db.vanillagaming.org/?item=19379)**
@@ -69,5 +71,5 @@ Raiders will "draft" items by making bids. The player who bid the most will win 
 | Third **[\[Leggings of the Festering Swarm\]](https://db.vanillagaming.org/?item=21676)**
 | Third **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
 | Third **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**
-
+| Third **[\[Vek'nilash's Circlet\]](https://db.vanillagaming.org/?item=20926)**
 After the above items have been auctioned, whoever has the most points left can pick an item to auction.  We will continue until all points have been spent.
