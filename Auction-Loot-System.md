@@ -19,7 +19,7 @@ Raiders will "draft" items by making bids. The player who bid the most will win 
 
 | Item | Winner | Points | Notes
 |---|---|---|---
-| First **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**| | |Viscidus is an optional boss.  Our kill order will usually be C'Thun, Ouro, Viscidus
+| First **[\[Sharpened Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**| | |Viscidus is an optional boss.  Our kill order will usually be C'Thun, Ouro, Viscidus
 | First **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**| | |Other classes may take this item although we expect most of these to go to magic damagers
 | "First" **[\[Staff of the Shadow Flame\]](http://db.vanillagaming.org/?item=19356)**
 | "First" **[\[Claw of Chromaggus\]](http://db.vanillagaming.org/?item=19347)**
@@ -37,7 +37,7 @@ Raiders will "draft" items by making bids. The player who bid the most will win 
 | First **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
 | First **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**
 | First **[\[Robes of the Battleguard\]](https://db.vanillagaming.org/?item=21671)**
-| Second **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
+| Second **[\[Sharpened Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
 | Second **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
 | "Second" **[\[Staff of the Shadow Flame\]](http://db.vanillagaming.org/?item=19356)**
 | "Second" **[\[Claw of Chromaggus\]](http://db.vanillagaming.org/?item=19347)**
@@ -54,7 +54,7 @@ Raiders will "draft" items by making bids. The player who bid the most will win 
 | Second **[\[Leggings of the Festering Swarm\]](https://db.vanillagaming.org/?item=21676)**
 | Second **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
 | Second **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**
-| Third **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
+| Third **[\[Sharpened Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
 | Third **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
 | "Third" **[\[Neltharian's Tear\]](https://db.vanillagaming.org/?item=19379)**
 | Third **[\[Ring of Swarming Thought\]](https://db.vanillagaming.org/?item=21707)**
@@ -69,3 +69,5 @@ Raiders will "draft" items by making bids. The player who bid the most will win 
 | Third **[\[Leggings of the Festering Swarm\]](https://db.vanillagaming.org/?item=21676)**
 | Third **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
 | Third **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**
+
+After the above items have been auctioned, whoever has the most points left can pick an item to auction.  We will continue until all points have been spent.
