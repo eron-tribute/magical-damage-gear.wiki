@@ -17,13 +17,13 @@ Each raider will be given Tribs (a Trib is a unit of currency for the purpose of
 
 Raiders will "draft" items by making bids. The player who bid the most will win the item by spending the number of points bid.  The following items will be auctioned in the order listed:
 
-| Item |
-|---
-| First **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
-| First **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
+| Item | Winner | Points | Notes
+|---|---|---|---
+| First **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**| | |Viscidus is an optional boss.  Our kill order will be C'Thun, Ouro, Viscidus
+| First **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**| | |Other classes may take this item although we expect most of these to go to magic damagers
 | "First" **[\[Staff of the Shadow Flame\]](http://db.vanillagaming.org/?item=19356)**
 | "First" **[\[Claw of Chromaggus\]](http://db.vanillagaming.org/?item=19347)**
-| "First" **[\[Neltharian's Tear\]](https://db.vanillagaming.org/?item=19379)**
+| "First" **[\[Neltharian's Tear\]](https://db.vanillagaming.org/?item=19379)**| | |Gumbanski is automatically getting our next Tear.  This is our first Tear after Gumbanski's
 | First **[\[Ring of Swarming Thought\]](https://db.vanillagaming.org/?item=21707)**
 | First **[\[Eyestalk Waist Cord\]](https://db.vanillagaming.org/?item=22730)**
 | First **[\[Cloak of the Devoured\]](https://db.vanillagaming.org/?item=22731)**
