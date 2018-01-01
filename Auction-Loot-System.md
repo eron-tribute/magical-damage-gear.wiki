@@ -34,8 +34,8 @@ Raiders will "draft" items by making bids. The player who bid the most will win 
 | First **[\[Amulet of Vek'nilash\]](https://db.vanillagaming.org/?item=21608)**
 | First **[\[Royal Scepter of Vek'lor\]](https://db.vanillagaming.org/?item=21597)**
 | First **[\[Leggings of the Festering Swarm\]](https://db.vanillagaming.org/?item=21676)**
-| First **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
-| First **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**
+| First **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**| | |Other classes may take this item although we expect most of these to go to magic damagers
+| First **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**| | |Other classes may take this item although we expect most of these to go to magic damagers
 | First **[\[Robes of the Battleguard\]](https://db.vanillagaming.org/?item=21671)**
 | Second **[\[Sharpened Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
 | Second **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
