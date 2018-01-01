@@ -3,17 +3,20 @@
 A Live Auction will occur on Jan 4th after BWL
 
 Each raider will be given Tribs (a Trib is a unit of currency for the purpose of this draft) to bid on items that drop in AQ40 and BWL.
-  * Berdy 1000
-  * Chillary 1000
-  * Dirtyy 1000
-  * Drpimpolho 1000
-  * Eron 1000
-  * Gumbanski 1000
-  * Hammy 1000
-  * Midgetmaid 1000
-  * Mmejean 1000
-  * Quixapathl 1000
-  * Trepidot 1000
+
+| Raider | Starting Points | Points Left
+|---|---|---
+|Berdy| 1000|1000
+|Chillary| 1000|1000
+|Dirtyy| 1000|1000
+|Drpimpolho| 1000|1000
+|Eron| 1000|1000
+|Gumbanski| 1000|1000
+|Hammy| 1000|1000
+|Midgetmaid| 1000|1000
+|Mmejean| 1000|1000
+|Quixapathl| 1000|1000
+|Trepidot| 1000|1000
 
 Raiders will "draft" items by making bids. The player who bid the most will win the item by spending the number of points bid.  The following items will be auctioned in the order listed:
 
