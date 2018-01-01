@@ -19,7 +19,7 @@ Raiders will "draft" items by making bids. The player who bid the most will win 
 
 | Item | Winner | Points | Notes
 |---|---|---|---
-| First **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**| | |Viscidus is an optional boss.  Our kill order will be C'Thun, Ouro, Viscidus
+| First **[\[Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**| | |Viscidus is an optional boss.  Our kill order will usually be C'Thun, Ouro, Viscidus
 | First **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**| | |Other classes may take this item although we expect most of these to go to magic damagers
 | "First" **[\[Staff of the Shadow Flame\]](http://db.vanillagaming.org/?item=19356)**
 | "First" **[\[Claw of Chromaggus\]](http://db.vanillagaming.org/?item=19347)**
