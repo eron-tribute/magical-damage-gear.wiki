@@ -72,6 +72,6 @@ Raiders will "draft" items by making bids. The player who bid the most will win 
 | Third **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
 | Third **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**
 | Third **[\[Vek'nilash's Circlet\]](https://db.vanillagaming.org/?item=20926)**
-| XXXXXXXXXXXXXXXXXXXXXXXX
+| XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 After the above items have been auctioned, whoever has the most points left can pick an item to auction.  We will continue until all points have been spent.
