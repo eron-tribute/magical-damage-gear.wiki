@@ -69,4 +69,3 @@ Raiders will "draft" items by making bids. The player who bid the most will win 
 | Third **[\[Leggings of the Festering Swarm\]](https://db.vanillagaming.org/?item=21676)**
 | Third **[\[Husk of the Old God\]](https://db.vanillagaming.org/?item=20933)**
 | Third **[\[Qiraji Bindings of Dominance\]](https://db.vanillagaming.org/?item=20932)**
-| "Fourth" **[\[Neltharian's Tear\]](https://db.vanillagaming.org/?item=19379)**
