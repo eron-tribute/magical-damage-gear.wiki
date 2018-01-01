@@ -76,7 +76,7 @@ Raiders will "draft" items by making bids. The player who bid the most will win 
 
 After the above items have been auctioned, whoever has the most points left can pick an item to auction.  We will continue until all points have been spent.
 
-Raiders are free to trade items they have one with each other at any time.  If you want to make a trade - both raiders should let Dirtyy or Eron know and we will document the trade on this page.
+Raiders are free to trade items they have won with each other at any time.  If you want to make a trade - both raiders should let Dirtyy or Eron know and we will document the trade on this page.
 
 |Item Traded|Previous Owner| New Owner
 |---|---|---
