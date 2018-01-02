@@ -1,8 +1,8 @@
 (This is work in progress - all details are subject to change)
 
-A Live Auction will occur on Jan 4th after BWL
+A Live Auction will occur on Jan 8th after our raid.
 
-Each raider will be given Tribs (a Trib is a unit of currency for the purpose of this draft) to bid on items that drop in AQ40 and BWL.
+Each raider will be given points to bid on items that drop in AQ40 and BWL.
 
 | Raider | Starting Points | Points Left
 |---|---|---
