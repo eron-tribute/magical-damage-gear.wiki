@@ -3,7 +3,7 @@
 | Head | Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Chillary, Midgetmaid
 | Shoulders | Gumbanski, Letitburn, Midgetmaid, Eron
 | Chest | Eron, Gumbanski
-| Wrists | Chillary, Drpimpolho, Gumbanski, Hammy, Letitburn, Eron, Midgetmaid, Tylerwun
+| Wrists | Chillary, Drpimpolho, Gumbanski, Hammy, Letitburn, Eron, Midgetmaid
 | Hands | Gumbanski, Chillary
 | Waist | Gumbanski, Chillary, Letitburn, Hammy, Eron
 | Legs | Drpimpolho, Eron, Hammy, Gumbanski, Letitburn, Midgetmaid, Tylerwun
