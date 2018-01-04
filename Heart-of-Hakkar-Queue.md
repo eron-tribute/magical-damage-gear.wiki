@@ -12,7 +12,7 @@
 | Krotux | yes
 | Gumbanski | yes
 | Morathia | yes
-| Eron |
+| Eron | yes
 | Drpimpolho |
 | Chillary |
 | Mmejean |
