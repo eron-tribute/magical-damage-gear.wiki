@@ -13,6 +13,7 @@
 | Gumbanski | yes
 | Morathia | yes
 | Eron | yes
+| Smackdealer | 
 | Drpimpolho |
 | Chillary |
 | Mmejean |
