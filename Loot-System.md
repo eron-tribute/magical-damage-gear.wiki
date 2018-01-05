@@ -28,8 +28,8 @@ Sharpened Silithid Femur: 1000
 
 Here are some of the more notable items to help you construct your list:
 
-| Item | Notes
-|---|---
+| Item |
+|---|
 | **[\[Sharpened Silithud Femur\]](http://db.vanillagaming.org/?item=21622)**
 | **[\[Blessed Qiraji Acolyte Staff\]](http://db.vanillagaming.org/?item=21273)**
 | **[\[Staff of the Shadow Flame\]](http://db.vanillagaming.org/?item=19356)**
