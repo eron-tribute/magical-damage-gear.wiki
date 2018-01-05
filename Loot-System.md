@@ -1,4 +1,4 @@
-Eron and Dirtyy will attempt to preallocate important drops up through C'thun.  Our goal is to know who will get every item and in which order before we start AQ40.
+Eron and Dirtyy will attempt to preallocate important drops up through C'thun.  Our goal is to know who will get every item and what the order is before we start AQ40.
 
 We'd like every raider who cares to give us a list of their personal preferences for priority on any items that are important to them.  Please allocate 1000 points to any items that you'd like special consideration for.  If we don't receive a list from you that is ok too - in this case Dirtyy and I will try to gear you well and treat you fairly.  Please send your list to Dirtyy, Eron, or both of us via direct message on Discord.
 
