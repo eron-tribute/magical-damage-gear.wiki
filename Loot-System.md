@@ -20,7 +20,7 @@ Enigma Chest: 10
 Wand of Qiraji Nobility: 10
 ```
 
-Or maybe all you want is one item and you want us to figure out the rest - it's perfectly valid for you to give a list this:
+Or maybe all you want is one item and you want us to figure out the rest - it's perfectly valid for you to give us a list that looks like this:
 
 ```
 Sharpened Silithid Femur: 1000
