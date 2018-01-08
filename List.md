@@ -86,6 +86,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Jan 6 | Nafarian | Chillary, Drpimpolho **\[Netherwind Belt\]**, Eron, Gumbanski, Hammy, Mariantha, Midgetmaid | |
 | Dec 29 | Nefarian | Chillary, Drpimpolho, Eron **\[Netherwind Mantle\]**, Gumbanski(late), Hammy, Mariantha, Midgetmaid **\[Mish'undare\]** | Berdy, Dirty, Quix **\[Staff of Shadowflamme\]**, Trepidot  |
 | Dec 22 | Firemaw | Chillary, Drpimpolho, Eron, Gumbanski, Midgetmaid, Morathia | Berdy, Dirty, Quix (at Firemaw), Trepidot |
 | Dec 19 | Ragnaros | Chillary **\[Mana Igniting Cord\]**, Drpimpolho, Eron (on alt), Gumbanski, Hammy, Midgetmaid | Dirty, Quix, Trepidot, Truxal | Mmejean
