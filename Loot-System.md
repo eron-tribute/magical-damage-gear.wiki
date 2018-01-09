@@ -26,7 +26,7 @@ Or maybe all you want is one item and you want us to figure out the rest - it's 
 Sharpened Silithid Femur: 1000
 ```
 
-Here are some of the more notable items to help you construct your list:
+Feel free to put any item from any 40-man.  Here are some of the more notable items to help you construct your list:
 
 | Item |
 |---|
