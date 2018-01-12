@@ -1,7 +1,7 @@
 | Slot | Awardees
 |---|---|
 | Head | Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Chillary, Midgetmaid, Morathia
-| Shoulders | Gumbanski, Letitburn, Midgetmaid, Eron
+| Shoulders | Gumbanski, Letitburn, Midgetmaid, Eron, Chillary, Morathia
 | Chest | Eron, Gumbanski
 | Wrists | Chillary, Drpimpolho, Gumbanski, Hammy, Letitburn, Eron, Midgetmaid, Morathia
 | Hands | Gumbanski, Chillary, Drpimpolho
