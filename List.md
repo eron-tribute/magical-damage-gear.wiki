@@ -34,7 +34,7 @@ The following tables provide information to help us see attendance, equality of 
 | **Blackwing Lair** | | | |
 | Angelista's Grasp | Stormpike Cloth Girdle | 3 | Trux, Gumbanski |
 | Band of Dark Dominion | Songstone of Ironforge| 3 | Berdy, Dirtyy, Quixx, Truxal, Trepidot, Memejean  | |
-| Band of Forced Concentration | Songstone of Ironforge | 4 | Eron, Gumbanski, Drpimpolho |
+| Band of Forced Concentration | Songstone of Ironforge | 4 | Eron, Gumbanski, Drpimpolho, Dirty |
 | The Black Book | Nothing | 0 | Truxal |
 | Bracers of Arcane Accuracy | +21 Wrath | 4 | Truxal, Quix | Trepidot |
 | Claw of Chromaggus | Inventor's Focal Sword |12 | Dirtyy, Gumbanski | Berdy
@@ -69,7 +69,7 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---
 | Berdy | Ebony Flame Gloves, Band of Dark Dominion, Ring of Spellpower, Cloak of the Broodlord, Mantle of Blackwing Cabal, Staff of Shadowflamme | 29 |
 | Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Ringo's Blizzard Boots, Mana Igniting Cord, Ring of Spell Power | 27
-| Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch, Bag of Whammies, Touch of Chaos, Cloak of Consumption | 41 |
+| Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch, Bag of Whammies, Touch of Chaos, Cloak of Consumption, Band of Forced concentration | 45 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem, Mana Igniting Cord, Band of Forced Concentration, Cloak of the Broodlord | 32
 | Eron | Gloves of the Hypnotic Flame, Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear, Ringo's Blizzard Boots, Mish'undare, Cloak of Consumption | 37
 | Gumbanski | Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp, Band of Forced Concentration, Cloak of Consumption, Choker of the Firelord | 34
@@ -86,6 +86,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Jan 11 | Nefarian | | Berdy, Dirty **\[Band of Forced concentration\]** Quix, Trepidot | Mmejean
 | Jan 9 | Ragnaros | Chillary **\[Ring of Spellpower\]**, Eron (as alt), Gumbanski **\[Choker of the Firelord\]**, Letitburn **\[Gloves of the Hypnotic Flame\]**, Morathia **\[Azuresong Mageblade\]** | Berdy, Quixapathl | Memejean
 | Jan 6 | Nefarian | Chillary, Drpimpolho **\[Netherwind Belt\]**, Eron, Gumbanski, Hammy, Morathia, Midgetmaid | Berdy, Dirty, Quix, Trepidot |
 | Dec 29 | Nefarian | Chillary, Drpimpolho, Eron **\[Netherwind Mantle\]**, Gumbanski(late), Hammy, Morathia, Midgetmaid **\[Mish'undare\]** | Berdy, Dirty, Quix **\[Staff of Shadowflamme\]**, Trepidot  |
