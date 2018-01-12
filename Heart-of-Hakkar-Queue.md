@@ -13,10 +13,10 @@
 | Gumbanski | yes
 | Morathia | yes
 | Eron | yes
-| Smackdealer | 
+| Smackdealer | yes
+| Hammy |
 | Drpimpolho |
 | Chillary |
 | Mmejean |
-| Hammy |
 | Truxal |
 | LXIV |
