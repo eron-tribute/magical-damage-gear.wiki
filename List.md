@@ -42,7 +42,7 @@ The following tables provide information to help us see attendance, equality of 
 | Ebony Flame Gloves | Felcloth Gloves | 3 | Dirtyy, Berdy, Quixx | Mmejean |
 | Firemaw's Clutch | Stormpike Cloth Girdle | 4 | Mmejean, Dirtyy, Hammy |
 | Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn. Berdy, Hammy
-| Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Drpimpolho, Gumbanski, Midgetmaid, Hammy | Letitburn
+| Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Drpimpolho, Gumbanski, Midgetmaid, Hammy, Morathia | Letitburn
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy, Letitburn, Trepidot, Eron, Midgetmaid |
 | Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Truxal, Eron | Berdy, Quix
 | Ring of Blackrock | | 1 | Mmejean | 
@@ -76,6 +76,7 @@ The following tables provide information to help us see attendance, equality of 
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance, Talisman of Ephemeral Power, Firemaw's Clutch, Azuresong Mageblade, Gloves of the Hypnotic Flame, Mantle of the Blackwing Cabal, Mind Quickening Gem | 42
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare, Staff of Dominance, Gloves of the Hypnotic Flame | 17 |
 | Midgetmaid | Mind Quickening Gem, Cloak of the Broodlord, Mana Igniting Cord, Mish'undare | 20 |
+| Morathia | Azuresong Mageblade, Mind Quickening Gem | 13
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch, Ebony Flame Gloves | 21 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy, Touch of Chaos, Staff of Shadowflamme | 27 |
 | Seaxlol | Sash of Whispered secrets, Band of Dark dominion | 7 |
@@ -86,8 +87,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Jan 11 | Ony | | Berdy, Dirty, Quix
-| Jan 11 | Nefarian | | Berdy, Dirty **\[Band of Forced concentration\]** Quix, Trepidot | Mmejean
+| Jan 11 | Ony | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia | Berdy, Dirty, Quix
+| Jan 11 | Nefarian | Chillary(late) **\[Netherwind Mantle\]**, Drpimpolho **\[Netherwind Gloves\]**, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia **\[Mind Quickening Gem\]** | Berdy, Dirty **\[Band of Forced concentration\]** Quix, Trepidot | Mmejean
 | Jan 9 | Ragnaros | Chillary **\[Ring of Spellpower\]**, Eron (as alt), Gumbanski **\[Choker of the Firelord\]**, Letitburn **\[Gloves of the Hypnotic Flame\]**, Morathia **\[Azuresong Mageblade\]** | Berdy, Quixapathl | Memejean
 | Jan 6 | Nefarian | Chillary, Drpimpolho **\[Netherwind Belt\]**, Eron, Gumbanski, Hammy, Morathia, Midgetmaid | Berdy, Dirty, Quix, Trepidot |
 | Dec 29 | Nefarian | Chillary, Drpimpolho, Eron **\[Netherwind Mantle\]**, Gumbanski(late), Hammy, Morathia, Midgetmaid **\[Mish'undare\]** | Berdy, Dirty, Quix **\[Staff of Shadowflamme\]**, Trepidot  |
