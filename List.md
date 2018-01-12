@@ -86,6 +86,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Jan 11 | Ony | | Berdy, Dirty, Quix
 | Jan 11 | Nefarian | | Berdy, Dirty **\[Band of Forced concentration\]** Quix, Trepidot | Mmejean
 | Jan 9 | Ragnaros | Chillary **\[Ring of Spellpower\]**, Eron (as alt), Gumbanski **\[Choker of the Firelord\]**, Letitburn **\[Gloves of the Hypnotic Flame\]**, Morathia **\[Azuresong Mageblade\]** | Berdy, Quixapathl | Memejean
 | Jan 6 | Nefarian | Chillary, Drpimpolho **\[Netherwind Belt\]**, Eron, Gumbanski, Hammy, Morathia, Midgetmaid | Berdy, Dirty, Quix, Trepidot |
