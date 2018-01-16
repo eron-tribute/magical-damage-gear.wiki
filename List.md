@@ -50,7 +50,7 @@ The following tables provide information to help us see attendance, equality of 
 | Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho, Berdy, Quix | Hammy, Trepidot,Quix |
 | Shadow Wing Focus Staff | Inventor's Focal Sword / AV Tome | 4 | Trepidot
 | **The Molten Core** | | | |
-| Azuresong Mageblade | Inventor's Focal Sword | 8 | *LOL* Chillary *LOL*, Eron, Hammy, Morathia |
+| Azuresong Mageblade | Inventor's Focal Sword | 8 | *LOL* Chillary *LOL*, Eron, Hammy, Morathia, Trepidot |
 | Choker of Enlightenment | Orb of the Darkmoon | 1 | Mmejean |
 | Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn, Eron*, Trepidot, Gumbanski, Berdy* |
 | Gloves of the Hypnotic Flame | Inferno Gloves | 1 | Eron, Hammy, Letitburn |
@@ -80,13 +80,14 @@ The following tables provide information to help us see attendance, equality of 
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch, Ebony Flame Gloves | 21 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy, Touch of Chaos, Staff of Shadowflamme | 27 |
 | Seaxlol | Sash of Whispered secrets, Band of Dark dominion | 7 |
-| Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare, Cloak of Consumption, Choker of the firelord | 33 |
+| Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare, Cloak of Consumption, Choker of the firelord, Azuresong Mageblade | 41 |
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy, Angelista Grasp, Neltharion's Tear | 24 |
 
 ## Attendance
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Jan 15 | Ragnaros | | Berdy, Drity, Quix, Trepidot **\[Azuresong Mageblade\]**
 | Jan 11 | Ony | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia | Berdy, Dirty, Quix
 | Jan 11 | Nefarian | Chillary(late) **\[Netherwind Mantle\]**, Drpimpolho **\[Netherwind Gloves\]**, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia **\[Mind Quickening Gem\]** | Berdy, Dirty **\[Band of Forced concentration\]** Quix, Trepidot | Mmejean
 | Jan 9 | Ragnaros | Chillary **\[Ring of Spellpower\]**, Eron (as alt), Gumbanski **\[Choker of the Firelord\]**, Letitburn **\[Gloves of the Hypnotic Flame\]**, Morathia **\[Azuresong Mageblade\]** | Berdy, Quixapathl | Memejean
