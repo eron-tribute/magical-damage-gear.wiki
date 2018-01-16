@@ -55,7 +55,7 @@ The following tables provide information to help us see attendance, equality of 
 | Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn, Eron*, Trepidot, Gumbanski, Berdy* |
 | Gloves of the Hypnotic Flame | Inferno Gloves | 1 | Eron, Hammy, Letitburn |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | Eron*, Drpimpolho, Midgetmaid  |
-| Ring of Spell Power | Songstone of Ironforge | 3 | Hammy, Berdy | Letitburn
+| Ring of Spell Power | Songstone of Ironforge | 3 | Hammy, Berdy, Chillary, Chillary | Letitburn
 | Sash of Whispered Secrets | Stormpike Cloth Girdle | 3 | Quixx, Trepidot |
 | Sorcerous Dagger | Inventor's Focal Sword | 2 | MemeJean |
 | Staff of Dominance | Inventor's Focal Sword / AV Tome | 4 | Truxal, Hammy |
@@ -68,7 +68,7 @@ The following tables provide information to help us see attendance, equality of 
 | Player | Items | Score
 |---|---|---
 | Berdy | Ebony Flame Gloves, Band of Dark Dominion, Ring of Spellpower, Cloak of the Broodlord, Mantle of Blackwing Cabal, Staff of Shadowflamme | 29 |
-| Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Ringo's Blizzard Boots, Mana Igniting Cord, Ring of Spell Power | 27
+| Chillary | Mish'undare, Azuresong Mageblade, Mind Quickening Gem, Ringo's Blizzard Boots, Mana Igniting Cord, Ring of Spell Power, Ring of Spell Power | 30
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch, Bag of Whammies, Touch of Chaos, Cloak of Consumption, Band of Forced concentration | 45 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem, Mana Igniting Cord, Band of Forced Concentration, Cloak of the Broodlord | 32
 | Eron | Gloves of the Hypnotic Flame, Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear, Ringo's Blizzard Boots, Mish'undare, Cloak of Consumption | 37
