@@ -52,7 +52,7 @@ The following tables provide information to help us see attendance, equality of 
 | **The Molten Core** | | | |
 | Azuresong Mageblade | Inventor's Focal Sword | 8 | *LOL* Chillary *LOL*, Eron, Hammy, Morathia, Trepidot |
 | Choker of Enlightenment | Orb of the Darkmoon | 1 | Mmejean |
-| Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn, Eron*, Trepidot, Gumbanski, Berdy* |
+| Choker of the Firelord | Orb of the Darkmoon | 3 | Hammy, Letitburn, Eron*, Trepidot, Gumbanski, Berdy*, Mmejean |
 | Gloves of the Hypnotic Flame | Inferno Gloves | 1 | Eron, Hammy, Letitburn |
 | Mana Igniting Cord | Stormpike Cloth Girdle | 4 | Eron*, Drpimpolho, Midgetmaid  |
 | Ring of Spell Power | Songstone of Ironforge | 3 | Hammy, Berdy, Chillary, Chillary | Letitburn
@@ -77,7 +77,7 @@ The following tables provide information to help us see attendance, equality of 
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare, Staff of Dominance, Gloves of the Hypnotic Flame | 17 |
 | Midgetmaid | Mind Quickening Gem, Cloak of the Broodlord, Mana Igniting Cord, Mish'undare | 20 |
 | Morathia | Azuresong Mageblade, Mind Quickening Gem | 13
-| Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch, Ebony Flame Gloves | 21 |
+| Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch, Ebony Flame Gloves, Choker of the Fire Lord | 24 |
 | Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy, Touch of Chaos, Staff of Shadowflamme | 27 |
 | Seaxlol | Sash of Whispered secrets, Band of Dark dominion | 7 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare, Cloak of Consumption, Choker of the firelord, Azuresong Mageblade | 41 |
@@ -87,7 +87,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Jan 15 | Ragnaros | Chillary **\[Ring of Spellpower\]**, Eron, Gumbanski, Letitburn, Midgetmaid, Morathia | Berdy, Drity, Quix, Trepidot **\[Azuresong Mageblade\]**
+| Jan 15 | Ragnaros | Chillary **\[Ring of Spellpower\]**, Eron, Gumbanski, Letitburn, Midgetmaid, Morathia | Berdy, Drity, Quix, Trepidot **\[Azuresong Mageblade\]** | Mmejean **\[Choker of the Fire Lord\]**
 | Jan 11 | Ony | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia | Berdy, Dirty, Quix
 | Jan 11 | Nefarian | Chillary(late) **\[Netherwind Mantle\]**, Drpimpolho **\[Netherwind Gloves\]**, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia **\[Mind Quickening Gem\]** | Berdy, Dirty **\[Band of Forced concentration\]** Quix, Trepidot | Mmejean
 | Jan 9 | Ragnaros | Chillary **\[Ring of Spellpower\]**, Eron (as alt), Gumbanski **\[Choker of the Firelord\]**, Letitburn **\[Gloves of the Hypnotic Flame\]**, Morathia **\[Azuresong Mageblade\]** | Berdy, Quixapathl | Memejean
