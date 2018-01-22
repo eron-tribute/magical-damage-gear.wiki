@@ -87,11 +87,12 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Jan 15 | Ragnaros | Chillary **\[Ring of Spellpower\]**, Eron, Gumbanski, Letitburn, Midgetmaid, Morathia | Berdy, Drity, Quix, Trepidot **\[Azuresong Mageblade\]** | Mmejean **\[Choker of the Fire Lord\]**
+| Jan 19 | Nefarian | Chillary, Drpimpolho, Eron, Gumbanski(late), Hammy, Letitburn, Midgetmaid, Moranthia (benched) | Berdy, Dirtyy, Quixzapthl, Trepidot | Mmejean
+| Jan 16 | Ragnaros | Chillary **\[Ring of Spellpower\]**, Eron, Gumbanski, Letitburn, Midgetmaid, Morathia | Berdy, Drity, Quix, Trepidot **\[Azuresong Mageblade\]** | Mmejean **\[Choker of the Fire Lord\]**
 | Jan 11 | Ony | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia | Berdy, Dirty, Quix
-| Jan 11 | Nefarian | Chillary(late) **\[Netherwind Mantle\]**, Drpimpolho **\[Netherwind Gloves\]**, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia **\[Mind Quickening Gem\]** | Berdy, Dirty **\[Band of Forced concentration\]** Quix, Trepidot | Mmejean
+| Jan 12 | Nefarian | Chillary(late) **\[Netherwind Mantle\]**, Drpimpolho **\[Netherwind Gloves\]**, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia **\[Mind Quickening Gem\]** | Berdy, Dirty **\[Band of Forced concentration\]** Quix, Trepidot | Mmejean
 | Jan 9 | Ragnaros | Chillary **\[Ring of Spellpower\]**, Eron (as alt), Gumbanski **\[Choker of the Firelord\]**, Letitburn **\[Gloves of the Hypnotic Flame\]**, Morathia **\[Azuresong Mageblade\]** | Berdy, Quixapathl | Memejean
-| Jan 6 | Nefarian | Chillary, Drpimpolho **\[Netherwind Belt\]**, Eron, Gumbanski, Hammy, Morathia, Midgetmaid | Berdy, Dirty, Quix, Trepidot |
+| Jan 5 | Nefarian | Chillary, Drpimpolho **\[Netherwind Belt\]**, Eron, Gumbanski, Hammy, Morathia, Midgetmaid | Berdy, Dirty, Quix, Trepidot |
 | Dec 29 | Nefarian | Chillary, Drpimpolho, Eron **\[Netherwind Mantle\]**, Gumbanski(late), Hammy, Morathia, Midgetmaid **\[Mish'undare\]** | Berdy, Dirty, Quix **\[Staff of Shadowflamme\]**, Trepidot  |
 | Dec 22 | Firemaw | Chillary, Drpimpolho, Eron, Gumbanski, Midgetmaid, Morathia | Berdy, Dirty, Quix (at Firemaw), Trepidot |
 | Dec 19 | Ragnaros | Chillary **\[Mana Igniting Cord\]**, Drpimpolho, Eron (on alt), Gumbanski, Hammy, Midgetmaid | Dirty, Quix, Trepidot, Truxal | Mmejean
