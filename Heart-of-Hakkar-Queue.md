@@ -14,7 +14,7 @@
 | Morathia | yes
 | Eron | yes
 | Smackdealer | yes
-| Hammy |
+| Hammy | yes
 | Drpimpolho |
 | Chillary |
 | Mmejean |
