@@ -87,6 +87,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Jan 25 | Nefarian | | Berdy, Dirty, Quixx, Trepidot, Truxal
 | Jan 23 | Ragnaros | Chillary, Eron(as alt), Hammy, Midgetmaid, Morathia | Berdy, Dirtyy, Quixzapthl, Trepidot(as alt), Truxal | Mmejean
 | Jan 19 | Nefarian | Chillary, Drpimpolho, Eron, Gumbanski(late), Hammy, Letitburn, Midgetmaid, Morathia (benched) | Berdy, Dirtyy, Quixzapthl, Trepidot | Mmejean
 | Jan 16 | Ragnaros | Chillary **\[Ring of Spellpower\]**, Eron, Gumbanski, Letitburn, Midgetmaid, Morathia | Berdy, Drity, Quix, Trepidot **\[Azuresong Mageblade\]** | Mmejean **\[Choker of the Fire Lord\]**
