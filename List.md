@@ -44,7 +44,7 @@ The following tables provide information to help us see attendance, equality of 
 | Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn. Berdy, Hammy
 | Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Drpimpolho, Gumbanski, Midgetmaid, Hammy, Morathia | Letitburn
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy, Letitburn, Trepidot, Eron, Midgetmaid |
-| Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Truxal, Eron | Berdy, Quix
+| Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Truxal, Eron, Gumbanski | Berdy, Quix
 | Ring of Blackrock | | 1 | Mmejean | 
 | Ringo's Blizzard Boots | Dragonrider Boots | 1 | Drpimpolho, Hammy, Chillary, Gumbanski, Eron | 
 | Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho, Berdy, Quix | Hammy, Trepidot,Quix |
@@ -72,7 +72,7 @@ The following tables provide information to help us see attendance, equality of 
 | Dirtyy | Neltharian's Tear, Ebony Flame Gloves, Band of Dark Dominion, Claw of Chromaggus, Firemaw's Clutch, Bag of Whammies, Touch of Chaos, Cloak of Consumption, Band of Forced concentration | 45 |
 | Drpimpolho | Staff of Shadow Flame, Ringo's Blizzard Boots, Mantle of the Blackwing Cabal, Mind Quickening Gem, Mana Igniting Cord, Band of Forced Concentration, Cloak of the Broodlord | 32
 | Eron | Gloves of the Hypnotic Flame, Azuresong Mageblade, Band of Forced Concentration, Neltharian's Tear, Ringo's Blizzard Boots, Mish'undare, Cloak of Consumption | 37
-| Gumbanski | Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp, Band of Forced Concentration, Cloak of Consumption, Choker of the Firelord | 34
+| Gumbanski | Claw of Chromaggus, Mind Quickening Gem, Ringo's Blizzard Boots, Angelista's Grasp, Band of Forced Concentration, Cloak of Consumption, Choker of the Firelord, Gumbanski | 44
 | Hammy | Mish'undare, Choker of the Fire Lord, Ring of Spell Power, Ringo's Blizzard Boots, Cloak of the Broodlord, Staff of Dominance, Talisman of Ephemeral Power, Firemaw's Clutch, Azuresong Mageblade, Gloves of the Hypnotic Flame, Mantle of the Blackwing Cabal, Mind Quickening Gem | 42
 | Letitburn | Choker of the Fire Lord, Mantle of the Blackwing Cabal, Mish'undare, Staff of Dominance, Gloves of the Hypnotic Flame | 17 |
 | Midgetmaid | Mind Quickening Gem, Cloak of the Broodlord, Mana Igniting Cord, Mish'undare | 20 |
@@ -87,7 +87,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Jan 25 | Nefarian | | Berdy, Dirty, Quixx, Trepidot, Truxal | Memejean
+| Jan 26 | Nefarian | Chillary, Eron, Gumbanski \**[Neltharian's Tear\]**, Letitburn, Midgetmaid, Morathia | Berdy, Dirty, Quixx, Trepidot, Truxal | Memejean
 | Jan 23 | Ragnaros | Chillary, Eron(as alt), Hammy, Midgetmaid, Morathia | Berdy, Dirtyy, Quixzapthl, Trepidot(as alt), Truxal | Mmejean
 | Jan 19 | Nefarian | Chillary, Drpimpolho, Eron, Gumbanski(late), Hammy, Letitburn, Midgetmaid, Morathia (benched) | Berdy, Dirtyy, Quixzapthl, Trepidot | Mmejean
 | Jan 16 | Ragnaros | Chillary **\[Ring of Spellpower\]**, Eron, Gumbanski, Letitburn, Midgetmaid, Morathia | Berdy, Drity, Quix, Trepidot **\[Azuresong Mageblade\]** | Mmejean **\[Choker of the Fire Lord\]**
