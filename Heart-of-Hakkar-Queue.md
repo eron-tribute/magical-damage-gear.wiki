@@ -15,7 +15,8 @@
 | Eron | yes
 | Smackdealer | yes
 | Hammy | yes
-| Drpimpolho |
+| Drpimpolho | yes
+| Bigsmove | 
 | Chillary |
 | Mmejean |
 | Truxal |
