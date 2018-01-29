@@ -16,9 +16,10 @@
 | Smackdealer | yes
 | Hammy | yes
 | Drpimpolho | yes
-| Bigsmove | 
-| Rachael |
+| Bigsmove | yes 
+| Rachael | yes
 | Chillary |
+| Giraffe |
 | Mmejean |
 | Truxal |
 | LXIV |
