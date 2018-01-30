@@ -87,6 +87,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Jan 29 | Onyxia | | Berdy, Dirty, Quix , Trepid (alt)   |
+| Jan 29 | Ragnaros | | Berdy, Dirty, Quix, Trepidot | Memejean 
 | Jan 26 | Nefarian | Chillary, Eron, Gumbanski \**[Neltharian's Tear\]**, Letitburn, Midgetmaid, Morathia | Berdy, Dirty, Quixx, Trepidot, Truxal | Memejean
 | Jan 23 | Ragnaros | Chillary, Eron(as alt), Hammy, Midgetmaid, Morathia | Berdy, Dirtyy, Quixzapthl, Trepidot(as alt), Truxal | Mmejean
 | Jan 19 | Nefarian | Chillary, Drpimpolho, Eron, Gumbanski(late), Hammy, Letitburn, Midgetmaid, Morathia (benched) | Berdy, Dirtyy, Quixzapthl, Trepidot | Mmejean
