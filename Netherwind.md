@@ -6,5 +6,5 @@
 | Wrists | Chillary, Drpimpolho, Gumbanski, Hammy, Letitburn, Eron, Midgetmaid, Morathia
 | Hands | Gumbanski, Chillary, Drpimpolho
 | Waist | Gumbanski, Chillary, Letitburn, Hammy, Eron, Drpimpolho, Morathia
-| Legs | Drpimpolho, Eron, Hammy, Gumbanski, Letitburn, Midgetmaid, Tylerwun
+| Legs | Drpimpolho, Eron, Hammy, Gumbanski, Letitburn, Midgetmaid, Chillary
 | Feet | Gumbanski, Letitburn, Midgetmaid	
