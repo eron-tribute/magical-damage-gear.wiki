@@ -44,7 +44,7 @@ The following tables provide information to help us see attendance, equality of 
 | Mantle of Blackwing Cabal | +30 Wrath | 2 | Trepidot, Mmejean, Drpimpolho, Letitburn. Berdy, Hammy
 | Mind Quickening Gem | Eye of the Beast | 5 | Chillary, Drpimpolho, Gumbanski, Midgetmaid, Hammy, Morathia | Letitburn
 | Mish'undare | Crimson Felt Hat | 7 | Chillary, Hammy, Letitburn, Trepidot, Eron, Midgetmaid |
-| Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Truxal, Eron, Gumbanski | Berdy, Quix
+| Neltharion's Tear | Eye of the Beast | 10 | Dirtyy, Truxal, Eron, Gumbanski, Quix | Berdy, Quix
 | Ring of Blackrock | | 1 | Mmejean | 
 | Ringo's Blizzard Boots | Dragonrider Boots | 1 | Drpimpolho, Hammy, Chillary, Gumbanski, Eron | 
 | Staff of the Shadow Flame | Inventor's Focal Sword / AV Tome| 13 | Drpimpolho, Berdy, Quix | Hammy, Trepidot,Quix |
@@ -78,7 +78,7 @@ The following tables provide information to help us see attendance, equality of 
 | Midgetmaid | Mind Quickening Gem, Cloak of the Broodlord, Mana Igniting Cord, Mish'undare | 20 |
 | Morathia | Azuresong Mageblade, Mind Quickening Gem, Mana Igniting Cord | 17
 | Mmejean | Cloak of the Broodlord, Band of Dark Dominion, Choker of Enlightenment, Sorcerous Dagger, Mantle of Blackwing Cabal, Ring of Blackrock, Firemaw's Clutch, Ebony Flame Gloves, Choker of the Fire Lord | 24 |
-| Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy, Touch of Chaos, Staff of Shadowflamme | 27 |
+| Quixzapthl | Band of Dark Dominion, Shash of Whipsered secrets, Ebony Flame Gloves, Bracers of Arcane Accuracy, Touch of Chaos, Staff of Shadowflamme, Neltharion's Tear  | 37 |
 | Seaxlol | Sash of Whispered secrets, Band of Dark dominion | 7 |
 | Trepidot | Band of Dark Dominion, Mantle of Blackwing Cabal, Shadow Wing Focus Staff, TOEP, Shash of Whispered Secrets, Mish'undare, Cloak of Consumption, Choker of the firelord, Azuresong Mageblade | 41 |
 | Truxal | Staff of Dominance, Band of Dark Dominon, Bracers of Arcane Accuracy, Angelista Grasp, Neltharion's Tear | 24 |
@@ -87,7 +87,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Feb 01 | Nefarian | | Berdy, Dirty, Quix, Trepidot | Memejean
+| Feb 01 | Nefarian | | Berdy, Dirty, Quix **\[Neltharion's Tear\]** , Trepidot | Memejean
 | Jan 30 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia | Berdy, Dirty, Quix , Trepid (alt)  | Mmejean
 | Jan 30 | Ragnaros | Chillary **\[Netherwind Pants\]**, Drpimpolho, Eron, Gumbanski **\[Mana Igniting Cord\]**, Hammy, Letitburn **\[Mana Igniting Cord\]**, Midgetmaid, Morathia **\[Mana Igniting Cord\]** | Berdy, Dirty, Quix, Trepidot | Memejean 
 | Jan 26 | Nefarian | Chillary, Eron, Gumbanski \**[Neltharian's Tear\]**, Letitburn, Midgetmaid, Morathia | Berdy, Dirty, Quixx, Trepidot, Truxal | Memejean
