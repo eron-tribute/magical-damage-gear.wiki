@@ -87,6 +87,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Feb 01 | Nefarian | | Berdy, Dirty, Quix, Trepidot | Memejean
 | Jan 30 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia | Berdy, Dirty, Quix , Trepid (alt)  | Mmejean
 | Jan 30 | Ragnaros | Chillary **\[Netherwind Pants\]**, Drpimpolho, Eron, Gumbanski **\[Mana Igniting Cord\]**, Hammy, Letitburn **\[Mana Igniting Cord\]**, Midgetmaid, Morathia **\[Mana Igniting Cord\]** | Berdy, Dirty, Quix, Trepidot | Memejean 
 | Jan 26 | Nefarian | Chillary, Eron, Gumbanski \**[Neltharian's Tear\]**, Letitburn, Midgetmaid, Morathia | Berdy, Dirty, Quixx, Trepidot, Truxal | Memejean
