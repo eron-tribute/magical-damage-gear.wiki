@@ -2,7 +2,7 @@
 |---|---|
 | Head | Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Chillary, Midgetmaid, Morathia
 | Shoulders | Gumbanski, Letitburn, Midgetmaid, Eron, Chillary, Morathia
-| Chest | Eron, Gumbanski
+| Chest | Eron, Gumbanski, Chillary
 | Wrists | Chillary, Drpimpolho, Gumbanski, Hammy, Letitburn, Eron, Midgetmaid, Morathia
 | Hands | Gumbanski, Chillary, Drpimpolho
 | Waist | Gumbanski, Chillary, Letitburn, Hammy, Eron, Drpimpolho, Morathia, Midgetmaid
