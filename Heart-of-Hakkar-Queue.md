@@ -18,8 +18,9 @@
 | Drpimpolho | yes
 | Bigsmove | yes 
 | Rachael | yes
-| Chillary |
-| Giraffe |
-| Mmejean |
+| Chillary | yes
+| Giraffe | yes
+| Mmejean | yes
+| Kys |
 | Truxal |
 | LXIV |
