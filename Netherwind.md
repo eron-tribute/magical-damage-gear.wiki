@@ -5,6 +5,6 @@
 | Chest | Eron, Gumbanski
 | Wrists | Chillary, Drpimpolho, Gumbanski, Hammy, Letitburn, Eron, Midgetmaid, Morathia
 | Hands | Gumbanski, Chillary, Drpimpolho
-| Waist | Gumbanski, Chillary, Letitburn, Hammy, Eron, Drpimpolho, Morathia
+| Waist | Gumbanski, Chillary, Letitburn, Hammy, Eron, Drpimpolho, Morathia, Midgetmaid
 | Legs | Drpimpolho, Eron, Hammy, Gumbanski, Letitburn, Midgetmaid, Chillary
 | Feet | Gumbanski, Letitburn, Midgetmaid	
