@@ -88,8 +88,8 @@ The following tables provide information to help us see attendance, equality of 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
 | Feb 12 | Nefarian | Chillary (as alt) **\[Netherwind Robes\]**, Eron, Gumbanski, Hammy, Letitburn **\[Mind Quickening Gem\]**, Midgetmaid **\[Netherwind Belt\]**, Morathia | Berdy, Dirty, Quix, Trepidot | Mmejean
-| Feb 9 | Twin Emperors | Chillary, Drpimpolho, Eron **\[Royal Scepter of Vek'lor\]**, Gumbanski, Hammy **\[Ritssyn's Ring of Chaos\]**, Letitburn, Midgetmaid, Morathia | Berdy **\[Veknilash Circlet\]** , Dirty **\[Qiraji binding of Dominance \]** , Quix, Trepidot  |
-| Feb 6 | Princess Huhuran | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia | |
+| Feb 9 | Twin Emperors | Chillary, Drpimpolho, Eron **\[Royal Scepter of Vek'lor\]**, Gumbanski, Hammy **\[Ritssyn's Ring of Chaos\]**, Letitburn, Midgetmaid, Morathia | Berdy **\[Veknilash Circlet\]** , Dirty **\[Qiraji binding of Dominance \]** , Quix, Trepidot  | Mmejean
+| Feb 6 | Princess Huhuran | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia | Berdy, Dirty, Quix, Trepidot | Mmejean
 | Feb 01 | Nefarian | (Eron fail) | Berdy, Dirty, Quix **\[Neltharion's Tear\]** , Trepidot | Memejean
 | Jan 30 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia | Berdy, Dirty, Quix , Trepid (alt)  | Mmejean
 | Jan 30 | Ragnaros | Chillary **\[Netherwind Pants\]**, Drpimpolho, Eron, Gumbanski **\[Mana Igniting Cord\]**, Hammy, Letitburn **\[Mana Igniting Cord\]**, Midgetmaid, Morathia **\[Mana Igniting Cord\]** | Berdy, Dirty, Quix, Trepidot | Memejean 
