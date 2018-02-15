@@ -22,6 +22,5 @@
 | Giraffe | yes
 | Mmejean | yes
 | Kys |
-| Smackdealer |
 | Truxal |
 | LXIV |
