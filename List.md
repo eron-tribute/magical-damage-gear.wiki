@@ -87,7 +87,8 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Feb 16 | Twin Emperors | Chilldary, Drpimpolho **\[Vek'nilash's Circle\]**, Hammy **\[Qiraji Bindings of Dominance\]**, Letitburn, Midgetmaid, Morathia | Berdy, Dirtyy, Quixzapthl, Trepidot | Mmejean
+| Feb 20 | C'thun, Ouro, Kri, Viscidus | Chillary, Drpimpolho, Gumbanski **\[Ring of the Fallen God\]** **\[Wand of Qiraji Nobility\]**, Hammy, Letitburn, Midgetmaid, Morathia **\[Qiraji Bindings of Dominance\]** | Dirtyy, Quixzapthl, Trepidot **\[Husk of the Old God\]**, Truxal | Mmejean
+| Feb 16 | Twin Emperors | Chillary, Drpimpolho **\[Vek'nilash's Circle\]**, Hammy **\[Qiraji Bindings of Dominance\]**, Letitburn, Midgetmaid, Morathia | Berdy, Dirtyy, Quixzapthl, Trepidot | Mmejean
 | Feb 13 | C'thun | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia | Berdy, Dirtyy, Quixzapthl, Trepidot | Mmejean
 | Feb 12 | Nefarian | Chillary (as alt) **\[Netherwind Robes\]**, Eron, Gumbanski, Hammy, Letitburn **\[Mind Quickening Gem\]**, Midgetmaid **\[Netherwind Belt\]**, Morathia | Berdy, Dirtyy, Quix, Trepidot | Mmejean
 | Feb 9 | Twin Emperors | Chillary, Drpimpolho, Eron **\[Royal Scepter of Vek'lor\]**, Gumbanski, Hammy **\[Ritssyn's Ring of Chaos\]**, Letitburn, Midgetmaid, Morathia | Berdy **\[Veknilash Circlet\]** , Dirty **\[Qiraji binding of Dominance \]** , Quix, Trepidot  | Mmejean
