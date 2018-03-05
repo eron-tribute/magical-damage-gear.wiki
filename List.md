@@ -87,7 +87,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Feb 27 | C'thun, Viscidus, Kri | Chillary, Drpimpolho, Gumbanski **\[Qiraji Bindings of Dominance\]**, Eron **\[Sharpened Silithid Femur\]**, Letitburn, Midgetmaid, Morathia | | Mmejean
+| Feb 27 | C'thun, Viscidus, Kri | Chillary, Drpimpolho, Gumbanski **\[Qiraji Bindings of Dominance\]**, Eron **\[Sharpened Silithid Femur\]**, Letitburn **\[Ring of the Fallen God\]**, Midgetmaid, Morathia | | Mmejean
 | Feb 23 | Twin Emperors, Ouro | Chillary **\[Blessed Qiraji Acolyte Staff\]**, Drpimpolho, Gumbanski, Eron, Letitburn, Midgetmaid **\[Royal Scepter of Vek'lor\]**, Morathia | | Mmejean **\[Burrower Bracers\]**
 | Feb 20 | C'thun, Ouro, Kri, Viscidus | Chillary, Drpimpolho, Gumbanski **\[Ring of the Fallen God\]** **\[Wand of Qiraji Nobility\]**, Eron, Hammy, Letitburn, Midgetmaid, Morathia **\[Qiraji Bindings of Dominance\]** | Dirtyy, Quixzapthl, Trepidot **\[Husk of the Old God\]**, Truxal | Mmejean
 | Feb 19 | Nefarian | Chillary, Drpimpolho **\[Neltharian's Tear\]**, Eron **\[Netherwind Gloves\]**, Hammy, Letitburn, Midgetmaid, Morathia | | 
