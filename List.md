@@ -87,7 +87,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Mar 6 | C'thun, Viscidus, Kri | Chillary, Drpimpolho **\[Wand of Qiraji Nobility\]**, Eron, Gumbanski, Hammy (sat), Letitburn, Midgetmaid, Morathia (sat) | | Mmejean
+| Mar 6 | C'thun, Viscidus, Kri | Chillary, Drpimpolho **\[Wand of Qiraji Nobility\]**, Eron, Gumbanski, Hammy(sat), Letitburn **\[Qiraji Bindings of Dominance\]**, Midgetmaid **\[Husk of the Old God\]**, Morathia(sat) | | Mmejean
 | Mar 5 | Nefarian | Chillary, Eron, Ikek, Letitburn, Midgetmaid **\[Netherwind Gloves\]** | | Mmejean
 | Mar 2 | Twin Emperors, Ouro | Chillary, Drpimpolho, Gumbanski **\[Royal Scepter of Vek'lor\]**, Eron, Letitburn, Midgetmaid **\[Qiraji Bindings of Dominance\]**, Morathia | | 
 | Feb 27 | C'thun, Viscidus, Kri | Chillary, Drpimpolho, Gumbanski **\[Qiraji Bindings of Dominance\]**, Eron **\[Sharpened Silithid Femur\]**, Letitburn **\[Ring of the Fallen God\]**, Midgetmaid, Morathia | | Mmejean
