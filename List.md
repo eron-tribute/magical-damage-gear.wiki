@@ -89,7 +89,7 @@ The following tables provide information to help us see attendance, equality of 
 |---|---|---|---|---|
 | Mar 13 | C'thun, Viscidus, Kri | Chillary, Drpimpolho, Eron, Hammy, Letitburn, Gumbanski, Midgetmaid, Morathia | |
 | Mar 12 | Nefarian | Chillary, Eron, Letitburn(late), Midgetmaid, Morathia | | Mmejean
-| Mar 9 | Twin Emperors | Chillary, Drpimpolho(sat), Eron, Hammy, Letitburn, Gumbanski **\[Ritssyn's Ring of Chaos\]**, Midgetmaid, Morathia **\[Ritssyn's Ring of Chaos\]** | | Mmejean
+| Mar 9 | Twin Emperors, Ouro | Chillary, Drpimpolho(sat), Eron, Hammy, Letitburn, Gumbanski **\[Ritssyn's Ring of Chaos\]**, Midgetmaid, Morathia **\[Ritssyn's Ring of Chaos\]** | | Mmejean
 | Mar 6 | C'thun, Viscidus, Kri | Chillary, Drpimpolho **\[Wand of Qiraji Nobility\]**, Eron, Gumbanski, Hammy(sat), Letitburn **\[Qiraji Bindings of Dominance\]**, Midgetmaid **\[Husk of the Old God\]**, Morathia(sat) | | Mmejean
 | Mar 5 | Nefarian | Chillary, Eron, Ikek, Letitburn, Midgetmaid **\[Netherwind Gloves\]** | | Mmejean
 | Mar 2 | Twin Emperors, Ouro | Chillary, Drpimpolho, Gumbanski **\[Royal Scepter of Vek'lor\]**, Eron, Letitburn, Midgetmaid **\[Qiraji Bindings of Dominance\]**, Morathia | | 
