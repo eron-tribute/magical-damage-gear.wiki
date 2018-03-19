@@ -87,6 +87,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
+| Mar 19 | Nefarian | Chillary, Eron **\[Mind Quickening Gem\]**, Hammy, Letitburn, Morathia **\[Cloak of the Broodlord\]** | | Mmejean
 | Mar 16 | Twin Empeors, Ouro | Chillary, Drpimpolho, Eron **\[Qiraji Bindings of Dominance\]**, Gumbanski, Hammy, Midgetmaid, Morathia | | Mmejean
 | Mar 13 | C'thun, Viscidus, Kri | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia | |
 | Mar 12 | Nefarian | Chillary, Eron, Letitburn(late), Midgetmaid, Morathia | | Mmejean
