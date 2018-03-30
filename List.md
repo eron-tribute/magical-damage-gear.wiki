@@ -91,7 +91,7 @@ The following tables provide information to help us see attendance, equality of 
 | Mar 23 | Kri, Twin Emperors, Ouro | | |
 | Mar 20 | C'thun, Viscidus, Kri | Chillary, Drpimpolho, Eron **\[Eyestalk Waist Cord\]**, Gumbanski(sat), Hammy, Letitburn, Midgetmaid, Morathia | | Mmejean
 | Mar 19 | Nefarian | Chillary, Eron **\[Mind Quickening Gem\]**, Hammy, Letitburn, Morathia **\[Cloak of the Broodlord\]** | | Mmejean
-| Mar 16 | Twin Emperors, Ouro | Chillary, Drpimpolho, Eron **\[Qiraji Bindings of Dominance\]**, Gumbanski, Hammy, Midgetmaid, Morathia | | Mmejean
+| Mar 16 | Twin Emperors, Ouro | Chillary, Drpimpolho, Eron **\[Qiraji Bindings of Dominance\]**, Gumbanski, Hammy, Midgetmaid, Morathia | | Mmejean **\[Ring of the Fallen God\]**
 | Mar 13 | C'thun, Viscidus, Kri | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Letitburn, Midgetmaid, Morathia | |
 | Mar 12 | Nefarian | Chillary, Eron, Letitburn(late), Midgetmaid, Morathia | | Mmejean
 | Mar 9 | Twin Emperors, Ouro | Chillary, Drpimpolho(sat), Eron, Gumbanski **\[Ritssyn's Ring of Chaos\]**, Hammy, Letitburn, Midgetmaid, Morathia **\[Ritssyn's Ring of Chaos\]** | | Mmejean
