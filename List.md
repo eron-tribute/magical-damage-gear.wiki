@@ -87,7 +87,7 @@ The following tables provide information to help us see attendance, equality of 
 
 | Date | Raid | Mages | Warlocks | Other 
 |---|---|---|---|---|
-| Mar 30 | Twin Emperors, Kri, Viscidus, Ouro | Chillary(sat), Drpimpolho, Eron, Gumbanski **\[Qiraji Bindings of Dominance\]**, Hammy **\[Leggings of the Festering Swarm\]**, Letitburn, Midgetmaid(sat), Morathia **\[Sharpened Silithud Femur\]** **\[Qiraji Bindings of Dominance\] | | Mmejean
+| Mar 30 | Twin Emperors, Kri, Viscidus, Ouro | Chillary(sat), Drpimpolho, Eron, Gumbanski **\[Qiraji Bindings of Dominance\]**, Hammy **\[Leggings of the Festering Swarm\]**, Letitburn, Midgetmaid(sat), Morathia **\[Sharpened Silithud Femur\]** **\[Qiraji Bindings of Dominance\]** | | Mmejean
 | Mar 27 | C'thun, Viscidus, Nefarian | Chillary **\[Neltharian's Tear\]**, Drpimpolho **\[Qiraji Bindings of Dominance\]**, Eron, Gumbanski, Hammy **\[Blessed Qiraji Acolyte Staff\]**, Letitburn **\[Eyestalk Waist Cord\]**, Midgetmaid, Morathia **\[Husk of the Old God\]** | | Mmejean **\[Ring of the Fallen God\]**
 | Mar 23 | Kri, Twin Emperors, Ouro | | |
 | Mar 20 | C'thun, Viscidus, Kri | Chillary, Drpimpolho, Eron **\[Eyestalk Waist Cord\]**, Gumbanski(sat), Hammy, Letitburn, Midgetmaid, Morathia | | Mmejean
